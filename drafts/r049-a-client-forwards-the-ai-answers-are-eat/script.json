@@ -1,0 +1,126 @@
+{
+ "title": "The Forwarded Headline",
+ "hookPattern": "The voiced frustration",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.25,
+   "say": "Floey! My client thinks ay eye is eating their traffic.",
+   "emotion": "worried",
+   "caption": "Floey! My client thinks AI is eating their traffic.",
+   "visual": "Wide, day set. Frame one: a phone notification is already sliding down over the room, reading 'Client: Is AI eating our traffic?' (buzz sfx, panned left). Maya does the jolt pose into panic at her desk, a '!' comic mark popping beside her bun, pencil wobbling. Her mug (DUO.mug) sits on the desk beside the laptop. Floey sits on the laptop lid, perfectly still, one slow blink."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.2,
+   "say": "Says who?",
+   "emotion": "playful",
+   "visual": "Wide, slight push in. Floey gives one small head tilt from the laptop lid, deadpan, tail flicking once. Maya holds the panic pose, frozen, staring at Floey."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "The headline. Forty percent, Floey. Everyone's sharing it.",
+   "emotion": "worried",
+   "visual": "mayaTight. Maya in the cheeks pose, talking fast. A red DUO.stat pill reading 'Headline -40%' pops in (pop sfx) to the left of her head, placed well inside the mayaTight frame so it is not sliced. The label makes clear it is the headline's number, not hers. Maya switches to pointL, jabbing at the pill."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.35,
+   "say": "That's one study's average. It's never met their site.",
+   "emotion": "warm",
+   "visual": "Wide. Floey hops off the laptop lid and hovers beside the 'Headline -40%' pill (it sits inside the wide frame too), head tilted in her think mood, looking it up and down like a stranger at a party. Maya drops out of pointL into sit, blinking."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "So how do I check?",
+   "emotion": "curious",
+   "visual": "Wide. Maya turns to the laptop in the sit pose, hands hovering over the keys. Floey lands back on the laptop lid, looking down at the screen. The pill stays where it is."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.4,
+   "say": "Search Console. Compare dates for queries starting how, what or why. Then everything else.",
+   "emotion": "warm",
+   "visual": "Wide. Floey says it plainly from the lid. On 'Compare dates' Maya switches to the type pose (typing sfx, panned centre) and keeps typing through 'Then everything else', with two clicks (click sfx) as she sets the filters. On the last word the camera whooshes (whoosh sfx) into the cutaway."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "Questions dipped a bit. Everything else...",
+   "emotion": "curious",
+   "visual": "Cutaway: DUO.listInsert titled 'Search Console · Queries · last 3 months vs previous 3 months', sub 'Maya's example clicks'. Row one, label '^(how|what|why)\\b', value '-12%', bad tone, hi ring growing around it as she says 'dipped'. Row two, label 'Doesn't match: everything else', value '+1%', good tone. Hold on row two through the '...'."
+  },
+  {
+   "role": "payoff",
+   "speaker": "floey",
+   "pause": 0.3,
+   "say": "Flat.",
+   "emotion": "playful",
+   "visual": "Cut back to wide on Floey's word. The 'Headline -40%' pill pops away (pop sfx). Floey, on the laptop lid, does not even look up, preening one wing. Maya goes into slump, shoulders dropping in relief."
+  },
+  {
+   "role": "payoff",
+   "speaker": "maya",
+   "pause": 0.35,
+   "say": "Oh. Texting the client: only the how-tos dipped.",
+   "emotion": "bright",
+   "visual": "mayaTight (the pill is already gone, so nothing is sliced). Maya in the type pose, typing fast and pleased (typing sfx), then one firm click on send (click sfx). A small phone notification slides down: 'Sent to Client'. Floey's tail flicks at the edge of the lid, out of focus."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.5,
+   "say": "You're welcome.",
+   "emotion": "proud",
+   "visual": "floeyTight. Floey turns to camera for the only time in the reel, chest puffed, one slow smug blink."
+  },
+  {
+   "role": "button",
+   "speaker": "maya",
+   "pause": 0.7,
+   "say": "Cold.",
+   "emotion": "warm",
+   "visual": "Wide. DUO.mug is removed from the desk as Maya lifts it (held mug, so there is only one mug), sips, and her face goes to deadpan with a '…' comic mark above her head. She lowers the mug and gives the camera a flat look. Floey preens. A single faint buzz sfx plays just before the end card, echoing frame one."
+  }
+ ],
+ "loopNote": "Sound only: one faint phone buzz under Maya's flat look, just before the end card, echoes the buzz that opens frame one. There is no new notification on screen, so the button lands clean and a replay sounds like the client texting all over again.",
+ "caption": "Your client forwards the \"AI answers cut search traffic by 40%\" headline and asks if it's happening to them. Breathe. That figure comes from one study of US desktop Chrome users, and it only counted searches that showed an AI Overview. It has never seen your site. Search Console has.\n\nIn the Performance report, compare two date ranges (weekly or monthly views smooth out weekday swings). Add a Queries filter, choose Custom (regex) and type ^(how|what|why)\\b. Then switch it to \"Doesn't match regex\" to see everything else. The filtered totals won't add up exactly to the site total, because anonymised queries drop out. That's normal.\n\nNow you have a real answer for the client. Send this to whoever forwarded you that headline. 🐦 (Maya and Floey are from Flowra.)\n\nWho sent you that headline this week?",
+ "hashtags": [
+  "#seo",
+  "#searchconsole",
+  "#aioverviews",
+  "#blogging",
+  "#contentmarketing"
+ ],
+ "sticky": 51,
+ "id": "r049-a-client-forwards-the-ai-answers-are-eat",
+ "format": "duo-sitcom",
+ "goal": "send",
+ "topic": "A client forwards the \"AI answers are eating search traffic\" headline. Before you panic, split your own Search Console queries into questions and everything else.",
+ "editorNotes": [
+  "Beat 3 and beat 4 put the '-40%' pill in places that contradict each other. Beat 3 puts it 'to the left of her head' and has Maya jab at it with pointL, which points screen left towards Floey on the laptop. Beat 4 has Floey hover beside it, but floeyHover is on Maya's left, which is screen right. The studio puts stat pills at about x 880 (screen right). Choose one spot, say near x 880, y 610, so it fits both mayaTight and wide. Then use `point`, not `pointL`, for the jab, and send Floey to floeyHover next to it.",
+  "Beat 2 says 'Maya holds the panic pose, frozen, staring at Floey.' That breaks the hard rule that the listener is never frozen. Give her a reaction on 'who?': a blink and a look from the notification to Floey, a small tilt, or her expression moving from panic to worried.",
+  "Beat 11 asks for a '…' comic mark. DUO.mark only has '!', '?', 'sweat' and 'zzz'. Use 'sweat' or nothing, and let the deadpan face and the wince carry the joke.",
+  "Beat 9 is mayaTight, but it says 'Floey's tail flicks at the edge of the lid, out of focus.' Floey is fully out of frame in Maya's shots, and the studio has no depth of field. Either drop Floey from this beat or use the wide shot or the `maya` shot and keep Floey out.",
+  "(polish) Maya's lines have no expression set. The final test samples her face, so give each of her lines one: beat 3 panic, beat 5 think, beat 7 think going to surprised, beat 8 happy (a slump can read as defeat unless her face shows relief), beat 9 happy or proud, beat 11 deadpan. The 'worried' and 'bright' voice emotions are fine.",
+  "(polish) Beat 9: 'Texting the client: only the how-tos dipped.' The colon makes it read like a written status line. Said out loud it is closer to 'Oh. It's just the how-tos.' (the brief's line) or 'Oh. Telling him it's just the questions.' Also, 'how-tos' is narrower than how, what and why. 'The questions' matches the filter.",
+  "(polish) Beat 9's outgoing 'Sent to Client' shown as a sliding notification is odd, because notifications are incoming messages. It also stacks a second bit of text on a tight shot right before the button. A click and a ding with Maya's pleased face is enough. If you keep it, give it a `from` and keep the text short.",
+  "(polish) The ending stacks two running jokes ('You're welcome.' and the cold coffee), and the cast notes say to use them sparingly. 'Cold.' also has the emotion 'warm', so the voice will read it softly when it should be flat. Either keep both but voice 'Cold.' with the flattest emotion available and keep it short, or cut one and let the other be the final beat.",
+  "(polish) Beat 11's loop buzz with nothing on screen can read as the client texting back with a new problem, which muddies the relief. Either show Maya's flat look flick down at the phone, so the buzz is clearly a relapse joke, or drop it.",
+  "(polish) The listInsert title 'Search Console · Queries · last 3 months vs previous 3 months' is about 60 characters and may overflow the title box. Shorten it to 'Search Console · Queries · 3 months vs before' or move the date range into `sub`, and measure it with PROPS.measure.",
+  "(polish) The insert's sub label says 'Maya's example clicks', but in this story the data belongs to the client's site. Use 'Example clicks' so the label keeps the example framing without contradicting the story.",
+  "(polish) Beat 10's 'chest puffed' is not one of Floey's listed behaviours or moods. Use F.pivot(t, 'front') with the happy mood, a slow blink or a wink, so the animator has a real control to call.",
+  "(polish) Tip usability: Floey says 'queries starting how, what or why' with no mention of regex, so a viewer trying it today needs the insert to show how. In the row label or sub, show 'Custom (regex)' with ^(how|what|why)\\b and 'Doesn't match regex' for everything else. Then the filter can be copied from the screen and Floey's line stays plain."
+ ],
+ "style": "duo",
+ "template": "../drafts/r049-a-client-forwards-the-ai-answers-are-eat/scene.html"
+}

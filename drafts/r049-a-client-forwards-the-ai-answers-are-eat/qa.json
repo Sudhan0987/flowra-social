@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "problems": [
+  "Frame 07 (minor): the dimmed 'HEADLINE -40%' pill pokes out from behind the top edge of the Search Console card, so its bottom is cut off. It's in the background and doesn't block anything, but hiding or fading the pill during the cutaway would be cleaner.",
+  "Frame 06 (minor): the camera has pushed in on Maya while Floey gives the main tip, so Floey is off screen for her most important line. The script asked for a wide shot of Floey on the lid. Maya's hands also rest at the desk edge and don't read clearly as typing.",
+  "Frame 08 (minor): Floey's tail flick at the edge of the frame, which the script calls for, isn't visible. On 'Oh.' Maya's open mouth reads as shock rather than relief. This is acceptable as a beat but loses the payoff.",
+  "Frame 09 (minor): small stray shapes (a drawstring end on the left and a dark blob on the right) poke out around the caption box. The 'Sent to Client' notification isn't visible in this sample, so check it shows up before the cut.",
+  "Claim (worth confirming, not blocking): Floey says the 40% figure is 'one study's average'. It's framed as an in-story headline, which is fine, but the research notes should have a real study near 40% behind it. Sources differ (roughly 35% to 47% fewer clicks)."
+ ]
+}

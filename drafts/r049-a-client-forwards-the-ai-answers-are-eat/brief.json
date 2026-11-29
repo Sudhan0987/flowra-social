@@ -1,0 +1,63 @@
+{
+ "topic": "A client forwards the \"AI answers are eating search traffic\" headline. Before you panic, split your own Search Console queries into questions and everything else.",
+ "angle": "A client texts Maya the headline everyone is sharing (\"Google's AI answers reducing search traffic by 40%\") and asks whether it's happening to them. Floey points out that the 40% is an average from a study. It doesn't know Maya's site, but Search Console does. Maya types one regex filter (how|what|why) and the cutaway shows her own example split: her question searches dipped and everything else held steady. That gives her an answer to send back, and the headline stops being a fear.",
+ "whyNow": "The Hacker News story \"Google's AI answers reducing search traffic by 40%\" (posted 18 Nov 2026) got 714 points and 565 comments, the most-discussed item in this month's listening. Commenters note it is an average and says nothing about any one site. On 12 Nov Business Insider ran a separate traffic-drop story about a big site, which kept the headline going around. Bosses and clients are forwarding it to the people who run their sites. Experiment field: send-ask.",
+ "goal": "send",
+ "audience": "Bloggers, in-house content marketers and small agency people who run Search Console for a site and get forwarded scary AI-traffic headlines by a client, a boss or a co-founder, then have to say whether it's \"us\".",
+ "facts": [
+  {
+   "fact": "The Hacker News story 'Google's AI answers reducing search traffic by 40%' (linking to the RevScope report) was posted on 18 Nov 2026 and has 714 points and 565 comments.",
+   "source": "https://hn.algolia.com/api/v1/search?query=Google%20AI%20search%20traffic&tags=story&numericFilters=points>300,created_at_i>1761955200 (HN item 50540178)"
+  },
+  {
+   "fact": "The headline figure comes from a randomized experiment by Saharsh Agarwal and Ananya Sen: a Chrome extension hid AI Overviews for some US desktop Chrome users, with 1,065 participants over two weeks in Jan to Feb 2026. On searches that would show an Overview, outbound clicks were 0.37 per search with it against 0.62 without, a 39.8% reduction.",
+   "source": "https://revscope.co/blog/search-seo-geo-2026/"
+  },
+  {
+   "fact": "The authors estimate the loss across all searches at about 18.5% of organic clicks, and the effect was statistically significant only for informational searches.",
+   "source": "https://revscope.co/blog/search-seo-geo-2026/"
+  },
+  {
+   "fact": "The paper is a working draft (SSRN), not peer reviewed, and the authors call its results exploratory.",
+   "source": "https://www.searchenginejournal.com/ai-overviews-cut-organic-clicks-38-field-study-finds/573145/"
+  },
+  {
+   "fact": "Google says sites that appear in AI features (AI Overviews, AI Mode) are included in overall search traffic and reported in the Search Console Performance report under the 'Web' search type, not separately.",
+   "source": "https://developers.google.com/search/docs/appearance/ai-features"
+  },
+  {
+   "fact": "In the Search Console Performance report you can add a Queries filter, choose 'Custom (regex)', and enter values separated by |. Matching is partial and case-insensitive by default, ^ anchors to the start of the query, and 'Doesn't match regex' shows everything except those queries.",
+   "source": "https://support.google.com/webmasters/answer/17011165"
+  },
+  {
+   "fact": "The Performance report can compare two date ranges and shows a Difference column. Google suggests weekly or monthly granularity for date comparisons to reduce day-of-week effects.",
+   "source": "https://support.google.com/webmasters/answer/17011165"
+  },
+  {
+   "fact": "Filtering by query can change report totals because anonymized queries are left out, so a filtered total will not add up exactly to the site total.",
+   "source": "https://support.google.com/webmasters/answer/17011165"
+  },
+  {
+   "fact": "Search Console added regex filters to the Performance report in April 2021, and compare mode works with them.",
+   "source": "https://developers.google.com/search/blog/2021/04/performance-report-data-filtering"
+  },
+  {
+   "fact": "Google's head of Search, Liz Reid, wrote (6 Aug 2025) that total organic click volume to websites had been 'relatively stable year-over-year' and that third-party reports 'inaccurately suggest dramatic declines in aggregate traffic.' (Context only: Floey does not need to take a side; the point is to check your own data.)",
+   "source": "https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/"
+  },
+  {
+   "fact": "The question regex on screen should be ^(how|what|why)\\b (anchored, so 'show' or 'whatsapp' don't match). The caption can shorten it to how|what|why. 'Doesn't match regex' with the same pattern gives 'everything else'.",
+   "source": "https://support.google.com/webmasters/answer/17011165 (regex rules: partial match by default, ^ anchors; RE2 syntax per https://developers.google.com/search/blog/2021/04/performance-report-data-filtering)"
+  },
+  {
+   "fact": "Any click numbers in the cutaway (for example questions down, everything else flat) are Maya's own example numbers, labeled as hers. They are not a statistic.",
+   "source": "Flowra finding (framing rule: example only)"
+  }
+ ],
+ "visualIdea": "Day set, wide shot. A phone notification slides down: \"Client: Is AI eating our traffic?\" (buzz, then Maya jolts). Floey sits on the laptop lid and stays deadpan. Tight shot on Maya mid-panic, with a \"!\" mark and a \"-40%\" stat pill floating by her head. That number belongs to the headline, not to her. Floey says one word (\"Questions.\"), Maya types (typing sfx) and the camera whooshes into a DUO.listInsert titled \"Search Console · Queries · last 3 months vs before\". There are two rows: \"how | what | why\" (Maya's example clicks, a modest dip, tone bad, hi ring) and \"Everything else\" (about flat, tone good). As the ring grows the headline pill pops away (pop). Back to the wide shot: Maya says \"Oh. It's just the how-tos.\" Then the button: Maya turns to camera and says \"Send this to whoever forwarded you that headline\" (also on screen), Floey says \"You're welcome\", and Maya sips her coffee, which is cold, and winces.",
+ "pillar": "news",
+ "instinct": "The headline says AI answers cut clicks by 40%, so my traffic must be going too and I have to tell my client it's AI.",
+ "flip": "The 40% comes from one study of US desktop Chrome users and counts only searches that showed an AI Overview. Google puts AI Overview traffic in your own Search Console Performance report, so one regex filter on question queries shows what is really happening on your site.",
+ "idea": "The boss read the AI traffic headline. Check your own question searches before you panic.",
+ "style": "duo"
+}

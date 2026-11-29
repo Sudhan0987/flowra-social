@@ -1,0 +1,283 @@
+{
+ "style": "Day set in Maya's room: soft daylight, a cloud drifting in the window, shelf, plant and spark poster kept pale. Maya sits behind the desk with her mug at the desk's right end, and Floey perches on the laptop lid facing her (facing -1, side view). Red pills mean bad, green means good. The reel has one notification (the hook) and one insert (the Search Console list). Flowra appears only in the end card.",
+ "panels": [
+  {
+   "beat": 0,
+   "at": 0,
+   "shot": "wide",
+   "camera": "shake",
+   "subject": "wide: Maya at the desk in the panic pose (hands up by her head, expr panic), a '!' mark already by her pencil bun, the mug on the desk's right end. Floey sits perfectly still on the laptop lid. The client's notification is already halfway down the screen in frame one.",
+   "action": "The notification finishes sliding down and holds. Maya jolts into full panic, her bun pencil wobbling, with a small shake on the jolt only. Floey does not move except for one slow blink at 1.0 s.",
+   "onScreenData": "Client: Is AI eating our traffic?",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "buzz"
+    },
+    {
+     "at": 0.5,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 0,
+   "at": 1.6,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "maya: Maya alone, Floey out of frame, expr panic, eyes darting left towards the laptop (look -1, 0).",
+   "action": "The notification slides back up. On 'eating their traffic' Maya moves from panic into the cheeks pose (hands on her cheeks) and the '!' fades.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 1,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: the closer two-shot favouring Floey on the laptop lid, with Maya frozen behind her in the cheeks pose.",
+   "action": "Floey gives one small deadpan head tilt and one tail flick (mood think). Maya holds still and only her eyes move to Floey (look -1, 0) on 'who'.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 2,
+   "at": 0,
+   "shot": "close",
+   "camera": "static",
+   "subject": "mayaTight: Maya's face fills the frame, expr worried, still in the cheeks pose. The red pill pops in at screen right beside her head, nudged in from x 880 so it sits fully inside the mayaTight frame.",
+   "action": "Maya talks fast. On 'Forty percent' the red DUO.stat 'Headline -40%' pops in next to her head.",
+   "onScreenData": "Headline -40%",
+   "sfx": [
+    {
+     "at": 0.6,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "at": 1.8,
+   "shot": "close",
+   "camera": "drift",
+   "subject": "mayaTight: Maya, expr annoyed, with the 'Headline -40%' pill beside her head.",
+   "action": "On 'Everyone's sharing it' Maya switches to the point pose and jabs twice at the pill on screen right. Her head tilts towards it (tiltTo 6).",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 3,
+   "at": 0,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: Floey takes off from the lid to floeyHover at screen right, right beside the 'Headline -40%' pill, which stays inside the wide frame. Maya sits behind the desk.",
+   "action": "Floey lifts off and hovers by the pill in the think mood, tilting her head and looking it up and down like a stranger at a party. Maya drops out of point into sit and blinks, expr surprised.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "at": 1.6,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Floey hovering by the pill, Maya watching her from the sit pose.",
+   "action": "On 'never met their site' Floey tilts her head the other way, unimpressed. Maya's face moves from surprised to think and she nods slowly once (nod 1).",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 4,
+   "at": 0,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya in the sit pose, expr worried. Floey flies back to the laptop lid. The pill stays where it is.",
+   "action": "Maya turns to the laptop (look 0, 1) with her hands hovering over the keys. Floey lands back on the lid with a tiny tap and looks down at the screen.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "kind": "step"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: the two-shot favouring Floey on the lid (mood determined), with Maya behind her listening, expr think.",
+   "action": "Floey says 'Search Console' plainly. On 'Compare dates' Maya switches to the type pose with her hands moving, eyes on the screen.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 1,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 2.6,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya alone, Floey out of frame, in the type pose, expr think, leaning in towards the laptop (leanTo 4).",
+   "action": "Maya keeps typing through 'Then everything else' and gives two sharp clicks as she sets the filters, nodding along to each part of the tip.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 2.9,
+     "kind": "type"
+    },
+    {
+     "at": 3.6,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 4.8,
+   "shot": "medium",
+   "camera": "whip",
+   "subject": "maya: a whip towards the laptop that leads into the screen cutaway.",
+   "action": "On the last word the camera whips and the insert swings in.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 4.9,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 0,
+   "shot": "insert",
+   "camera": "static",
+   "subject": "Screen cutaway, DUO.listInsert. Title 'Search Console: queries, 3 months vs previous', sub 'Maya's example clicks'. Row one: '^(how|what|why)\\b', -12%, bad tone, hi.",
+   "action": "Row one slides in. On 'dipped' the hi ring grows around its '-12%'.",
+   "onScreenData": "-12%",
+   "sfx": [
+    {
+     "at": 0.9,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 1.3,
+   "shot": "insert",
+   "camera": "static",
+   "subject": "Same insert. Row two: 'Doesn't match: everything else', +1%, good tone.",
+   "action": "On 'Everything else' row two slides in under row one, and the reel holds on it through Maya's '...'.",
+   "onScreenData": "+1%",
+   "sfx": [
+    {
+     "at": 1.3,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "at": 0,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: a hard cut back to the room. Floey on the lid, Maya behind the desk, the 'Headline -40%' pill still up.",
+   "action": "On 'Flat.' the pill pops away. Floey does not even look up and preens one wing. Maya slumps, her shoulders dropping in relief, expr surprised.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "at": 0,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya's face, with the pill already gone so nothing is sliced. Her expr goes from surprised to happy on 'Oh'.",
+   "action": "A push-in on the realisation. Maya sits back up (sit) and switches to the type pose, typing fast and pleased.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "at": 1.7,
+   "shot": "medium",
+   "camera": "pull-out",
+   "subject": "maya: Maya alone, expr proud, Floey out of frame. No second notification: the send lives in her hands.",
+   "action": "On 'dipped' she taps send once, firmly, then gives a small fist 'yes!' (fist pose).",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 1.9,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 9,
+   "at": 0,
+   "shot": "close",
+   "camera": "static",
+   "subject": "floeyTight: Floey alone on the laptop lid, mood happy.",
+   "action": "Floey pivots to the front, looking at the camera for the only time in the reel, puffs her chest and gives one slow smug blink. Off screen, Maya lifts her mug (mug pose) and DUO.mug stops being drawn, so there is only one mug.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "step"
+    }
+   ]
+  },
+  {
+   "beat": 10,
+   "at": 0,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya with the mug at her lips (mug pose, no desk mug drawn), Floey back in side view on the lid.",
+   "action": "Maya sips, freezes and says 'Cold.' with her face dropping to deadpan. Floey goes back to preening, unbothered.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "step"
+    }
+   ]
+  },
+  {
+   "beat": 10,
+   "at": 1.1,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya, expr deadpan, the mug lowered in her hand.",
+   "action": "She gives the camera a long, flat look (look 0, 0). At 2.4 s a single faint phone buzz plays, echoing frame one, and her eyes flick down without her head moving. The end card comes up at 2.9 s.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 2.4,
+     "kind": "buzz"
+    },
+    {
+     "at": 2.9,
+     "kind": "slam"
+    }
+   ]
+  }
+ ],
+ "posterAt": 0.9
+}
