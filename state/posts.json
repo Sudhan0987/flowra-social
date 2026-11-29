@@ -740,6 +740,17 @@
    "idea": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
    "style": "duo",
    "run": 46153089137
+  },
+  {
+   "id": "r049-a-client-forwards-the-ai-answers-are-eat",
+   "status": "draft",
+   "topic": "A client forwards the \"AI answers are eating search traffic\" headline. Before you panic, split your own Search Console queries into questions and everything else.",
+   "format": "duo-sitcom",
+   "madeAt": "2026-11-29T14:32:07.504Z",
+   "seconds": 31,
+   "idea": "The boss read the AI traffic headline. Check your own question searches before you panic.",
+   "style": "duo",
+   "run": 46271411207
   }
  ]
 }
