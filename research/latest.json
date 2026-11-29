@@ -1,86 +1,77 @@
 {
-  "date": "2026-11-22",
-  "summary": "This month the biggest conversation is Google's AI answers eating clicks: a 565-comment Hacker News thread and reports that Reddit is losing traffic to AI Overviews. Practical threads keep asking the same few questions: how to move a site without losing traffic, why near-identical pages won't index, and what to check first when traffic slides even though the backlinks look strong. Underneath it all, people are still asking how to split the week between updating old posts and writing new ones, and whether GEO tricks matter when the pages AI cites are the ones that already rank.",
+  "date": "2026-11-29",
+  "summary": "The most-discussed item this month is a widely shared report saying Google's AI answers are cutting search traffic. Commenters point out that its number is an average over keywords one tool tracks, so it says nothing about any one site. Small site owners are posting about sudden, site-wide drops and asking what to check first, and some ask whether a dated change log would have explained it. Content and agency teams keep asking whether to update an old post or write a new one, and how to keep old content fresh across many client sites without guessing.",
   "ideas": [
     {
-      "title": "My ranking held and my clicks still fell: three checks before you blame your page",
+      "title": "The boss read the AI traffic headline. Check your own question searches before you panic.",
       "channel": "reel",
       "pillar": "news",
-      "hook": "My position didn't move, and my clicks still fell. (Floey: \"Then your page didn't get worse. The page above it changed.\")",
-      "why": "The Hacker News thread on Google's AI answers cutting search traffic has 565 comments, and Reddit's own traffic drop is being blamed partly on AI Overviews. This is our countdown save test on the 'Google shows you but nobody clicks' topic, and it teaches new checks: did the position move, is it one page or every page, and did it start the same week everywhere. Label it duo-countdown.",
+      "hook": "Maya: \"My boss read that AI answers are eating search traffic and wants to know if it's us.\" Floey: \"Then look at your question searches, not the headline.\"",
+      "why": "The HN thread on Google's AI answers cutting search traffic got 714 points and 565 comments, and commenters note the figure comes from US keywords one tool tracks, so it is an average and not your site. Our only saves came on the 'Google shows you but nobody clicks' topic. Make it a duo reel with 'send-ask' in the experiment field, ending on 'send this to whoever forwarded you that headline', with the teaching step: filter Search Console queries to questions (how, what, why) and compare their clicks with everything else.",
       "sources": [
         "https://revscope.co/blog/search-seo-geo-2026/",
         "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11"
       ]
     },
     {
-      "title": "The boss wants a site move with no traffic drop: list the pages that earn clicks before you write a single redirect",
+      "title": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
       "channel": "reel",
       "pillar": "problem",
-      "hook": "My boss wants us on the new platform with no traffic drop at all.",
-      "why": "The replatform thread (11 comments) is about a store where organic is close to half of revenue and every category URL is changing. Our earlier post covered how long a move takes, so this one teaches the step before it: pull the pages that actually get clicks and redirect those first. It is our send-ask test, so say it out loud and on screen: 'send this to whoever is planning your site move.' Label it send-ask.",
+      "hook": "Maya: \"My whole site fell off Google in an hour, even for my own name.\" Floey: \"That's a cliff, not a slide. What changed that day?\"",
+      "why": "In a r/TechSEO thread with 24 comments, the owner of a two-month-old site says hourly impressions fell from about 50 to about 1 within one hour on Nov 26, even for their brand name, and asks what to check next. The step this teaches is new for us: read the shape of the drop (a sudden cliff or a slow slide) before rewriting anything. It fits the aftermath-first pattern, and can be a 'short-25s' duo with no number in the hook.",
       "sources": [
-        "https://www.reddit.com/r/TechSEO/comments/1y22q4d/how_do_we_replatform_without_losing_organic/"
+        "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/"
       ]
     },
     {
-      "title": "Strong backlinks, falling traffic: first check whether it's every page or just a few",
+      "title": "Maya's best post had enough: she rewrote the part Google liked",
+      "channel": "reel",
+      "pillar": "product",
+      "hook": "Caption: \"Your best post had enough.\" Maya refreshed the whole thing, and the section that earned its clicks is gone.",
+      "why": "In r/content_marketing (7 comments), people ask what to do with a post that 'still gets traffic but feels outdated'. Teach this step: check which queries still bring the post its clicks, keep those sections, and rewrite only the stale parts. That is how Flowra's Rework Queue (Pro) works: it rewrites only the sections that need it and shows the changes before publishing.",
+      "sources": [
+        "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
+      ]
+    },
+    {
+      "title": "Myth: a small business needs a blog. Sometimes it needs one page for the exact words a buyer types.",
       "channel": "reel",
       "pillar": "myth",
-      "hook": "My backlinks are great, so why is my traffic sliding?",
-      "why": "In r/bigseo someone asked what to check first when a site with strong backlinks keeps losing organic traffic: technical, content, updates or links. Splitting the drop into 'every page at once' versus 'a few pages' answers that before anyone opens a backlink tool. Run it as a short-25s duo reel.",
+      "hook": "Maya: \"Everyone told me to start a blog and wait. I just want one client.\" Floey: \"Then write one page for the words that client types.\"",
+      "why": "A r/juststart post (5 comments) describes a consultant who wrote one page for a very specific buyer keyword with 41 impressions a month, where the current results were weak, and says it has been number one on Google for 5 months. Those are the poster's own numbers, so keep them out of the hook. Flowra has no keyword volume database, so the reel must not suggest it finds keywords. Make it a 'short-25s' duo.",
       "sources": [
-        "https://www.reddit.com/r/bigseo/comments/1y1z1fq/regarding_seo/"
+        "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/"
       ]
     },
     {
-      "title": "Google indexed every service page except the ones that look like copies",
-      "channel": "reel",
-      "pillar": "problem",
-      "hook": "Google took every service page except the ones I actually need.",
-      "why": "The r/TechSEO poster (9 comments) submitted the URLs again and again, and only a few service pages with nearly the same layout stay out. We already covered pressing Request Indexing and reading the reason line, so this one teaches a new step. Put the skipped pages next to the indexed ones and give each page something only it says.",
-      "sources": [
-        "https://www.reddit.com/r/TechSEO/comments/1y22meb/google_wont_index_some_of_my_service_pages/"
-      ]
-    },
-    {
-      "title": "Old posts or new ones this week? Let the list of pages losing clicks set the split, not a fixed ratio",
+      "title": "Many client sites, old posts slipping on all of them: which one gets fixed Monday?",
       "channel": "linkedin",
       "pillar": "problem",
-      "hook": "At some point you're polishing posts nobody reads anymore. So how much of the week goes to old content?",
-      "why": "The r/content_marketing thread (12 comments) asks exactly this: what decides between updating a post and leaving it alone, and how much of the week goes to old work versus new. Our answer is to let the weekly list of pages losing clicks size the old-content work. Flowra's content decay report puts those pages in a queue, and it is on the Free plan.",
+      "hook": "Every client site has old posts slipping. The real question is which one you fix first, and age doesn't decide it.",
+      "why": "In r/bigseo (5 comments), someone asks how agencies handle old content across client sites: finding pages losing traffic, deciding what to update, and whether they use tools or Search Console and spreadsheets. Answer with this order: one decay queue per site, ranked by clicks already lost, with the biggest losses across all clients fixed first. Flowra's content decay report is on every plan, and Agency allows unlimited sites.",
       "sources": [
-        "https://www.reddit.com/r/content_marketing/comments/1y1lfvu/updating_old_content_vs_writing_new_how_do_you/"
+        "https://www.reddit.com/r/bigseo/comments/1y5p1r9/how_do_you_handle_updating_old_content_across/"
       ]
     },
     {
-      "title": "Want to know which of your pages AI answers cite? Bing already has a report for that",
+      "title": "Keep a dated change log, and log the plugin updates and deploys too, not just the content edits",
       "channel": "linkedin",
-      "pillar": "news",
-      "hook": "Most of the GEO checklist did nothing for one consultant who watched AI citations for over a year.",
-      "why": "The r/juststart post (36 comments) found that the pages AI answers cite are the ones that already rank, and it measured this with Bing Webmaster Tools' AI Performance report. Our GEO draft covered the 'already ranks' lesson, so this one teaches where to look it up. Then check in GA4 whether those cited pages get visits.",
+      "pillar": "problem",
+      "hook": "Traffic moves, and the first question is always \"what changed?\" Nobody on the team remembers.",
+      "why": "A r/SEO thread (11 comments) asks whether a dated change log has ever explained a ranking drop on sites where content, dev and plugin updates all touch things. The site-wide cliff thread shows why you need the date. Teach logging changes that aren't content (deploys, plugins, templates) so you can line them up against the day of a drop. Flowra lets you tag a change on a page, but it only compares before and after and is never a split test.",
       "sources": [
-        "https://www.reddit.com/r/juststart/comments/1xvaa37/i_tracked_which_of_my_own_pages_ai_assistants/"
+        "https://www.reddit.com/r/SEO/comments/1y8437x/do_you_keep_a_change_log_for_your_sites_and_has/",
+        "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/"
       ]
     },
     {
-      "title": "Just block every cloud server, they said. Then check which visitors you blocked too",
-      "channel": "x",
-      "pillar": "fun",
-      "hook": "Just block all of AWS, they said. Then nobody checked which bots they'd shut out along with it.",
-      "why": "The Roblox scraping thread (486 points, 281 comments) is full of people suggesting you block all traffic from the big cloud providers. Our own check found a host blocking GPTBot at the edge with HTTP 429 even though robots.txt allowed it. So test that the crawlers you want still get through before you turn on a blanket block, and watch your AI referral visits in GA4 afterwards.",
-      "sources": [
-        "https://open3dlab.com/news/roblox-downloaded-145-gb-of-models-from-our-sites/"
-      ]
-    },
-    {
-      "title": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
+      "title": "Update the old post or write a new one? Ask Search Console one question first",
       "channel": "carousel",
-      "pillar": "product",
-      "hook": "Someone says AI visits now match Google on one store. Your own GA4 can show whether that's true for you.",
-      "why": "An r/juststart title says AI traffic on one store is now almost 1 to 1 with Google. The post was removed, so treat it as a claim, not a finding. Flowra reads visits from ChatGPT, Perplexity and other assistants out of GA4 referrers, next to Search Console clicks. Be clear that it only counts visits that arrive, not answers that sent no click.",
+      "pillar": "problem",
+      "hook": "Before you write the new post, check whether Google already shows an old one of yours for that search.",
+      "why": "The r/content_marketing thread asks how to decide between updating and writing new, and whether to judge by traffic, rankings, conversions, freshness or effort. One check answers it: if one of your pages already gets impressions for the query, update that page. If none does, a new page has a reason to exist. This is a different step from our posts on choosing the action for one page and on duplicate posts.",
       "sources": [
-        "https://www.reddit.com/r/juststart/comments/1y170cc/has_ai_traffic_caught_up_with_google_on_your/"
+        "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
       ]
     }
   ]

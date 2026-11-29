@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T10:21:29.586Z",
+  "updated": "2026-11-29T11:03:03.029Z",
   "items": [
     {
       "date": "2026-10-06",
@@ -363,19 +363,6 @@
     },
     {
       "date": "2026-11-16",
-      "kind": "linkedin-post",
-      "title": "Traffic drop after an event: check the queries first",
-      "channels": [
-        "linkedin"
-      ],
-      "owner": "you",
-      "format": "image",
-      "status": "ready",
-      "note": "Text is ready; the image is made on the next drafts run.",
-      "file": "posts/linkedin/2026-11-16.md"
-    },
-    {
-      "date": "2026-11-16",
       "kind": "reel",
       "title": "Your comparison post is going sour",
       "channels": [
@@ -420,19 +407,6 @@
     },
     {
       "date": "2026-11-17",
-      "kind": "linkedin-post",
-      "title": "Client report: fixed pages, not post count",
-      "channels": [
-        "linkedin"
-      ],
-      "owner": "you",
-      "format": "carousel",
-      "status": "ready",
-      "note": "Text is ready; the image is made on the next drafts run.",
-      "file": "posts/linkedin/2026-11-17.md"
-    },
-    {
-      "date": "2026-11-17",
       "kind": "reel",
       "title": "Nearly every click comes from one post. Ask that post what Google already likes.",
       "channels": [
@@ -446,19 +420,6 @@
       "owner": "flowra",
       "ref": "r031-nearly-every-click-comes-from-one-post-a",
       "note": "On Instagram and Facebook. YouTube Shorts, LinkedIn and X: post the video by hand with the text in its pack."
-    },
-    {
-      "date": "2026-11-18",
-      "kind": "linkedin-post",
-      "title": "GEO checklist vs the page that already ranked",
-      "channels": [
-        "linkedin"
-      ],
-      "owner": "you",
-      "format": "image",
-      "status": "ready",
-      "note": "Text is ready; the image is made on the next drafts run.",
-      "file": "posts/linkedin/2026-11-18.md"
     },
     {
       "date": "2026-11-18",
@@ -491,19 +452,6 @@
       "owner": "you",
       "ref": "r038-a-client-says-ai-writes-the-posts-now-so",
       "note": "Approve or reject in Slack #social or here."
-    },
-    {
-      "date": "2026-11-19",
-      "kind": "linkedin-post",
-      "title": "New site missing from its own name search",
-      "channels": [
-        "linkedin"
-      ],
-      "owner": "you",
-      "format": "carousel",
-      "status": "ready",
-      "note": "Text is ready; the image is made on the next drafts run.",
-      "file": "posts/linkedin/2026-11-19.md"
     },
     {
       "date": "2026-11-19",
@@ -598,25 +546,6 @@
       "note": "Approve or reject in Slack #social or here."
     },
     {
-      "date": "2026-11-22",
-      "kind": "reel",
-      "title": "Maya & Floey: My ranking held and my clicks still fell: three checks before you blame your page",
-      "channels": [
-        "instagram",
-        "facebook",
-        "youtube",
-        "linkedin",
-        "x"
-      ],
-      "status": "making",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: My position didn't move, and my clicks still fell. (Floey: \"Then your page didn't get worse. The page above it changed.\")",
-      "sources": [
-        "https://revscope.co/blog/search-seo-geo-2026/",
-        "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11"
-      ]
-    },
-    {
       "date": "2026-11-23",
       "kind": "linkedin-post",
       "title": "Before you block all of AWS, test the crawlers you want",
@@ -632,7 +561,7 @@
     {
       "date": "2026-11-23",
       "kind": "reel",
-      "title": "Maya & Floey: The boss wants a site move with no traffic drop: list the pages that earn clicks before you write a single redirect",
+      "title": "My ranking held and my clicks still fell",
       "channels": [
         "instagram",
         "facebook",
@@ -640,12 +569,10 @@
         "linkedin",
         "x"
       ],
-      "status": "planned",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: My boss wants us on the new platform with no traffic drop at all.",
-      "sources": [
-        "https://www.reddit.com/r/TechSEO/comments/1y22q4d/how_do_we_replatform_without_losing_organic/"
-      ]
+      "status": "needs-you",
+      "owner": "you",
+      "ref": "r043-my-ranking-held-and-my-clicks-still-fell",
+      "note": "Approve or reject in Slack #social or here."
     },
     {
       "date": "2026-11-24",
@@ -663,7 +590,7 @@
     {
       "date": "2026-11-24",
       "kind": "reel",
-      "title": "Maya & Floey: Strong backlinks, falling traffic: first check whether it's every page or just a few",
+      "title": "The client wants a site move with zero traffic drop",
       "channels": [
         "instagram",
         "facebook",
@@ -671,12 +598,10 @@
         "linkedin",
         "x"
       ],
-      "status": "planned",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: My backlinks are great, so why is my traffic sliding?",
-      "sources": [
-        "https://www.reddit.com/r/bigseo/comments/1y1z1fq/regarding_seo/"
-      ]
+      "status": "needs-you",
+      "owner": "you",
+      "ref": "r044-the-client-wants-a-site-move-with-zero-t",
+      "note": "Approve or reject in Slack #social or here."
     },
     {
       "date": "2026-11-25",
@@ -694,7 +619,7 @@
     {
       "date": "2026-11-25",
       "kind": "reel",
-      "title": "Maya & Floey: Google indexed every service page except the ones that look like copies",
+      "title": "Strong backlinks, falling traffic",
       "channels": [
         "instagram",
         "facebook",
@@ -702,12 +627,10 @@
         "linkedin",
         "x"
       ],
-      "status": "planned",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Google took every service page except the ones I actually need.",
-      "sources": [
-        "https://www.reddit.com/r/TechSEO/comments/1y22meb/google_wont_index_some_of_my_service_pages/"
-      ]
+      "status": "needs-you",
+      "owner": "you",
+      "ref": "r045-strong-backlinks-falling-traffic-before-",
+      "note": "Approve or reject in Slack #social or here."
     },
     {
       "date": "2026-11-26",
@@ -721,24 +644,6 @@
       "status": "ready",
       "note": "Text is ready; the image is made on the next drafts run.",
       "file": "posts/linkedin/2026-11-26.md"
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "reel",
-      "title": "Maya & Floey: Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
-      "channels": [
-        "instagram",
-        "facebook",
-        "youtube",
-        "linkedin",
-        "x"
-      ],
-      "status": "planned",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Someone says AI visits now match Google on one store. Your own GA4 can show whether that's true for you.",
-      "sources": [
-        "https://www.reddit.com/r/juststart/comments/1y170cc/has_ai_traffic_caught_up_with_google_on_your/"
-      ]
     },
     {
       "date": "2026-11-27",
@@ -756,7 +661,7 @@
     {
       "date": "2026-11-27",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Google indexed every service page except the near-copies",
       "channels": [
         "instagram",
         "facebook",
@@ -764,14 +669,15 @@
         "linkedin",
         "x"
       ],
-      "status": "planned",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "status": "needs-you",
+      "owner": "you",
+      "ref": "r047-google-indexed-every-service-page-except",
+      "note": "Approve or reject in Slack #social or here."
     },
     {
       "date": "2026-11-28",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
       "channels": [
         "instagram",
         "facebook",
@@ -779,14 +685,15 @@
         "linkedin",
         "x"
       ],
-      "status": "planned",
-      "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "status": "needs-you",
+      "owner": "you",
+      "ref": "r048-is-ai-traffic-catching-up-with-google-on",
+      "note": "Approve or reject in Slack #social or here."
     },
     {
       "date": "2026-11-29",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Maya & Floey: The boss read the AI traffic headline. Check your own question searches before you panic.",
       "channels": [
         "instagram",
         "facebook",
@@ -794,9 +701,13 @@
         "linkedin",
         "x"
       ],
-      "status": "planned",
+      "status": "making",
       "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Maya: \"My boss read that AI answers are eating search traffic and wants to know if it's us.\" Floey: \"Then look at your question searches, not the headline.\"",
+      "sources": [
+        "https://revscope.co/blog/search-seo-geo-2026/",
+        "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11"
+      ]
     },
     {
       "date": "2026-11-30",
@@ -814,7 +725,7 @@
     {
       "date": "2026-11-30",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Maya & Floey: A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
       "channels": [
         "instagram",
         "facebook",
@@ -824,24 +735,28 @@
       ],
       "status": "planned",
       "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Maya: \"My whole site fell off Google in an hour, even for my own name.\" Floey: \"That's a cliff, not a slide. What changed that day?\"",
+      "sources": [
+        "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/"
+      ]
     },
     {
       "date": "2026-12-01",
       "kind": "linkedin-post",
-      "title": "LinkedIn post (no topic yet)",
+      "title": "Which client's slipping post gets fixed Monday",
       "channels": [
         "linkedin"
       ],
       "owner": "you",
       "format": "carousel",
-      "status": "planned",
-      "note": "No unused topic this week: the Sunday listening run brings new ones. Document post (PDF carousel): the format with the most reach on LinkedIn in 2026."
+      "status": "ready",
+      "note": "Text is ready; the image is made on the next drafts run.",
+      "file": "posts/linkedin/2026-12-01.md"
     },
     {
       "date": "2026-12-01",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Maya & Floey: Maya's best post had enough: she rewrote the part Google liked",
       "channels": [
         "instagram",
         "facebook",
@@ -851,24 +766,28 @@
       ],
       "status": "planned",
       "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Caption: \"Your best post had enough.\" Maya refreshed the whole thing, and the section that earned its clicks is gone.",
+      "sources": [
+        "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
+      ]
     },
     {
       "date": "2026-12-02",
       "kind": "linkedin-post",
-      "title": "LinkedIn post (no topic yet)",
+      "title": "Change log: log deploys and plugins, not just content",
       "channels": [
         "linkedin"
       ],
       "owner": "you",
       "format": "image",
-      "status": "planned",
-      "note": "No unused topic this week: the Sunday listening run brings new ones. Text post with one image card."
+      "status": "ready",
+      "note": "Text is ready; the image is made on the next drafts run.",
+      "file": "posts/linkedin/2026-12-02.md"
     },
     {
       "date": "2026-12-02",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Maya & Floey: Myth: a small business needs a blog. Sometimes it needs one page for the exact words a buyer types.",
       "channels": [
         "instagram",
         "facebook",
@@ -878,24 +797,28 @@
       ],
       "status": "planned",
       "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Maya: \"Everyone told me to start a blog and wait. I just want one client.\" Floey: \"Then write one page for the words that client types.\"",
+      "sources": [
+        "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/"
+      ]
     },
     {
       "date": "2026-12-03",
       "kind": "linkedin-post",
-      "title": "LinkedIn post (no topic yet)",
+      "title": "Update or write new: one Search Console check first",
       "channels": [
         "linkedin"
       ],
       "owner": "you",
       "format": "carousel",
-      "status": "planned",
-      "note": "No unused topic this week: the Sunday listening run brings new ones. Document post (PDF carousel): the format with the most reach on LinkedIn in 2026."
+      "status": "ready",
+      "note": "Text is ready; the image is made on the next drafts run.",
+      "file": "posts/linkedin/2026-12-03.md"
     },
     {
       "date": "2026-12-03",
       "kind": "reel",
-      "title": "Maya & Floey: Flowra picks today's situation",
+      "title": "Maya & Floey: Update the old post or write a new one? Ask Search Console one question first",
       "channels": [
         "instagram",
         "facebook",
@@ -905,19 +828,23 @@
       ],
       "status": "planned",
       "owner": "flowra",
-      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening. Likely situation from listening: Before you write the new post, check whether Google already shows an old one of yours for that search.",
+      "sources": [
+        "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
+      ]
     },
     {
       "date": "2026-12-04",
       "kind": "linkedin-post",
-      "title": "LinkedIn post (no topic yet)",
+      "title": "Cliff vs slide: a one-hour sitewide drop means find what changed that hour",
       "channels": [
         "linkedin"
       ],
       "owner": "you",
       "format": "image",
-      "status": "planned",
-      "note": "No unused topic this week: the Sunday listening run brings new ones. Text post with one image card."
+      "status": "ready",
+      "note": "Text is ready; the image is made on the next drafts run.",
+      "file": "posts/linkedin/2026-12-04.md"
     },
     {
       "date": "2026-12-04",
@@ -967,14 +894,15 @@
     {
       "date": "2026-12-07",
       "kind": "linkedin-post",
-      "title": "LinkedIn post (no topic yet)",
+      "title": "Refresh the stale parts, keep the sections that earn clicks",
       "channels": [
         "linkedin"
       ],
       "owner": "you",
       "format": "image",
-      "status": "planned",
-      "note": "No unused topic this week: the Sunday listening run brings new ones. Text post with one image card."
+      "status": "ready",
+      "note": "Text is ready; the image is made on the next drafts run.",
+      "file": "posts/linkedin/2026-12-07.md"
     },
     {
       "date": "2026-12-07",
@@ -994,14 +922,17 @@
     {
       "date": "2026-12-08",
       "kind": "linkedin-post",
-      "title": "LinkedIn post (no topic yet)",
+      "title": "Myth: a small business needs a blog. Sometimes it needs one page for the exact words a buyer types.",
       "channels": [
         "linkedin"
       ],
       "owner": "you",
       "format": "carousel",
       "status": "planned",
-      "note": "No unused topic this week: the Sunday listening run brings new ones. Document post (PDF carousel): the format with the most reach on LinkedIn in 2026."
+      "note": "From social listening: A r/juststart post (5 comments) describes a consultant who wrote one page for a very specific buyer keyword with 41 impressions a month, where the current results were weak, and says it has been number one on Google for 5 months. Those are the poster's own numbers, so keep them out of the hook. Flowra has no keyword volume database, so the reel must not suggest it finds keywords. Make it a 'short-25s' duo. Document post (PDF carousel): the format with the most reach on LinkedIn in 2026.",
+      "sources": [
+        "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/"
+      ]
     },
     {
       "date": "2026-12-08",
@@ -1116,6 +1047,171 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "linkedin-post",
+      "title": "LinkedIn post (no topic yet)",
+      "channels": [
+        "linkedin"
+      ],
+      "owner": "you",
+      "format": "image",
+      "status": "planned",
+      "note": "No unused topic this week: the Sunday listening run brings new ones. Text post with one image card."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "linkedin-post",
+      "title": "LinkedIn post (no topic yet)",
+      "channels": [
+        "linkedin"
+      ],
+      "owner": "you",
+      "format": "carousel",
+      "status": "planned",
+      "note": "No unused topic this week: the Sunday listening run brings new ones. Document post (PDF carousel): the format with the most reach on LinkedIn in 2026."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "linkedin-post",
+      "title": "LinkedIn post (no topic yet)",
+      "channels": [
+        "linkedin"
+      ],
+      "owner": "you",
+      "format": "image",
+      "status": "planned",
+      "note": "No unused topic this week: the Sunday listening run brings new ones. Text post with one image card."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "linkedin-post",
+      "title": "LinkedIn post (no topic yet)",
+      "channels": [
+        "linkedin"
+      ],
+      "owner": "you",
+      "format": "carousel",
+      "status": "planned",
+      "note": "No unused topic this week: the Sunday listening run brings new ones. Document post (PDF carousel): the format with the most reach on LinkedIn in 2026."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "linkedin-post",
+      "title": "LinkedIn post (no topic yet)",
+      "channels": [
+        "linkedin"
+      ],
+      "owner": "you",
+      "format": "image",
+      "status": "planned",
+      "note": "No unused topic this week: the Sunday listening run brings new ones. Text post with one image card."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reel",
+      "title": "Maya & Floey: Flowra picks today's situation",
+      "channels": [
+        "instagram",
+        "facebook",
+        "youtube",
+        "linkedin",
+        "x"
+      ],
+      "status": "planned",
+      "owner": "flowra",
+      "note": "A Maya & Floey sitcom reel, made at 10:30 India time and sent to Slack #social for your ✅; after it, Instagram, Facebook and YouTube that evening."
+    },
+    {
+      "date": "2026-12-20",
       "kind": "reel",
       "title": "Maya & Floey: Flowra picks today's situation",
       "channels": [
