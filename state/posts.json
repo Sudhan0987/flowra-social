@@ -751,6 +751,17 @@
    "idea": "The boss read the AI traffic headline. Check your own question searches before you panic.",
    "style": "duo",
    "run": 46271411207
+  },
+  {
+   "id": "r050-a-cliff-is-not-a-slow-slide-maya-s-whole",
+   "status": "failed",
+   "topic": "A cliff is not a slow slide: Maya's whole site drops off Google in an hour, even for her own name, and the cause is one setting she changed that day, not her writing.",
+   "format": "duo-sitcom",
+   "madeAt": "2026-11-30T17:18:30.145Z",
+   "seconds": 29,
+   "reason": "Frames 00–01, 09 (claim): The reel says the whole site vanished from Google in an hour, and that ticking WordPress's 'Discourage search engines' caused it. That timing isn't true. A noindex tag only removes a page after Google crawls it again. A small blog's home page might drop within a day, but every page, the deep ones included, takes days or weeks. Floey's 'Every page at once? That's a cliff' and the button line both treat the one-hour wipe as fact. Bloggers who know SEO will notice and say ",
+   "idea": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
+   "style": "duo"
   }
  ]
 }
