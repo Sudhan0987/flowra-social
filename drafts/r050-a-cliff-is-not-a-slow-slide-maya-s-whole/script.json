@@ -1,0 +1,93 @@
+{
+ "title": "The Cliff",
+ "hookPattern": "The voiced frustration",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "My whole site vanished from Google in an hour. Even my name!",
+   "emotion": "worried",
+   "visual": "Frame 0, cutaway already up: screenInsert 'Search Console · Last 24 hours', hourly axis labelled large ('hourly'), the line runs flat and then drops straight down in one step, tone bad, with the red drop already on screen when the first frame shows. Maya's voice starts over it. On 'Even my name!' the insert swings out to wide, day room: Maya pose panic, expr panic, jolt, and the '!' mark pops by her head only now that the insert is gone. Floey on the laptop lid (floeyLaptop), mood think, looking down at her."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.2,
+   "say": "Every page at once? That's a cliff, not a fade.",
+   "emotion": "playful",
+   "visual": "floey two-shot: Floey tilts her head with a dry chip sound, then gives a slow blink. Maya, at the edge of the frame, changes to expr worried and looks towards Floey."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "So it's the update. Google hates me.",
+   "emotion": "warm",
+   "visual": "maya shot: Maya pose type, expr annoyed, angry typing sfx as she glares at the screen like it's a person. On 'Google hates me' cut to wide: Floey on the lid tilts her head the other way, unimpressed."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.4,
+   "say": "Or you changed something today. Check your home page in Search Console's inspection tool.",
+   "emotion": "playful",
+   "caption": "Or you changed something today. Check your home page in Search Console's URL Inspection.",
+   "visual": "wide: on the first word, Maya switches to pose think, expr surprised. Floey takes off from the lid with a wing-whirr sfx and hovers by Maya's head. On 'Search Console' Maya goes to pose type, expr worried, with a typing sfx as she enters her home page address. Floey hovers beside her, looking at the screen."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.5,
+   "say": "Indexing allowed? No. No index detected...",
+   "emotion": "curious",
+   "caption": "Indexing allowed? No. 'noindex' detected...",
+   "visual": "Cutaway, listInsert 'URL Inspection · home page': three rows tick in one by one, each with a soft tk sfx. 'URL is on Google?' No (bad). 'Crawl allowed?' Yes (good). 'Indexing allowed?' No: 'noindex' detected (bad), and on it the highlight ring grows (hiK). Maya's reading voice slows on the last row."
+  },
+  {
+   "role": "payoff",
+   "speaker": "maya",
+   "pause": 0.5,
+   "say": "Oh. The redesign. I ticked discourage search engines.",
+   "emotion": "worried",
+   "caption": "Oh. The redesign. I ticked 'Discourage search engines'.",
+   "visual": "mayaTight: expr surprised on 'Oh.', a slow realisation. On 'ticked' she switches to pose facepalm, expr sad. In the pause after the line: cutaway listInsert 'Settings · Reading', one row 'Discourage search engines' with value 'Unticked', tone good, plus a click sfx."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.7,
+   "say": "Google doesn't hate you, Maya. You asked it to leave.",
+   "emotion": "proud",
+   "visual": "floey two-shot: Floey perches back on the lid and delivers the line to Maya, not to the camera. Maya listens with expr annoyed. After the line, cut to wide and hold for about two seconds of silent acting before the end card (push END): Maya, relieved, picks up her mug and sips (sip sfx), freezes and grimaces because it's stone cold, then shrugs and drinks it anyway. Meanwhile Floey turns to the camera for one smug head tilt and a preen. Last frame: Maya gives the camera a flat, wordless look over the mug."
+  }
+ ],
+ "loopNote": "No loop needed for a duo reel. It ends on Floey's button, then Maya's silent cold-coffee sip and her flat look to camera, then the end card.",
+ "caption": "Maya's whole site fell off Google in one hour, even when she searched her own name. Her first thought: the update, and Google hates her.\n\nFloey's rule: when every page drops at once, look at site-wide things before you touch your writing. Ask what changed today. In Search Console, put your home page into URL Inspection and read the \"Indexing allowed?\" line. Also check the Manual Actions and Security Issues reports. On WordPress, open Settings, Reading and make sure \"Discourage search engines\" isn't ticked. Ticking it adds a noindex to your whole site.\n\nSend this to the friend who just redesigned their site. Who else has ticked that box and forgotten? (Maya and Floey are from Flowra.)",
+ "hashtags": [
+  "#seo",
+  "#wordpress",
+  "#searchconsole",
+  "#bloggingtips",
+  "#blogger"
+ ],
+ "sticky": 52,
+ "id": "r050-a-cliff-is-not-a-slow-slide-maya-s-whole",
+ "format": "duo-sitcom",
+ "goal": "send",
+ "topic": "A cliff is not a slow slide: Maya's whole site drops off Google in an hour, even for her own name, and the cause is one setting she changed that day, not her writing.",
+ "editorNotes": [
+  "Story truth, beats 1 and 6. The whole reel blames a one-hour, whole-site cliff on the Discourage box. The facts don't support that timing. Google drops a noindexed page when it recrawls that page, so a site-wide noindex usually empties out over days as pages get recrawled. The home page and her name searches can go fast, but not every post in one hour. The same fact also says page-level issues cause the slower drop. r/TechSEO viewers will catch this in the comments, which kills the send. Fix the timing without adding new claims: (a) change the hook to something like 'My site's vanishing from Google since the redesign. Even my name!' and have the hourly chart drop hard over a few hours, not in one step; or (b) keep the cliff and let the inspection find a cause the facts do tie to a sudden, site-wide drop. Don't tie the noindex to a one-hour total wipeout.",
+  "Beat 3 'So it's the update. Google hates me.' is marked emotion 'warm'. Maya is sulky and dramatic here, and her face is annoyed, so a warm delivery reads as content and kills the push-back. Use 'worried', or 'ominous' for the mock-tragic 'Google hates me'.",
+  "Beat 4 asks for 'pose think', which isn't a Maya pose. Thinking is pose 'chin', and 'think' is an expression. It also asks for a 'wing-whirr sfx', which isn't a sound kind. Use 'flutter' for Floey's take-off. The animator can't build either as written.",
+  "Beat 6 puts the 'Settings · Reading' cutaway (swing in, a row with 'Unticked', a click) inside a 0.5 s pause. Nobody can read it, and it fights the cut to the button shot. Either make the pause about 1.5 to 2 s so the insert can land and be read, or cut the insert and show the fix with a click sfx and Maya's 'type' pose.",
+  "(polish) The button is crowded and has two endings. In about 2 s Maya sips, freezes, grimaces, shrugs, drinks anyway and looks flat at camera, while Floey turns to camera, tilts and preens. Two characters doing a camera look at once splits the laugh. Pick one: Maya's cold-coffee sip and flat look, with Floey just watching her. Also, Floey 'perches back on the lid' while she delivers the punchline. Land her in the pause before the line so nothing pulls focus from 'You asked it to leave.'",
+  "(polish) Two running jokes in one reel ('Google hates me' with Floey answering for Google, plus the cold coffee). The cast rules say one every few reels, never all at once. The Google callback is the real button, so the coffee is extra. If you keep the coffee, set it up: draw DUO.mug() on the desk from the start so it isn't a new prop at the end, and stop drawing it once her pose is 'mug'.",
+  "(polish) The beat 4 caption doesn't match the voice: spoken 'Search Console's inspection tool', caption 'Search Console's URL Inspection'. Make them say the same thing, ideally the real name: 'Check your home page in Search Console's URL Inspection tool.' Said aloud, 'Search Console's inspection tool' is also a mouthful for the fewest-words character. Shorter: 'Or you changed something today. Inspect your home page.' The insert title already names the tool.",
+  "(polish) Hook: 'Even my name!' could read as her name being deleted. To a stranger in 2 seconds, 'Even for my own name!' says she searched it. Also mark the hook 'excited' (fast, high) rather than 'worried'. The cast says Maya is faster and higher when she panics, and the visual is full panic.",
+  "(polish) Beat 5 'Indexing allowed? No. No index detected...' will sound like the stutter 'No no index'. Try 'Indexing allowed... no. Noindex detected.' with a beat between the parts. The first row label 'URL is on Google?' is clumsy too. The tool's own wording is the status 'URL is not on Google', so show that as the row ('Status' : 'URL is not on Google', bad).",
+  "(polish) Length. 68 spoken words plus 2.8 s of pauses, about 2 s of silent acting and the 1.6 s end card comes to roughly 30 to 32 s, against the brief's short-25s label. Trimming Floey's tip line and the end of the button gets it closer."
+ ],
+ "style": "duo",
+ "template": "../drafts/r050-a-cliff-is-not-a-slow-slide-maya-s-whole/scene.html"
+}

@@ -1,0 +1,10 @@
+{
+ "pass": false,
+ "problems": [
+  "Frames 00–01, 09 (claim): The reel says the whole site vanished from Google in an hour, and that ticking WordPress's 'Discourage search engines' caused it. That timing isn't true. A noindex tag only removes a page after Google crawls it again. A small blog's home page might drop within a day, but every page, the deep ones included, takes days or weeks. Floey's 'Every page at once? That's a cliff' and the button line both treat the one-hour wipe as fact. Bloggers who know SEO will notice and say so in the comments. Fix: change the hook to something like 'overnight' or 'since yesterday', and have the insert show the home page gone from a search for her name, not the whole site.",
+  "Frame 00: The first frame doesn't match the script. The script asks for a Search Console 'Last 24 hours' hourly chart with the red drop. The render shows a Google results card ('My blog, this morning #1 / right now Gone') instead. The card also says 'this morning', which doesn't support 'in an hour'. Pick one version and make the voice and the picture agree.",
+  "Frame 05: While Floey hovers, her beak touches Maya's forehead and hair, so they visibly overlap at phone size. It reads as Floey pecking Maya's head, not hovering beside her and looking at the screen. Move Floey a little left and up so there's clear space between them.",
+  "Frames 04–05: The caption says something different from the voice. Floey says 'Search Console's inspection tool' but the caption says 'Search Console's URL Inspection'. Viewers reading along will notice. Make the caption match the spoken words, or re-record the line to say 'URL Inspection'.",
+  "Frame 10: The ending gag isn't readable at this sample. Maya holds the mug at chest height and looks down, so there's no sip, cold-coffee grimace or flat look at the camera. Floey's eyes are shut and she isn't doing the smug tilt to camera. Check that the full sip → grimace → shrug → flat look to camera actually plays before the end card. If it doesn't, the button ending lands flat."
+ ]
+}

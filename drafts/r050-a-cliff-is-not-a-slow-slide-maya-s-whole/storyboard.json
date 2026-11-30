@@ -1,0 +1,257 @@
+{
+ "style": "Duo sitcom, Maya's room by day (window with a soft drifting cloud, shelf, plant, spark poster). Maya behind the desk in amber tones, Floey the hummingbird perched on the laptop lid (spark sticker). Warm daylight palette, red only for the bad news and green for the fix. One notification (the hook) and one laptop insert (the check). Flowra appears only in the end card.",
+ "panels": [
+  {
+   "beat": 0,
+   "at": 0,
+   "shot": "close",
+   "camera": "shake",
+   "subject": "mayaTight: Maya's face fills the frame, hands up by her head (pose panic), expr panic, eyes darting down to the laptop. The Search Console notification is already down at the top of the screen on frame one.",
+   "action": "The phone notification is already on screen as she blurts out her line. A small shake for real panic, and her pencil bun wobbles.",
+   "onScreenData": "Search Console: clicks fell to 0 today",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "buzz"
+    }
+   ]
+  },
+  {
+   "beat": 0,
+   "at": 2.1,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: the notification slides back up. Maya in panic pose with expr panic, and Floey perched on the laptop lid (floeyLaptop, facing Maya, mood think) looking down at her.",
+   "action": "On 'Even my name!' Maya jolts in her chair and the '!' mark pops up by her head. Floey only blinks.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 1,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: a closer two-shot favouring Floey on the lid. Maya at the frame edge (fully in frame, not sliced).",
+   "action": "Floey tilts her head with a dry little chip. Maya's face goes from panic to worried and her eyes move left to Floey.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 1,
+   "at": 1.4,
+   "shot": "close",
+   "camera": "static",
+   "subject": "floeyTight: Floey alone on the laptop lid.",
+   "action": "On 'a cliff, not a fade' Floey gives one slow, deadpan blink.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 2,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya alone, with Floey out of frame. Pose type, expr annoyed, eyes down on the laptop.",
+   "action": "She hammers the keys angrily and glares at the screen as if it were a person.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "at": 1.1,
+   "shot": "wide",
+   "camera": "whip",
+   "subject": "wide: Maya still glaring and typing. Floey on the lid.",
+   "action": "On 'Google hates me' we whip to the wide shot. Floey slowly tilts her head the other way, unimpressed.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "at": 0,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya switches to pose chin with expr surprised. Floey is on the lid, then in the air.",
+   "action": "Maya stops typing and her hand goes to her chin. Floey takes off from the lid and hovers by Maya's head (floeyHover) with a wing whirr.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "at": 2.6,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "A nudged wide two-shot: Maya with pose type and expr worried, and Floey hovering at her left, both looking at the laptop. Nobody sliced at the edge.",
+   "action": "On 'Search Console' Maya types her home page address in carefully. Floey leans in to watch the screen.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "at": 0,
+   "shot": "insert",
+   "camera": "static",
+   "subject": "Laptop screen cutaway (the reel's only insert), listInsert 'URL Inspection · home page'. Row 1: 'URL is on Google?' No (bad). Row 2: 'Crawl allowed?' Yes (good). Row 3: 'Indexing allowed?' No: 'noindex' detected (bad, hi).",
+   "action": "The insert swings in. The rows tick in one by one and the highlight ring grows around 'Indexing allowed?' as Maya's reading voice slows.",
+   "onScreenData": "noindex",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "whoosh"
+    },
+    {
+     "at": 0.5,
+     "kind": "pop"
+    },
+    {
+     "at": 1,
+     "kind": "pop"
+    },
+    {
+     "at": 1.5,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 0,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya's face fills the frame with expr surprised, eyes fixed on the screen.",
+   "action": "A slow push-in on 'Oh.' as it dawns on her. Her eyes widen and she goes very still.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 5,
+   "at": 1.4,
+   "shot": "close",
+   "camera": "static",
+   "subject": "mayaTight: Maya, pose facepalm, expr sad.",
+   "action": "On 'ticked' her hand slaps over her face and she slumps a little.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.05,
+     "kind": "bonk"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 3.2,
+   "shot": "medium",
+   "camera": "pull-out",
+   "subject": "maya: Maya in pose type with expr worried easing to neutral. A green stat pill appears by her head (x about 880, y about 610).",
+   "action": "In the pause after her line she clicks once, firmly, to untick the box. The 'Unticked' pill pops in as the fix. It fades out before the next shot.",
+   "onScreenData": "Unticked",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "pop"
+    },
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "floey: Floey glides back down and perches on the lid facing Maya. Maya at the frame edge with expr annoyed.",
+   "action": "Floey lands, folds her wings and says the line to Maya, not to the camera. Maya narrows her eyes as she listens.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 1.4,
+   "shot": "close",
+   "camera": "static",
+   "subject": "mayaTight: Maya's reaction, expr annoyed going to deadpan.",
+   "action": "On 'You asked it to leave' we cut to Maya's face, which sells the line. She has no comeback, purses her lips and gives one tiny defeated nod.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 6,
+   "at": 2.9,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: Maya in pose mug (the mug in her hand, no desk mug drawn), expr happy with relief. Floey on the lid, pivoting to front.",
+   "action": "Relieved, Maya lifts her mug and sips. At the same moment Floey turns to the camera for one smug head tilt.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 4,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya, pose mug, expr annoyed into a grimace, then pose shrug. Floey preening.",
+   "action": "Maya freezes mid-sip and grimaces because the coffee is stone cold. Then she shrugs and drinks it anyway. Floey preens a wing feather.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "boing"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 5,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya, pose mug, expr deadpan, eyes straight to the camera over the rim of the mug.",
+   "action": "A slow push-in to a flat, wordless look to camera. Hold, then hand off to the end card.",
+   "onScreenData": "",
+   "sfx": []
+  }
+ ],
+ "posterAt": 2.3
+}

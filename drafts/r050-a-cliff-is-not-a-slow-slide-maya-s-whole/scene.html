@@ -1,0 +1,318 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../../node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="../../brand/mascot/hum.js"></script>
+<script src="../../brand/mascot/floey.js"></script>
+<script src="../../brand/studio/props.js"></script>
+<script src="../../brand/cast/maya.js"></script>
+<script src="../../brand/cast/duo.js"></script>
+<script src="lines.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";src:url("../../reel/assets/SpaceGrotesk.woff2") format("woff2");font-weight:300 700}
+@font-face{font-family:"Public Sans";src:url("../../reel/assets/PublicSans.woff2") format("woff2");font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#efe6f3}svg{display:block}
+</style>
+</head><body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+// r050 "The Cliff". Duo style, day. The shape of reel/duo/template.html.
+// Frame one: her laptop, a Google search for her own blog's name: #1 this morning, gone now (what she
+// can really see; no hourly chart). The screen swings away on "Even my name!" (a jolt, a "!").
+// Floey, deadpan, in the two-shot with Maya reacting: a cliff, not a fade. Maya sulks ("Google hates me"), arms crossed. Floey flies up
+// by her head: check the home page in URL Inspection. Her screen: Indexing allowed? No, 'noindex'.
+// "Oh. The redesign." Facepalm. She unticks the box (Settings, Reading). Floey, back on the lid:
+// "You asked it to leave." Maya sips her coffee: stone cold. She drinks it anyway, then a flat
+// look down the lens. End card.
+["700 46px 'Space Grotesk'", "700 44px 'Space Grotesk'", "700 36px 'Public Sans'", "800 52px 'Public Sans'", "800 26px 'Public Sans'", "600 28px 'Public Sans'", "700 30px 'Public Sans'", "700 38px 'Space Grotesk'", "700 54px 'Space Grotesk'"].forEach((ft) => document.fonts.load(ft));
+const M = window.MOUTHS || {};
+const LINES = window.LINES;
+// the pause after each line, from the story
+const GAP = { hook0: 0.3, reframe1: 0.2, doubt2: 0.2, tip3: 0.4, check4: 0.5, payoff5: 0.5, button6: 0.7 };
+const { B, DUR: SPOKEN } = DUO.timing(LINES, M, GAP);
+const b = B, SH = DUO.SHOT, SP = DUO.SPOT;
+const at = (id, k) => b[id].start + k * b[id].len;      // a fraction k of the way through a line
+// the button's silent acting (the cold sip, the second sip, the flat look) plays out before the end card
+const END = Math.max(SPOKEN + 0.6, b.button6.end + 3.4), DUR = END + 1.6;
+
+// ---------- shots (the named shots, nudged so nobody is sliced) ----------
+const WIDE = { ...SH.wide };
+const MAYA_S = { camX: 735, camY: 820, zoom: 1.55 };
+const TIGHT = { camX: 640, camY: 845, zoom: 2.1 };
+const TIGHT_IN = { camX: 640, camY: 850, zoom: 2.3 };
+const FL = { camX: 510, camY: 1000, zoom: 1.3 };         // the Floey two-shot, nudged so the desk mug stays whole
+const FL_IN = { camX: 505, camY: 995, zoom: 1.36 };
+const FL_CLIFF = { camX: 520, camY: 985, zoom: 1.44 };  // the punch on "a cliff": both still whole in frame
+const TIP_IN = { camX: 545, camY: 975, zoom: 1.22 };    // the two-shot, pushed a little: Floey by her head
+
+// ---------- the cast ----------
+const F = FLOEY.create({ ...SP.floeyLaptop, facing: -1, mood: "think", perched: true, view: "side" });
+// typing: both hands reach left to the keyboard behind the laptop lid (the laptop sits to her side),
+// so her hands go behind the lid instead of tapping the bare desk; she leans into it a little
+const TYPE = { L: [105, 655], R: [178, 645], typing: 1 };
+const MY = MAYA.create({ ...SP.maya, expr: "panic", pose: TYPE, floey: F });
+const W = { ...MAYA_S, shk: 0, ins: 1, bang: 0, ins2: 0, rows: 0, ring: 0, ins3: 0, ring3: 0, fixed: 0, mugHeld: 0, end: 0 };
+const wt = gsap.timeline({ paused: true });
+// every change is a fromTo from where the last one on that value ended, so any frame seeks the same
+const last = {}, lastEnd = {};
+function key(t, vals, d = 0.3, ease = "power2.out") {
+  const from = {}, ks = Object.keys(vals);
+  let t0 = t;
+  for (const k of ks) { from[k] = k in last ? last[k] : W[k]; t0 = Math.max(t0, lastEnd[k] ?? 0); }
+  wt.fromTo(W, from, { ...vals, duration: d, ease, immediateRender: false }, t0);
+  for (const k of ks) { last[k] = vals[k]; lastEnd[k] = t0 + d; }
+}
+const cam = (s) => ({ camX: s.camX, camY: s.camY, zoom: s.zoom });
+const shot = (t, s, d = 0.6, ease = "power3.inOut") => key(t, cam(s), d, ease);
+const cutTo = (t, s) => key(t, cam(s), 0.001, "none");
+// Floey's eyes half shut (deadpan) and open again
+const lids = (t, v, d = 0.2) => F.tl.to(F.S, { squint: v, duration: d, ease: "power2.out" }, t);
+const slowBlink = (t) => { lids(t, 1, 0.16); lids(t + 0.34, 0.15, 0.22); };
+const F_MAYA = [0.7, -0.3], F_DOWN = [0.5, 0.8], F_SCREEN = [0.3, 1];
+const M_LAPTOP = [-0.5, 0.9], M_FLOEY = [-1, 0.2], M_FLOEY_UP = [-1, -0.1], M_CAM = [0, 0];
+const KEYS_X = 420, SCREEN_X = 540, MUG_X = 850;
+const HOV = { x: 345, y: 745 };                          // hovering by Maya's head, on her left, facing her
+const SIP = { ...MAYA.POSES.mug, R: [334, 392] };        // the mug at her lips; it is cold, so no steam
+const LOW = { ...MAYA.POSES.mug, R: [362, 470] };        // the mug held at her chin for the flat look
+// Maya's held stares, with no stray blink
+const STARE = [];
+const mayaState = MY.state;
+MY.state = (t) => {
+  const s = mayaState(t);
+  if (STARE.some(([a, z]) => t >= a && t <= z)) s.blink = 0;
+  if (s.expr === "panic") s.mouth = Math.min(s.mouth, 0.55);
+  return s;
+};
+
+// HOOK0: frame one, the problem already happening: her laptop screen, a search for her own blog's name,
+// "#1 this morning", "Gone" now, ringed red. Her voice over it (she is typing under it). On "Even my
+// name!" the screen swings away to the wide: hands fly up by her head, she jolts; a "!" by her bun.
+// Floey on the lid only blinks.
+const h = b.hook0.start;
+F.sfx(0.05, "boing", { x: SCREEN_X, gain: 0.6 });
+MY.look(0, ...M_LAPTOP, 0.01).leanTo(0, -5, 0.01).say(h, M.hook0 || [], "hook0");
+F.look(0, ...F_MAYA, 0.01);
+lids(0, 0.25, 0.01);
+const even = at("hook0", 0.7);
+cutTo(even - 0.5, WIDE);
+key(even - 0.3, { ins: 0 }, 0.28, "power2.in");
+F.sfx(even - 0.3, "whoosh");
+MY.pose(even - 0.12, "panic", 0.2).leanTo(even - 0.12, 0, 0.2).look(even - 0.3, 0.1, -0.2, 0.12).jolt(even);
+key(even, { shk: 1 }, 0.05, "none"); key(even + 0.1, { shk: 0 }, 0.35, "power2.out");
+key(even + 0.05, { bang: 1 }, 0.25, "back.out(2)");
+slowBlink(even + 0.45);
+
+// REFRAME1: the Floey two-shot, Maya whole at the right of frame. Floey tilts her head with a dry chip;
+// Maya's panic melts into worry and her eyes go to Floey. On "a cliff, not a fade" a quick push in on
+// the two of them: Floey's slow, deadpan blink; Maya's head pulls back.
+const r1 = b.reframe1.start;
+cutTo(r1 - 0.1, FL);
+shot(r1, FL_IN, 1.1, "sine.inOut");
+key(r1 + 0.2, { bang: 0 }, 0.25, "power2.in");
+F.look(r1 - 0.15, ...F_MAYA, 0.08).say(r1, M.reframe1 || [], "reframe1");
+F.tiltTo(r1 + 0.05, 13, 0.4).chips(r1 + 0.05, 1);
+MY.pose(r1 + 0.2, "rest", 0.4).expr(r1 + 0.25, "worried").look(r1 + 0.3, ...M_FLOEY, 0.15).tiltTo(r1 + 0.3, -3, 0.3);
+const cliff = at("reframe1", 0.5);
+shot(cliff, FL_CLIFF, 0.45, "power3.out");
+F.mood(cliff, "think");
+MY.leanTo(cliff + 0.1, 3, 0.3).tiltTo(cliff + 0.1, 5, 0.3);
+slowBlink(at("reframe1", 0.75));
+
+// DOUBT2: Maya alone. She turns on her laptop like it's a person, hammering the keys, annoyed. On
+// "Google hates me" whip to the wide: she sits back, arms crossed, sulking. Floey tilts the other way.
+const d2 = b.doubt2.start;
+cutTo(d2 - 0.08, MAYA_S);
+MY.expr(d2 - 0.05, "annoyed").pose(d2 - 0.05, TYPE, 0.25).leanTo(d2 - 0.05, -5, 0.25).look(d2, ...M_LAPTOP, 0.12).tiltTo(d2, 4, 0.25).say(d2, M.doubt2 || [], "doubt2");
+F.sfx(d2 + 0.05, "typing", { d: 0.8, x: KEYS_X });
+F.tiltTo(d2, 0, 0.2);
+const hates = at("doubt2", 0.48);
+shot(hates - 0.05, WIDE, 0.3, "power3.out");
+F.sfx(hates - 0.05, "whoosh", { gain: 0.6 });
+MY.pose(hates, "crossed", 0.3).leanTo(hates, -3, 0.35).tiltTo(hates, -6, 0.3).look(hates + 0.1, 0.4, 0.5, 0.15);
+F.tiltTo(hates + 0.2, -15, 0.35).look(hates + 0.2, ...F_MAYA, 0.1);
+lids(hates + 0.2, 0.5, 0.25);
+
+// TIP3: the wide, a slow push. "Or you changed something today": Maya's hand to her chin, surprised,
+// eyes up. Floey lifts off the lid and hovers by her head. On "Search Console" Maya types her home page
+// address in, worried; Floey looks down at the screen with her.
+const t3 = b.tip3.start;
+F.tiltTo(t3 - 0.1, 0, 0.15).mood(t3 - 0.1, "determined").say(t3, M.tip3 || [], "tip3");
+lids(t3 - 0.1, 0.1, 0.15);
+MY.expr(t3 + 0.05, "surprised").pose(t3 + 0.05, "chin", 0.35).leanTo(t3 + 0.05, 0, 0.3).tiltTo(t3 + 0.05, 3, 0.3).look(t3 + 0.1, ...M_FLOEY, 0.12);
+shot(t3 + 0.2, TIP_IN, 3.2, "sine.inOut");
+const lift = at("tip3", 0.2);
+F.takeoff(lift).move(lift + 0.3, HOV.x, HOV.y, 0.55, "power2.inOut");
+F.look(lift + 0.85, ...F_MAYA, 0.1);
+MY.look(lift + 0.5, ...M_FLOEY_UP, 0.25);
+const sc = at("tip3", 0.6);
+MY.expr(sc, "worried").pose(sc, TYPE, 0.3).leanTo(sc, -5, 0.3).look(sc + 0.05, ...M_LAPTOP, 0.15).nod(sc + 0.2, 1);
+F.sfx(sc + 0.15, "typing", { d: 1.1, x: KEYS_X });
+F.mood(sc + 0.1, "think").look(sc + 0.2, ...F_SCREEN, 0.15);
+const go = b.tip3.end + 0.02;
+F.sfx(go - 0.15, "click", { x: KEYS_X });
+
+// CHECK4: her screen, URL Inspection on the home page. The rows tick in one by one (a soft tk each);
+// she reads the last one, and on "No." its ring grows: 'noindex' detected.
+key(go, { ins2: 1 }, 0.32, "power3.out");
+F.sfx(go + 0.02, "whoosh");
+key(go + 0.25, { rows: 1 / 3 }, 0.2, "power2.out");
+F.sfx(go + 0.3, "tk", { x: SCREEN_X });
+const c4 = b.check4.start;
+key(c4 - 0.1, { rows: 2 / 3 }, 0.2, "power2.out");
+F.sfx(c4 - 0.05, "tk", { x: SCREEN_X });
+key(c4 + 0.3, { rows: 1 }, 0.2, "power2.out");
+F.sfx(c4 + 0.35, "tk", { x: SCREEN_X });
+MY.expr(c4 - 0.05, "think").say(c4, M.check4 || [], "check4");
+const no = at("check4", 0.42);
+key(no, { ring: 1 }, 0.35, "power2.out");
+F.sfx(no, "pop", { x: SCREEN_X });
+MY.expr(no, "worried");
+
+// PAYOFF5: hard cut, tight on Maya, a slow push. "Oh." surprised and very still; "The redesign" the
+// worry comes; on "ticked" the facepalm, sad, she slumps. Off screen Floey glides back to the lid.
+const p5 = b.payoff5.start;
+key(p5 - 0.25, { ins2: 0 }, 0.22, "power2.in");
+cutTo(p5 - 0.06, TIGHT);
+shot(p5, TIGHT_IN, b.payoff5.len, "sine.inOut");
+MY.expr(p5 - 0.05, "surprised").look(p5, ...M_LAPTOP, 0.1).say(p5, M.payoff5 || [], "payoff5");
+STARE.push([p5, p5 + 0.9]);
+MY.expr(at("payoff5", 0.25), "worried");
+const tick = at("payoff5", 0.48);
+MY.pose(tick, "facepalm", 0.22).expr(tick, "sad").slump(tick + 0.1, 0.45);
+F.sfx(tick + 0.18, "boing", { gain: 0.7 });
+F.mood(p5, "think").face(p5 + 0.2, -1).land(p5 + 0.3, SP.floeyLaptop.x, SP.floeyLaptop.y, 0.55);
+F.look(p5 + 1.0, ...F_MAYA, 0.1);
+
+// The fix, in the pause: her screen again, Settings, Reading. One click and the box is unticked (the
+// ring grows, a ding). Floey's line starts over it; the screen leaves before the punchline.
+const fx = b.payoff5.end - 0.02;
+MY.sit(fx, 0.3).leanTo(fx + 0.3, -5, 0.2).pose(fx, TYPE, 0.25).expr(fx, "think").look(fx, ...M_LAPTOP, 0.1);
+key(fx, { ins3: 1 }, 0.3, "power3.out");
+F.sfx(fx + 0.02, "whoosh");
+const clk = fx + 0.5;
+key(clk, { fixed: 1 }, 0.001, "none");
+key(clk, { ring3: 1 }, 0.3, "power2.out");
+F.sfx(clk, "click", { x: SCREEN_X });
+F.sfx(clk + 0.45, "ding", { x: SCREEN_X });
+
+// BUTTON6: the Floey two-shot. Floey, back on the lid, says it to Maya (not the camera). Maya listens,
+// annoyed. The settings screen leaves after "Maya." so "You asked it to leave." lands on both faces.
+const b6 = b.button6.start;
+cutTo(b6 - 0.3, FL);
+F.mood(b6 - 0.1, "happy").look(b6 - 0.1, ...F_MAYA, 0.08).say(b6, M.button6 || [], "button6");
+MY.expr(b6 + 0.1, "annoyed").pose(b6 + 0.1, "crossed", 0.3).leanTo(b6 + 0.1, 0, 0.3).look(b6 + 0.2, ...M_FLOEY, 0.12);
+const asked = at("button6", 0.52);
+key(asked - 0.32, { ins3: 0 }, 0.24, "power2.in");
+shot(asked - 0.05, FL_IN, 1.2, "sine.inOut");
+F.tiltTo(asked + 0.1, 10, 0.3);
+lids(asked + 0.1, 0.4, 0.2);
+MY.expr(at("button6", 0.82), "deadpan").nod(b.button6.end - 0.05, 1);
+
+// The silent button: the wide. Relieved, Maya picks up her mug (the desk mug goes) and sips. Freezes:
+// stone cold. A grimace. A tiny shrug, and she drinks it anyway. Floey just watches her, one slow blink.
+// Then tight on Maya for the flat look down the lens over the mug. Hold, then the end card.
+const e0 = b.button6.end + 0.1;
+cutTo(e0, WIDE);
+F.tiltTo(e0, 0, 0.2);
+lids(e0, 0.15, 0.2);
+MY.expr(e0, "happy").pose(e0 + 0.05, "mug", 0.3).look(e0 + 0.05, 0.3, 0.6, 0.12);
+key(e0 + 0.15, { mugHeld: 1 }, 0.001, "none");
+MY.pose(e0 + 0.4, SIP, 0.25);
+F.sfx(e0 + 0.55, "sip", { x: 700 });
+const cold = e0 + 0.9;
+MY.expr(cold, "annoyed").jolt(cold).look(cold, 0, 0.8, 0.1);
+F.sfx(cold + 0.4, "boing", { gain: 0.5 });
+slowBlink(cold + 0.3);
+MY.pose(cold + 0.25, "mug", 0.25).expr(cold + 0.55, "deadpan").tiltTo(cold + 0.5, 6, 0.2).tiltTo(cold + 0.75, 0, 0.25);
+MY.pose(cold + 0.7, SIP, 0.22);
+F.sfx(cold + 0.85, "sip", { x: 700 });
+const stare = cold + 1.25;
+MY.pose(stare, LOW, 0.3).look(stare, ...M_CAM, 0.15).expr(stare, "deadpan");
+shot(stare, TIGHT, 0.55, "power3.inOut");
+shot(stare + 0.6, TIGHT_IN, END - stare - 0.6, "sine.inOut");
+STARE.push([stare, END]);
+
+// END: the logo card drops in
+key(END, { end: 1 }, 0.5, "back.out(1.6)");
+F.sfx(END + 0.05, "thump");
+wt.set({}, {}, DUR);
+
+// ---------- her screens (example data, her own site) ----------
+// a strong ring over the one row that matters, on top of listInsert's own (which reads pale on a phone)
+function ringOver(k, i, hk, col = "#d24b4b") {
+  if (k <= 0.01 || hk <= 0.01) return "";
+  const ty = 1920 * (1 - Math.min(1, k)) * 0.6, y = 780 + i * 96;
+  return `<g transform="translate(0 ${ty.toFixed(1)})" opacity="${Math.min(1, k * 2, hk).toFixed(2)}"><rect x="120" y="${y + 2}" width="840" height="92" rx="20" fill="none" stroke="${col}" stroke-width="10"/></g>`;
+}
+// frame one: a Google search for her own blog's name. The top result this morning; gone now.
+// (What she can really see that fast. No hourly click chart: that data lags and would overclaim.)
+const search = () => DUO.listInsert(W.ins, 1, {
+  title: "Google · my blog's name",
+  hiK: 1,
+  rows: [
+    { label: "My blog, this morning", value: "#1", tone: "good" },
+    { label: "My blog, right now", value: "Gone", tone: "bad", hi: true },
+  ],
+}) + ringOver(W.ins, 1, 1);
+const inspect = () => DUO.listInsert(W.ins2, W.rows, {
+  title: "URL Inspection · home page",
+  hiK: W.ring,
+  rows: [
+    { label: "Status", value: "Not on Google", tone: "bad" },
+    { label: "Crawl allowed?", value: "Yes", tone: "good" },
+    { label: "Indexing allowed?", value: "No: 'noindex'", tone: "bad", hi: true },
+  ],
+}) + ringOver(W.ins2, 2, W.ring);
+const settings = () => DUO.listInsert(W.ins3, 1, {
+  title: "Settings · Reading",
+  hiK: W.ring3,
+  rows: [{ label: "Discourage search engines", value: W.fixed > 0.5 ? "Unticked" : "Ticked", tone: W.fixed > 0.5 ? "good" : "bad", hi: true }],
+}) + ringOver(W.ins3, 0, W.ring3, W.fixed > 0.5 ? "#2f9e62" : "#d24b4b");
+
+// ---------- world parts ----------
+// the rig draws every open mouth as a grin. On her upset faces, turn the open mouth over (arched top,
+// flat bottom) so a worried line reads as worry, not delight. (Same fix as r027 to r049.)
+const UPSET = new Set(["panic", "worried", "annoyed", "sad", "surprised", "deadpan", "think"]);
+const MOUTH_RE = /<path d="(M[^"]+Z)" fill="#5a1f22"[^>]*\/>\s*<clipPath id="mq\d+"><path d="[^"]+"\/><\/clipPath>\s*<g clip-path="url\(#mq\d+\)">(<ellipse[^>]*\/>)<rect[^>]*\/><\/g>/;
+function frown(s, e) {
+  if (!UPSET.has(e)) return s;
+  const sy = e === "deadpan" ? 0.5 : e === "annoyed" ? 0.42 : e === "think" ? 0.6 : 1;
+  return s.replace(MOUTH_RE, (all, d, tongue) => {
+    const ys = d.match(/-?\d+(\.\d+)?/g).map(Number).filter((_, i) => i % 2);
+    const lo = Math.min(...ys), hi = Math.max(...ys), mid = (lo + hi) / 2;
+    return `<g transform="translate(0 ${mid.toFixed(1)}) scale(1 ${(-sy).toFixed(2)}) translate(0 ${(-mid).toFixed(1)})">${all.replace(tongue, "")}</g>`;
+  });
+}
+const STEAM = /<path d="M-12,-12 q-8,-12 0,-24 M8,-12 q-8,-12 0,-24"[^>]*\/>/;
+const mayaSvg = (t) => `<g data-maya="1">${frown(MY.svg(t), MY.state(t).expr).replace(STEAM, "")}</g>`;
+// Floey is drawn only when her body is in the frame (no stray beak tip in Maya's close-ups),
+// and Maya only when more than a sliver of her is (none in Floey's close shot)
+const view = (t) => { const s = W.shk * Math.sin(t * 72) * 7; return { camX: W.camX + s, camY: W.camY + s * 0.4, zoom: W.zoom }; };
+const floeyVisible = (t, V) => { const p = F.pose(t), x = 540 + (p.x - V.camX) * V.zoom; return x > -60 && x < 1140; };
+const mayaVisible = (V) => V.camX + 540 / V.zoom > 560;
+
+window.render = function (t) {
+  wt.seek(Math.min(DUR, t), false);
+  const V = view(t);
+  const world = DUO.room(t) + (mayaVisible(V) ? mayaSvg(t) : "") + DUO.deskFront() + DUO.laptop()
+    + (W.mugHeld < 0.5 ? DUO.mug(MUG_X) : "")
+    + (floeyVisible(t, V) ? F.svg(t) : "")
+    + DUO.mark("!", 840, 650, W.bang, t);
+  // captions wait while a screen cutaway is travelling, so a caption never sits on its title
+  const moving = [W.ins2, W.ins3].some((k) => k > 0.01 && k < 0.99) || (W.ins > 0.01 && W.ins < 0.99);
+  document.getElementById("stage").innerHTML = DUO.cam(world, V)
+    + search() + inspect() + settings()
+    + (W.end < 0.5 && !moving ? DUO.captions(LINES, B, t) : "")
+    // a quick opaque wash first, so the end card never sits over a faded room
+    + (W.end > 0.01 ? `<rect width="1080" height="1920" fill="#fffaf2" opacity="${Math.min(1, W.end * 4).toFixed(2)}"/>` : "")
+    + DUO.endCard(W.end, t);
+};
+window.DURATION = DUR;
+window.SOUND = () => ({ ...F.sound(DUR), style: "duo", musicFile: "assets/music/mk162.mp3" });
+window.CAMERA = (t) => { wt.seek(Math.min(DUR, t), false); return view(t); };
+window.FLOEY = F;
+window.BEATS = B;
+window.STYLE = "duo";
+window.render(0);
+document.fonts.ready.then(() => window.render(0));
+</script></body></html>

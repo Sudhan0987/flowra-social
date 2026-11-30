@@ -1,0 +1,59 @@
+{
+ "topic": "A cliff is not a slow slide: Maya's whole site drops off Google in an hour, even for her own name, and the cause is one setting she changed that day, not her writing.",
+ "angle": "Maya sees Search Console's hourly chart go off a cliff and wants to rewrite every post. Floey reads the shape: a whole-site drop in an hour is not a slow content fade, so ask what changed that day. Maya inspects her home page, the tool says indexing is blocked by a noindex, and she remembers ticking WordPress's \"Discourage search engines\" box during her redesign. The step the viewer learns: read the shape of the drop and check the site-wide switches before you touch the content.",
+ "whyNow": "On r/TechSEO this week (24 comments), the owner of a two-month-old site says hourly impressions fell to almost nothing within one hour on Nov 26, even for their brand name, and asks what to check next. It also lands right after a busy stretch of updates: Google's Search Status Dashboard shows the November 2026 core update starting 10 Nov and running 13 days and 20 hours, and a December 2026 core update entry posted 24 Nov. So many owners will blame \"the update\" for any drop. Search Console's hourly 24-hour view is what makes a cliff like this visible within hours. Suggested experiment label: short-25s (about 25 seconds, no number in the hook).",
+ "goal": "send",
+ "audience": "Solo bloggers and small content site owners on WordPress, plus freelancers and small agency people who run client sites and get the \"we've vanished from Google\" message. Most of them have opened Search Console to a scary chart and wanted to rewrite everything before checking whether something simple broke.",
+ "facts": [
+  {
+   "fact": "Demand: in a r/TechSEO thread (24 comments) titled about a whole site falling out of Google within an hour, the owner of a two-month-old site says hourly impressions fell from about 50 to about 1 within one hour on Nov 26, even for their brand name, and asks what to check next. These are the poster's own numbers and the cause is not confirmed, so the reel must not claim to know what happened to that site.",
+   "source": "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/ (via the 2026-11-29 social listening report; the page could not be fetched directly)"
+  },
+  {
+   "fact": "Google's guide to traffic drops says technical issues can be site-wide (for example, your website is down) or page-wide, and that page-level issues cause a slower drop in traffic.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "Google's guide lists the main causes of a drop: algorithmic updates, technical issues, security issues, spam issues (manual actions), seasonality and changing interests, site moves, and reporting glitches. It shows sketch charts with different shapes for each and says the main Performance chart is 'the best way to understand what happened to your traffic.'",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "The same guide's sketches put a large, sudden drop under 'algorithmic update, site-wide security or spam issue', so a cliff does not prove the cause on its own. That is why the next step is to check the site-wide switches and reports, not to rewrite content.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "For a site that has gone missing from Google, Search Console's troubleshooting guide says: search site: plus your homepage URL, check the Manual Actions report and the Security Issues report, and check whether someone filed a URL removal request. It also lists robots.txt rules and noindex rules as causes of lost traffic.",
+   "source": "https://support.google.com/webmasters/answer/9079473?hl=en"
+  },
+  {
+   "fact": "Search Console's '24 hours' view shows data from the last available 24 hours on an hourly graph, with a delay of only a few hours. It is in the Search results, Discover and Google News performance reports.",
+   "source": "https://developers.google.com/search/blog/2024/12/recent-data-search-console"
+  },
+  {
+   "fact": "The URL Inspection tool shows whether a URL is on Google ('URL is not on Google' means it can't appear in Search results), whether crawling is allowed or blocked by robots.txt, and whether indexing is allowed: 'If indexing is disallowed, the reason is shown here, and the page won't appear in Google Search results.' It also has a live test that fetches the URL in real time.",
+   "source": "https://support.google.com/webmasters/answer/9012289"
+  },
+  {
+   "fact": "With a noindex rule, Google drops the page entirely from Google Search results, whether or not other sites link to it.",
+   "source": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+  },
+  {
+   "fact": "WordPress's Settings > Reading screen has a 'Discourage search engines from indexing this site' box. Since WordPress 5.3, ticking it adds a noindex,nofollow robots meta tag to the site's head.",
+   "source": "https://wordpress.org/documentation/article/settings-reading-screen/"
+  },
+  {
+   "fact": "Google's Search Status Dashboard lists the November 2026 core update as starting 10 Nov 2026 and lasting 13 days, 20 hours, and shows a 'December 2026 core update' entry dated 24 Nov 2026. It lists no crawling or indexing incidents in November 2026.",
+   "source": "https://status.search.google.com/summary"
+  },
+  {
+   "fact": "Maya's story (she ticked the Discourage box during a redesign) is a fictional example built from the documented WordPress setting. It is not the Reddit poster's cause and not a claim about how often this happens.",
+   "source": "Flowra finding (example framing; WordPress setting sourced at https://wordpress.org/documentation/article/settings-reading-screen/)"
+  }
+ ],
+ "visualIdea": "Two screen cutaways carry the reel. First, a DUO.screenInsert titled \"Search Console · Last 24 hours\": an hourly line that runs flat and then falls straight down in one step (tone bad), with Maya's jolt and a \"!\" mark. Floey answers it with a dry \"That's a cliff.\" Then a DUO.listInsert titled \"URL Inspection · home page\" with three real rows: \"URL is on Google?\" No (bad), \"Crawl allowed?\" Yes (good), \"Indexing allowed?\" \"No: 'noindex' detected\" (bad, hi ring grows). Maya does a slow \"Oh.\" in mayaTight, then facepalms. Floey sits on the laptop lid the whole time (floeyLaptop, day room). For the button, Maya picks up her mug, sips, and finds it cold.",
+ "pillar": "problem",
+ "instinct": "My whole site vanished in an hour, so Google must hate my content now and I need to rewrite every post (or it's the update).",
+ "flip": "Google's own guide says page-level problems cause a slower drop, and its first checks for a site that suddenly goes missing are site-wide ones (Manual Actions, Security Issues, removals, noindex and robots.txt), so a one-hour cliff calls for asking \"what changed today?\" and inspecting your home page, not rewriting posts.",
+ "idea": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
+ "style": "duo"
+}
