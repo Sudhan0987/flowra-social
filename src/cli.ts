@@ -200,7 +200,10 @@ async function make(state: State, arg?: string): Promise<void> {
     return;
   }
   const slack = await postDraft(r.mp4, message(story as unknown as Script, r.seconds, style.name));
-  state.posts.push({ id, status: "draft", topic: brief.topic, format: story.format, madeAt: new Date().toISOString(), seconds: Math.round(r.seconds), slack, idea, experiment, style: style.id });
+  // Founder, 16 Nov 2026: "don't wait for my approval". With AUTO_APPROVE=true a reel that passed its
+  // final test goes straight to the posting queue; set the repo variable to false to review drafts again.
+  const auto = process.env.AUTO_APPROVE === "true";
+  state.posts.push({ id, status: auto ? "approved" : "draft", topic: brief.topic, format: story.format, madeAt: new Date().toISOString(), seconds: Math.round(r.seconds), slack, idea, experiment, style: style.id, ...(auto ? { note: "Approved automatically after passing the final test (standing approval from the founder, 16 Nov 2026)" } : {}) });
   console.log(`Made ${id}: ${r.mp4} (${r.seconds.toFixed(1)}s). Claude usage, API-equivalent: $${costSoFar().toFixed(2)}.`);
 }
 

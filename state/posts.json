@@ -601,14 +601,15 @@
   },
   {
    "id": "r036-google-dropped-maya-overnight-in-the-mid",
-   "status": "draft",
+   "status": "approved",
    "topic": "Google dropped Maya overnight in the middle of the core update. The update didn't do it: Halloween ended.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-16T14:02:44.780Z",
    "seconds": 31,
    "idea": "Google dropped Maya overnight and Bing still sends visitors. The page didn't fail. The event it was about ended.",
    "style": "duo",
-   "run": 43877147706
+   "run": 43877147706,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r037-ai-writes-the-posts-now-so-why-are-we-pa",
@@ -623,46 +624,50 @@
   },
   {
    "id": "r038-a-client-says-ai-writes-the-posts-now-so",
-   "status": "draft",
+   "status": "approved",
    "topic": "A client says \"AI writes the posts now, so why do we pay you?\" and asks for a discount. Floey's answer: show them which old pages lost clicks and which ones you fixed, not how many posts you wrote.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-18T14:21:51.272Z",
    "seconds": 31,
    "idea": "\"AI writes the posts now, so why do we pay you?\" Show the client which old pages you fixed, not how many posts you wrote.",
    "style": "duo",
-   "run": 44318473185
+   "run": 44318473185,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r039-maya-spent-the-afternoon-on-a-geo-checkl",
-   "status": "draft",
+   "status": "approved",
    "topic": "Maya spent the afternoon on a GEO checklist for a new post (an llms file, chopping it into chunks, \"AI schema\"), and Google's AI Overview still quoted her plain old post that already ranks.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-19T14:55:57.670Z",
    "seconds": 30,
    "idea": "Follow the GEO checklist, they said. The AI still quoted the page that already ranked.",
    "style": "duo",
-   "run": 44543050012
+   "run": 44543050012,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r040-maya-searches-her-brand-new-site-s-name-",
-   "status": "draft",
+   "status": "approved",
    "topic": "Maya searches her brand new site's name and finds every site but hers. Is Google ignoring her, or does it simply not know she exists yet?",
    "format": "duo-sitcom",
    "madeAt": "2026-11-20T14:27:12.862Z",
    "seconds": 28,
    "idea": "Maya searches her own brand new site's name and Google shows everyone but her",
    "style": "duo",
-   "run": 44749003162
+   "run": 44749003162,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r041-myth-google-wants-long-posts-maya-is-pad",
-   "status": "draft",
+   "status": "approved",
    "topic": "Myth: \"Google wants long posts.\" Maya is padding her banana bread post to hit a word count, and Google's own guide answers that question in four words: \"No, we don't.\"",
    "format": "duo-sitcom",
    "madeAt": "2026-11-21T13:45:18.031Z",
    "seconds": 29,
    "style": "duo",
-   "run": 44908796657
+   "run": 44908796657,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r042-my-ranking-held-and-my-clicks-still-fell",
@@ -677,36 +682,39 @@
   },
   {
    "id": "r043-my-ranking-held-and-my-clicks-still-fell",
-   "status": "draft",
+   "status": "approved",
    "topic": "My ranking held and my clicks still fell: three checks before you blame your page (duo-countdown)",
    "format": "duo-sitcom",
    "madeAt": "2026-11-23T16:30:40.015Z",
    "seconds": 31,
    "idea": "My ranking held and my clicks still fell: three checks before you blame your page",
    "style": "duo",
-   "run": 45210441343
+   "run": 45210441343,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r044-the-client-wants-a-site-move-with-zero-t",
-   "status": "draft",
+   "status": "approved",
    "topic": "The client wants a site move with zero traffic drop: pull the pages that earn clicks before you write a single redirect",
    "format": "duo-sitcom",
    "madeAt": "2026-11-24T16:12:18.288Z",
    "seconds": 36,
    "idea": "The boss wants a site move with no traffic drop: list the pages that earn clicks before you write a single redirect",
    "style": "duo",
-   "run": 45429766345
+   "run": 45429766345,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r045-strong-backlinks-falling-traffic-before-",
-   "status": "draft",
+   "status": "approved",
    "topic": "Strong backlinks, falling traffic: before blaming the links, check whether it's every page or just a few",
    "format": "duo-sitcom",
    "madeAt": "2026-11-25T15:58:19.758Z",
    "seconds": 24,
    "idea": "Strong backlinks, falling traffic: first check whether it's every page or just a few",
    "style": "duo",
-   "run": 45646349539
+   "run": 45646349539,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r046-google-indexed-every-page-except-the-one",
@@ -721,36 +729,39 @@
   },
   {
    "id": "r047-google-indexed-every-service-page-except",
-   "status": "draft",
+   "status": "approved",
    "topic": "Google indexed every service page except the near-copies: they're twins, so Google kept one",
    "format": "duo-sitcom",
    "madeAt": "2026-11-27T15:19:21.500Z",
    "seconds": 31,
    "idea": "Google indexed every service page except the ones that look like copies",
    "style": "duo",
-   "run": 46020720413
+   "run": 46020720413,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r048-is-ai-traffic-catching-up-with-google-on",
-   "status": "draft",
+   "status": "approved",
    "topic": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
    "format": "duo-sitcom",
    "madeAt": "2026-11-28T14:22:10.420Z",
    "seconds": 30,
    "idea": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
    "style": "duo",
-   "run": 46153089137
+   "run": 46153089137,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r049-a-client-forwards-the-ai-answers-are-eat",
-   "status": "draft",
+   "status": "approved",
    "topic": "A client forwards the \"AI answers are eating search traffic\" headline. Before you panic, split your own Search Console queries into questions and everything else.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-29T14:32:07.504Z",
    "seconds": 31,
    "idea": "The boss read the AI traffic headline. Check your own question searches before you panic.",
    "style": "duo",
-   "run": 46271411207
+   "run": 46271411207,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   },
   {
    "id": "r050-a-cliff-is-not-a-slow-slide-maya-s-whole",
@@ -765,14 +776,15 @@
   },
   {
    "id": "r051-cliff-or-slide-when-the-whole-site-drops",
-   "status": "draft",
+   "status": "approved",
    "topic": "Cliff or slide: when the whole site drops at once, read the shape of the drop before rewriting a single post",
    "format": "duo-sitcom",
    "madeAt": "2026-12-02T00:19:00.384Z",
    "seconds": 28,
    "idea": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
    "style": "duo",
-   "run": 46772977824
+   "run": 46772977824,
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
   }
  ]
 }
