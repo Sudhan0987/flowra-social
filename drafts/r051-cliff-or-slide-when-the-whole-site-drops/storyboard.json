@@ -1,0 +1,204 @@
+{
+ "style": "Duo sitcom, Maya's room at night (DUO.room night: moon, stars, warm desk-lamp glow, laptop light on Maya's face). Maya behind the desk, Floey perched on the laptop lid facing her (floeyLaptop, facing -1) the whole reel, no mug. Brand palette, Floey and Maya brightest. One notification (the hook) and one insert (the Search Console check). Running joke: Maya keeps sneaking back to her drafts.",
+ "panels": [
+  {
+   "beat": 0,
+   "at": 0,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: night room, lamp on. Maya behind the desk in her type pose, worried face, eyes down at the laptop, red '!' mark over her bun. Floey on the laptop lid, preening a wing. Phone notification already sliding down at the top of the frame, inside the safe area.",
+   "action": "The notification is already sliding in as frame one opens and settles. Maya hammers the keys and says her first line mid-panic; the '!' mark pops above her bun.",
+   "onScreenData": "Mum: your blog's not on Google?",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "buzz"
+    },
+    {
+     "at": 0.5,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 0,
+   "at": 1.8,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: closer two-shot favouring Floey on the lid, Maya still in frame on the left. The notification slides back up and away.",
+   "action": "On 'Even for my own name' Maya throws her hands up by her head (panic pose, panic face). Floey stops preening, freezes, then slowly turns her head towards Maya.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 1.9,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 1,
+   "at": 0,
+   "shot": "close",
+   "camera": "static",
+   "subject": "floeyTight: Floey alone on the laptop lid, lit by the lamp.",
+   "action": "Floey says 'Cliff or slide?' flat and deadpan, gives one slow blink and a small head tilt, then holds still through the pause.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 2,
+   "at": 0,
+   "shot": "close",
+   "camera": "static",
+   "subject": "mayaTight: Maya's face fills the frame, cool screen glow from below. Floey out of frame.",
+   "action": "Hard cut. Maya switches to her deadpan face, eyes down at the laptop, and gives one slow nod on 'Definitely cliff.'",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 3,
+   "at": 0,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: both of them, Floey on the lid and Maya behind the desk.",
+   "action": "Pull out as Floey tilts her head towards Maya and says it calmly. On 'not one post' Maya switches to a worried frown and leans back from the screen, unconvinced.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 4,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "maya: Maya alone, waist up behind the desk. Floey out of frame.",
+   "action": "Quick push in. Maya, annoyed face, voice rising, jabs a finger towards the laptop and Floey (pointL) on 'three!', her bun wobbling with the jab.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.9,
+     "kind": "boing"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: closer two-shot favouring Floey on the lid, Maya listening at frame left.",
+   "action": "Floey gives one firm nod down towards the keyboard as she gives the tip. Maya's annoyance drops: she switches to her thinking face (chin pose) and looks down at the laptop.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 5,
+   "at": 1.9,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: both, Maya in her type pose, Floey on the lid watching the keyboard.",
+   "action": "Maya, focused, snaps into her type pose and types fast on 'Security issues'. Floey leans over the lid edge to peek at the keys.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 2,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 0,
+   "shot": "insert",
+   "camera": "static",
+   "subject": "Laptop screen insert (DUO.listInsert) titled 'Search Console', two rows only.",
+   "action": "The insert swings in. Row one slides in: 'Manual actions | No issues detected' (good tone, highlighted, the ring grows on it as Maya reads it). Row two slides in: 'Security issues | No issues detected' (good tone).",
+   "onScreenData": "No issues detected",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "whoosh"
+    },
+    {
+     "at": 1,
+     "kind": "ding"
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "at": 0,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya's face fills the frame. Floey out of frame.",
+   "action": "Slow push in for the realisation. Maya goes from a surprised face, eyes wide, to a happy one as her shoulders drop with a long exhale (slump).",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 8,
+   "at": 0,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: both, Floey on the lid, Maya happy and relaxed behind the desk.",
+   "action": "Pull out. Floey gives Maya a small warm head tilt on 'Nope.' Maya nods along, happy face.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 8,
+   "at": 1.7,
+   "shot": "medium",
+   "camera": "drift",
+   "subject": "floey: closer two-shot favouring Floey, Maya's hands and face visible at frame left.",
+   "action": "Still nodding, Maya slips her hands back to the keyboard and into her type pose with a sneaky smug face, eyes sliding down to the screen. On 'day' Floey's head snaps towards the clicking.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 2,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 9,
+   "at": 0,
+   "shot": "close",
+   "camera": "whip",
+   "subject": "floeyTight: Floey alone on the lid.",
+   "action": "Whip to Floey. She pivots to face the camera and delivers the line dry and a little smug, then finishes with a wink.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 9,
+   "at": 1.9,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: both, Maya frozen mid-typing, Floey on the lid beside her facing front.",
+   "action": "Maya freezes mid-keystroke with a surprised face, then slowly lifts her hands off the keys into rest pose.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 9,
+   "at": 2.9,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya's face under the warm desk lamp, Floey out of frame.",
+   "action": "Slow push in as Maya turns her eyes to the camera and holds a long deadpan look, no words. Then the end card lands with the Flowra logo and 'Maya & Floey, every day', Floey perched in front.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 4.4,
+     "kind": "slam"
+    }
+   ]
+  }
+ ],
+ "posterAt": 0.8
+}

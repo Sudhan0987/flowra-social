@@ -1,0 +1,67 @@
+{
+ "topic": "Cliff or slide: when the whole site drops at once, read the shape of the drop before rewriting a single post",
+ "angle": "Maya opens Search Console and sees her whole site drop at once, even for her own name. She has already started rewriting her posts. Floey asks one question, \"Cliff or slide?\", and the chart answers it. Google's own debugging guide sketches the shapes: a sudden large drop comes from something site-wide (an algorithmic update, or a site-wide security or spam issue), a page-level problem drops more slowly, and a reporting glitch dips and comes back. So the first move is to check the Manual actions and Security issues reports, not the writing. Both say no issues, so it is not a penalty and it is not her posts, and she knows the next step: find what changed on the site that day.",
+ "whyNow": "According to our social listening from 29 Nov, a r/TechSEO thread with 24 comments has the owner of a two-month-old site saying hourly impressions fell to almost nothing within one hour on 26 Nov, even for their brand name, and asking what to check next. Note: I could not open the thread from here (Reddit blocks the fetcher), so keep its numbers out of the reel. Small site owners are posting about sudden site-wide drops this month. It is also a jumpy week: Google's November 2026 core update ran from 10 Nov for 13 days 20 hours, and on 24 Nov Google pre-announced a December 2026 core update on its Search Status Dashboard. Search Engine Land reports that update is not live yet. People are seeing drops and blaming the wrong thing.",
+ "goal": "send",
+ "audience": "Solo bloggers and small content site owners (and the agency person who gets the panicked \"we vanished from Google\" message) who see a sudden drop in Search Console and start rewriting posts before checking what kind of drop it is.",
+ "facts": [
+  {
+   "fact": "Google's 'Debugging drops in Google Search traffic' guide shows sketches of traffic drop shapes and their likely causes, captioned: 'Large drop from an algorithmic update, site-wide security or spam issue', 'Seasonality', 'Technical issue across your site, changing interests', and 'Reporting glitch'.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "The same guide says technical issues can be site-wide (for example, the website is down) or page-wide, and a page-wide issue like a misplaced noindex tag depends on Google crawling the page and causes a slower drop in traffic.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "For security issues, Google's guide says to check the Security Issues report. For spam issues, it says to check the Manual Actions report for any action issued to your site.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "For a site-wide drop, the guide says to check the Page indexing report. If only some pages dropped, it says to use the URL Inspection tool on a few of them.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "Google's guide suggests checking Search Console's Data Anomalies page first, in case the drop is a data processing or logging error rather than a real loss.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "A manual action means a human reviewer at Google found that pages on the site break Google's spam policies. Most such issues lead to pages or whole sites being ranked lower or left out of search results.",
+   "source": "https://support.google.com/webmasters/answer/9044175?hl=en"
+  },
+  {
+   "fact": "If a site has no manual actions, the Manual actions report shows a green check mark and a message. Guides describe the message as 'No issues detected'.",
+   "source": "https://support.google.com/webmasters/answer/9044175?hl=en"
+  },
+  {
+   "fact": "The Security Issues report covers hacked content, malware and unwanted software, and social engineering. A site with no security issues gets a green check mark.",
+   "source": "https://support.google.com/webmasters/answer/9044101?hl=en"
+  },
+  {
+   "fact": "Search Console's Performance report has a '24 hours' view with hourly data, available with a delay of only a few hours. Its newest points can be incomplete and are drawn as a dotted line.",
+   "source": "https://developers.google.com/search/blog/2024/12/recent-data-search-console"
+  },
+  {
+   "fact": "Google's core updates page says to avoid 'quick fix' changes, to wait at least a full week after a core update completes before analysing your site in Search Console, and that a drop does not necessarily mean a site is bad.",
+   "source": "https://developers.google.com/search/docs/appearance/core-updates"
+  },
+  {
+   "fact": "Google's Search Status Dashboard lists the November 2026 core update as starting 10 Nov 2026, with a duration of 13 days 20 hours. A December 2026 core update entry is dated 24 Nov 2026.",
+   "source": "https://status.search.google.com/summary"
+  },
+  {
+   "fact": "Google pre-announced the December 2026 core update on 24 Nov, and reports say it was not yet rolling out at the time.",
+   "source": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+  },
+  {
+   "fact": "Demand: according to our social listening from 29 Nov, a r/TechSEO thread (24 comments) asks what to check after a two-month-old site's impressions fell within one hour on 26 Nov, even for its brand name. I could not open it directly to verify, so it is not to be quoted in the reel.",
+   "source": "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/"
+  }
+ ],
+ "visualIdea": "Night set, desk lamp on. Hook: wide on Maya mid-panic, typing hard, with the \"!\" mark. Maya: \"My whole site fell off Google. Even for my own name.\" Floey, on the laptop, flat: \"Cliff or slide?\" The main image is a DUO.screenInsert chart that draws itself: a flat, steady line, then one sheer vertical drop (tone bad, title \"Search Console: impressions\"). Hold on it for a beat, then cut to Floey tight: \"That's a cliff. Cliffs aren't about one post.\" Maya pushes back once (\"But I've already rewritten three!\"). Floey gives the tip: \"Check Manual actions and Security issues first.\" Maya types, and a DUO.listInsert slides in, titled \"Search Console\". Rows: \"Manual actions | No issues detected\" (good, hi), \"Security issues | No issues detected\" (good), \"Page indexing | check next\" (neutral). The ring grows on the first row. Maya, on mayaTight: \"Oh.\" Floey: \"So it's not your writing. What changed on your site that day?\" Button: Maya picks up her mug, sips, grimaces (the cold coffee running joke), then looks slowly at the three rewritten drafts. Floey, pivoting front, says dryly: \"Put the posts down, Maya.\" Keep the hook number-free. Aim for about 25 seconds (experiment: short-25s).",
+ "pillar": "problem",
+ "instinct": "My whole site vanished at once, so Google must hate my content and I have to start rewriting my posts right now.",
+ "flip": "Google's own debugging guide treats a sudden site-wide cliff differently from a slow slide: a large sudden drop points to something site-wide like an update, a security issue or a spam issue (which Search Console's Manual actions and Security issues reports show in seconds), not to one post's writing.",
+ "idea": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
+ "style": "duo"
+}

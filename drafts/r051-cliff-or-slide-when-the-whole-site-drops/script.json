@@ -1,0 +1,117 @@
+{
+ "title": "Cliff or slide?",
+ "hookPattern": "The voiced frustration",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "My whole site fell off Google. Even for my own name.",
+   "emotion": "worried",
+   "visual": "Frame one, night set, desk lamp on, wide. A phone notification is already sliding in across the top of the frame: 'Mum: your blog's not on Google?'. Below it Maya sits in her typing pose, worried expression, hammering the keys, with the panic '!' mark popping above her bun. Key clicks are panned to the laptop. Floey, perched on the laptop lid, stops preening and slowly turns her head to Maya."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.6,
+   "say": "Cliff or slide?",
+   "emotion": "playful",
+   "visual": "floeyTight: Floey says it flat and deadpan, gives one slow blink and a small head tilt. Cut to the laptop screen insert titled 'Search Console: impressions'. The chart draws itself: a long, flat, steady line over many solid points, then dense points around one sheer vertical drop in the bad tone near the middle, then a flat, low line over many more solid points to the right edge. No dotted segment, no recovery, no figures on the axes. Hold on it through the pause."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "Cliff. Definitely cliff.",
+   "emotion": "worried",
+   "visual": "mayaTight: Maya, deadpan expression, her face lit by the screen glow, gives one slow nod at the laptop. Floey is out of frame."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.2,
+   "say": "Then it's not one post.",
+   "emotion": "warm",
+   "visual": "wide: Floey, on the laptop lid, tilts her head toward Maya and speaks calmly. Maya, worried expression, frowns and leans back from the screen, not convinced."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "But I rewrote three!",
+   "emotion": "worried",
+   "visual": "Cutaway, laptop screen insert (listInsert) titled 'WordPress: drafts'. Three rows slide in one after another, all neutral tone: 'Lisbon on a budget | Draft', 'One-pan pasta | Draft', 'Banana bread | Draft'. Maya's voice rises over it. A soft pop sounds as each row lands."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.3,
+   "say": "In Search Console, check Manual actions and Security issues.",
+   "emotion": "warm",
+   "visual": "wide: Floey, still perched on the lid, nods once toward the keyboard while she speaks. Maya switches to her typing pose and types fast. Key clicks are panned to the laptop."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.4,
+   "say": "No issues. And no issues.",
+   "emotion": "curious",
+   "visual": "Cutaway, laptop screen insert (listInsert) titled 'Search Console'. Two rows slide in: 'Manual actions | No issues detected' (good tone, highlighted, the ring grows on it as Maya reads it), then 'Security issues | No issues detected' (good tone). Nothing else on the list."
+  },
+  {
+   "role": "payoff",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "Oh. Not my writing.",
+   "emotion": "bright",
+   "visual": "mayaTight: The realisation lands. Maya switches to her bright expression, eyes wide, and her shoulders drop with a long exhale (soft breath sound). Floey is out of frame."
+  },
+  {
+   "role": "payoff",
+   "speaker": "floey",
+   "pause": 0.3,
+   "say": "Nope. Next question: what changed on your site that day?",
+   "emotion": "warm",
+   "visual": "wide: Floey, on the lid, gives Maya a small warm tilt while she says it. Maya nods along, but her hands drift back to the keyboard and she slips into her typing pose, sneaking back into the drafts. Soft key clicks start, panned to the laptop. On the last word Floey's head snaps toward the clicking."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.7,
+   "say": "Step away from the drafts, Maya.",
+   "emotion": "proud",
+   "visual": "floeyTight: Floey pivots to face the camera, says it dry and a little smug, and finishes with a wink. Cut to wide: Maya freezes mid-typing. Her hands lift slowly off the keys and she gives the camera a long deadpan look under the desk lamp while Floey sits on the lid beside her. Then the end card."
+  }
+ ],
+ "loopNote": "It ends on the wide desk at night: Maya with her hands hovering just above the keyboard, giving the camera a deadpan look, and Floey on the laptop lid. The first frame is the same wide desk and lamp, with Maya typing hard, the '!' popping up and Mum's notification sliding in. On a replay she seems to have panicked straight back into rewriting.",
+ "caption": "Your whole site drops off Google at once, even for your own name, and you start rewriting posts at midnight. Stop. Look at the shape of the drop first. Google's own guide to traffic drops sketches a few shapes. A big, sudden drop is the one it links to site-wide causes, like an algorithmic update or a security or spam issue. A problem on a single page usually drops more slowly. So before you touch one post, open Search Console and check the Manual actions and Security issues reports. If both say no issues, it isn't a penalty and it isn't a hack. Next question: what changed on your site that day? Know someone halfway through rewriting their blog tonight? Send them this before they start on a fourth. Cliff or slide: which one have you had?",
+ "hashtags": [
+  "#seo",
+  "#searchconsole",
+  "#bloggingtips",
+  "#googlesearch",
+  "#bloggerlife"
+ ],
+ "sticky": 50,
+ "id": "r051-cliff-or-slide-when-the-whole-site-drops",
+ "format": "duo-sitcom",
+ "goal": "send",
+ "topic": "Cliff or slide: when the whole site drops at once, read the shape of the drop before rewriting a single post",
+ "editorNotes": [
+  "Beat 8 (Maya: \"Oh. Not my writing.\") is not true. Google's guide says a cliff comes from an algorithmic update OR a site-wide security or spam issue. Clean Manual actions and Security issues reports only rule out a penalty and a hack. An algorithmic update, which is about content, is still possible, and the November core update ended days ago. The reel is telling the viewer something the check can't show. Her realisation should be only what the two green ticks prove: not a penalty, not hacked, and not something three rewritten posts will fix.",
+  "Jargon without the plain version (a Floey 'never'). Floey says \"check Manual actions and Security issues\" but nobody ever says these mean 'a penalty' and 'a hack'. 'Then it's not one post' also never says what a cliff does point to. So a viewer can't see why these two reports are the move, and the tip feels random. Somewhere between beats 4 and 7, a few plain words should link cliff, then penalty or hack, then these two reports.",
+  "Beat 9 (\"Next question: what changed on your site that day?\") is a second tip and it isn't in the facts. The brief's facts give Page indexing as the next check for a site-wide drop, not 'what changed'. The question also quietly rules out an algorithmic update, where nothing on her site changed. Cut it down to a reaction that sets up the button, or make sure it doesn't read as a second instruction or claim more than the facts support. 'Next question:' also sounds written, not spoken.",
+  "Beat 3 face doesn't match the line. The line's emotion is worried but the visual sets Maya's expression to deadpan. The studio rule is that her face matches each line's feeling at the start of the line, and the final test samples frames. Use worried (or think) for 'Cliff. Definitely cliff.', or change the line's emotion to match a deadpan read.",
+  "Beat 8 asks for things the studio can't do. 'Bright expression, eyes wide' isn't one of Maya's faces (neutral, happy, proud, panic, worried, annoyed, smug, surprised, think, deadpan, sad). 'Soft breath sound' isn't a sound kind. Name a real expression (surprised, then happy) and use MY.slump with an available sound, or no sound.",
+  "(polish) Beat 3: 'her face lit by the screen glow' can't be drawn. The night room has a desk-lamp glow, not a laptop glow on her face. Drop it.",
+  "(polish) Beat 2's emotion is 'playful' but the visual says flat and deadpan. The voice will play it bouncy and the joke dies. 'Cliff or slide?' works best dead flat. Pick an emotion that fits a dry read.",
+  "(polish) Button staging. 'Step away from the drafts, Maya' is said to Maya by name, but Floey pivots to camera to say it, so she's telling the viewer about Maya. Better: say it to Maya, then the wink or pivot to camera after the line. Also, 'proud' is an odd read for a dry, cop-style line; 'playful' fits the smugness better.",
+  "(polish) Beat 6: Floey 'nods once toward the keyboard' isn't one of Floey's listed behaviours (turn, tilt, wink, chip, preen, sip, pivot, hover). Use a tilt or a head turn toward the keys.",
+  "(polish) Beat 5 sound: a whoosh for the insert plus three pops inside a roughly 1.2 second line breaks the 'never more than one every 0.4 s' rule. Space the rows out over the pause, or use fewer sounds.",
+  "(polish) Beat 5 drafts list mixes a budget travel post with two recipes. The cast says her site is one thing per episode (recipes OR budget travel). Make all three titles fit one blog so it reads as Maya's site, not a random list.",
+  "(polish) Hook frame: the Mum notification slides in 'across the top of the frame'. Put its y below 220 so Instagram's top 200 px doesn't cover it. Also check it doesn't fight the '!' mark above her bun for the first second.",
+  "(polish) The 'slide' half of 'Cliff or slide?' is never shown or named, so the main lesson (read the shape) is only half taught. A tiny greyed slide shape, or a two-word aside, would make the question something a viewer can reuse on their own chart. Optional, but it's what makes the reel worth sending."
+ ],
+ "style": "duo",
+ "template": "../drafts/r051-cliff-or-slide-when-the-whole-site-drops/scene.html"
+}
