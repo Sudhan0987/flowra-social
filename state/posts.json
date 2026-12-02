@@ -762,6 +762,17 @@
    "reason": "Frames 00–01, 09 (claim): The reel says the whole site vanished from Google in an hour, and that ticking WordPress's 'Discourage search engines' caused it. That timing isn't true. A noindex tag only removes a page after Google crawls it again. A small blog's home page might drop within a day, but every page, the deep ones included, takes days or weeks. Floey's 'Every page at once? That's a cliff' and the button line both treat the one-hour wipe as fact. Bloggers who know SEO will notice and say ",
    "idea": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
    "style": "duo"
+  },
+  {
+   "id": "r051-cliff-or-slide-when-the-whole-site-drops",
+   "status": "draft",
+   "topic": "Cliff or slide: when the whole site drops at once, read the shape of the drop before rewriting a single post",
+   "format": "duo-sitcom",
+   "madeAt": "2026-12-02T00:19:00.384Z",
+   "seconds": 28,
+   "idea": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
+   "style": "duo",
+   "run": 46772977824
   }
  ]
 }
