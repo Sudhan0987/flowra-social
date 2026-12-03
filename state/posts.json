@@ -601,7 +601,7 @@
   },
   {
    "id": "r036-google-dropped-maya-overnight-in-the-mid",
-   "status": "approved",
+   "status": "published",
    "topic": "Google dropped Maya overnight in the middle of the core update. The update didn't do it: Halloween ended.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-16T14:02:44.780Z",
@@ -610,8 +610,12 @@
    "style": "duo",
    "run": 43877147706,
    "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
-   "partial": {
-    "facebook": "2288647105315080"
+   "published": {
+    "at": "2026-12-03",
+    "instagram": "18114933137231349",
+    "facebook": "2288647105315080",
+    "youtube": "c4E57CKHeJw",
+    "youtubePrivacy": "public"
    }
   },
   {
