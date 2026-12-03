@@ -1,0 +1,98 @@
+{
+ "title": "Boring Paid the Rent",
+ "hookPattern": "The voiced frustration",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "I refreshed my best post and now it's gone completely quiet.",
+   "emotion": "worried",
+   "visual": "Frame one (t=0): DUO.screenInsert cutaway already on screen, title 'Lisbon guide: clicks', a steady line that falls away after a small 'refreshed' marker, bad tone, no figures anywhere. Maya's voice starts over it. At about 1.2 s cut to mayaTight: Maya in the panic pose, both hands in her bun, pencil wobbling, expression worried."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.2,
+   "say": "What did you cut?",
+   "emotion": "curious",
+   "visual": "wide: Floey perched on the laptop lid facing Maya, one slow blink, then a tilt toward her. Soft wing-ruffle sound. Maya, the listener, drops her hands from her bun and does MY.look toward Floey, her expression changing from panic to think."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.35,
+   "say": "Just the boring bit. The airport section. Nobody reads that.",
+   "emotion": "playful",
+   "visual": "maya shot: Maya brushes it off with a little shrug, picks up her coffee mug and holds it, a touch defensive. Floey is out of this shot; her reaction comes in the next cut."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.35,
+   "say": "Open Search Console. Filter to that page, then click Queries.",
+   "emotion": "warm",
+   "visual": "floey shot: Floey on the lid, mood changes to smug, a tilt, then a short chip on 'Queries' (chirp sound). Cut to wide for the last words: Maya does MY.lean toward the laptop, sets the mug down and types, key-click sounds panned right."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.55,
+   "say": "Lisbon airport to city centre, cheap...",
+   "emotion": "curious",
+   "visual": "Cutaway: DUO.listInsert, title 'Search Console: Queries (example)', sub 'Page: lisbon-on-a-budget, last 3 months' (both measured with PROPS.measure; 'example' marks the rows as Maya's own made-up example). Rows, ranked by clicks: 'lisbon airport to city centre cheap' 412 (hi), 'lisbon budget itinerary' 168, 'cheap things to do lisbon' 95, 'lisbon 2 days' 60. The hiK ring grows on the top airport row with a click sfx while Maya reads it out slowly."
+  },
+  {
+   "role": "payoff",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "Oh no.",
+   "emotion": "bright",
+   "visual": "mayaTight: Maya's realisation face, mouth open, a small '!' mark pops above her head with a ping. The coffee mug is back in her hand, frozen halfway to her lips."
+  },
+  {
+   "role": "payoff",
+   "speaker": "floey",
+   "pause": 0.4,
+   "say": "Put it back.",
+   "emotion": "warm",
+   "visual": "floey shot: Floey gives a small preen, then a tilt toward the laptop. Cut to wide: Maya does MY.lean in, typing sound, then a single click sfx, and a done tick pops beside the laptop. Floey answers it with one chip. No number and no traffic change is shown; the outcome is left unclaimed."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.7,
+   "say": "Boring paid the rent.",
+   "emotion": "warm",
+   "visual": "floeyTight: Floey says it straight to camera, low and flat (voice note: deadpan, no lift at the end), with one slow blink. Cut to maya: Maya sips her coffee, winces because it's stone cold, sets it down and does MY.look to camera, unimpressed. End card: Flowra logo with the line 'Send this to your Maya.'"
+  }
+ ],
+ "loopNote": "No loop. This is a duo reel, so it ends on Floey's button, then Maya's cold coffee wince and look to camera, then the end card. The animator should not build a cut back to frame one.",
+ "caption": "Maya gave her best Lisbon guide a full glow-up and cut the \"boring\" airport section. Then the post went quiet. 🫠\n\nBefore you rewrite an old post, open Search Console, go to Performance, filter to that one page and click the Queries tab. Those are the searches the post already wins, so keep the sections they land on and rewrite only the stale parts. Google's own guidance says cutting lots of older content just to look fresh won't help your rankings. And if traffic fell right after an edit, bring back the old version first (WordPress keeps revisions with a Restore button).\n\nWhat's the \"boring\" section on your site that secretly does all the work?\n\nMaya and Floey are the duo from Flowra.",
+ "hashtags": [
+  "#seo",
+  "#blogging",
+  "#contentmarketing",
+  "#googlesearchconsole",
+  "#bloggingtips"
+ ],
+ "sticky": 50,
+ "id": "r052-maya-refreshed-her-best-post-cut-the-bor",
+ "format": "duo-sitcom",
+ "goal": "send",
+ "topic": "Maya refreshed her best post, cut the \"boring\" section, and it was the part that earned the clicks",
+ "editorNotes": [
+  "Payoff 'Oh no.' has the emotion 'bright'. In bf_emma, a bright 'Oh no.' sounds cheerful and kills the realisation. It is the dread moment, so use 'worried'. Make the face the shocked 'surprised' to match the '!' mark.",
+  "The tip beat asks for Floey's 'mood changes to smug'. Floey has no smug mood. Her moods are hello, happy, worried, think, surprised, determined, sad and party. Show the smugness with her behaviours instead: a tilt, a slow blink or a wink, with 'think' or 'happy' as the mood.",
+  "The 'Put it back' beat has 'a done tick pops beside the laptop'. The studio has no tick mark. DUO.mark only draws '!', '?', 'sweat' and 'zzz'. Keep the tick sound (F.sfx 'tick') and show the restore with something the studio has. For example, a short DUO.listInsert of the WordPress revisions screen with the restored row ringed. Or drop the visual and let Maya's 'fist' pose carry it.",
+  "The Queries insert sub says 'last 3 months', but Maya just said the post has 'gone completely quiet' since her edit. The same insert shows the airport query top at 412 clicks. If those 3 months include the quiet weeks after the edit, the screen contradicts her. A viewer copying it on an old edit would also look at the wrong window. Use the brief's framing, 'Page: /lisbon-on-a-budget, 3 months before the edit', so the clicks are clearly the ones the deleted section used to earn.",
+  "(polish) Hook frame one is a chart cutaway with no Maya for 1.2 s. The brief asks for a hook that 'opens on the feeling', and the visual idea opens on Maya in mayaTight. A stranger understands a panicking face faster than a little chart. The chart also needs a 'refreshed' marker at one point on the line, and DUO.screenInsert has no such marker (only title, points, tone and label). Open on Maya mid-panic in mayaTight. If you keep the chart, put 'refreshed' in its label or title instead of a point marker.",
+  "(polish) 'completely' makes the hook longer and softer than the brief's 'I refreshed my best post and now it's gone quiet.' Cut it so the line lands inside 2 seconds.",
+  "(polish) The mug keeps jumping between hand and desk. Beat 3: she picks it up, but nothing says a desk mug was drawn earlier. Beat 4: she puts it down to type. Beat 6: it is 'back in her hand' with no pick-up. Beat 7: she leans in and types again, still holding it. Beat 8: she sips. Either keep the mug in her hand from 'Oh no.' to the end and give the restore to a one-handed click, or show each pick-up. Remember to hide DUO.mug() whenever her pose is 'mug'.",
+  "(polish) The button 'Boring paid the rent.' is set to 'warm', but the visual note asks for deadpan, low and flat. The voice engine reads only the emotion, so the note will be ignored. Pick the listed emotion closest to dry, such as 'playful' delivered flat, and drop the conflicting voice note. The reel also needs F.pivot(t, 'front') here, since the line goes to camera.",
+  "(polish) 'MY.lean' is not a call (it is MY.leanTo). 'Winces' is not one of Maya's expressions: use 'annoyed' or 'deadpan' for the cold-coffee sip. Beat 2 says her face changes 'from panic', but the hook set it to 'worried'. Name the real controls so the animator doesn't guess.",
+  "(polish) Viewers who haven't refreshed a post yet only get the lesson by implication. The reel teaches 'after a drop, check Queries and restore'. It never says the brief's real takeaway: before you rewrite, see which searches the post already wins and keep those sections. 'Boring paid the rent.' carries this if the insert makes it obvious, so ring the airport row and keep it on screen long enough to read. Also check that 'Put it back.' reads as the result of the one tip and not as a second tip."
+ ],
+ "style": "duo",
+ "template": "../drafts/r052-maya-refreshed-her-best-post-cut-the-bor/scene.html"
+}

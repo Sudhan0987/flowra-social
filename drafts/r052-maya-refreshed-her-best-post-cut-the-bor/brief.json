@@ -1,0 +1,63 @@
+{
+ "topic": "Maya refreshed her best post, cut the \"boring\" section, and it was the part that earned the clicks",
+ "angle": "Maya gave her best post (a budget Lisbon guide) a full glow-up and cut the dull \"airport to the city centre\" section, and now the post has gone quiet. Floey doesn't argue. She has Maya filter Search Console to that one page and open Queries, and the search that brought the post its clicks is about the section Maya deleted. It works because everyone has 'refreshed' a post by rewriting all of it, and the fix is one check you can do today: before you rewrite a post, find the searches it already wins, keep those sections and rewrite only the stale parts (and if traffic fell right after an edit, restore the old version first). Good fit for a 'short-25s' duo with a no-number hook that opens on the feeling.",
+ "whyNow": "This month's social listening shows content and agency teams keep asking whether to update an old post or write a new one, and how to keep old content fresh without guessing. The r/content_marketing thread 'How do you decide whether to update old content' (7 comments, per our 2026-11-29 listening) asks what to do with a post that 'still gets traffic but feels outdated'. Year-end 'refresh your old posts' advice is everywhere right now, and MarTech (July 2026) and Ahrefs (March 2026) both warn that a refresh can break a page that was working.",
+ "goal": "send",
+ "audience": "Solo bloggers and content marketers who refresh old posts, plus the agency writer told to 'update the old blog content' on client sites. Mostly people who have rewritten a whole post to make it look fresh and then watched it go quiet.",
+ "facts": [
+  {
+   "fact": "Google's helpful content guidance lists, as a sign of search engine-first content, adding a lot of new content or removing a lot of older content mainly to make a site seem fresh in the hope it helps rankings, and answers that it won't.",
+   "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  {
+   "fact": "Google's same guidance also asks: \"Are you changing the date of pages to make them seem fresh when the content has not substantially changed?\"",
+   "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  {
+   "fact": "Google's guide to debugging Search traffic drops says to use the Performance report to find queries that saw a drop in clicks and impressions, and to click all tabs to find out whether the change happened only for specific queries or URLs.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "Google's debugging guide says to check the queries that drive traffic to your site for clear drops, and to use the comparison view to see exactly what changed.",
+   "source": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "fact": "In the Search Console Performance report you can add a filter (+ Add filter) for a page or a query, and the Queries tab groups the data by the searches people typed. Clicking a row also filters the report to that row.",
+   "source": "https://support.google.com/webmasters/answer/7576553 and https://support.google.com/webmasters/answer/17010961"
+  },
+  {
+   "fact": "Orbit Media (Andy Crestodina): \"Before updating a page, find all the phrases that page ranks for.\" and \"You don't want to accidentally de-optimize it by making it less relevant for other high ranking phrases.\"",
+   "source": "https://www.orbitmedia.com/blog/update-old-blog-posts/"
+  },
+  {
+   "fact": "Ahrefs on content decay (Louise Linehan, March 2026): if traffic dropped after a content change, \"Compare the before/after content to see what was removed or altered.\" It also warns you \"might refresh a page that actually needs its previous version restored.\"",
+   "source": "https://ahrefs.com/blog/content-decay/"
+  },
+  {
+   "fact": "MarTech (Ashish Jacob, 20 July 2026) says a refresh \"Occasionally... makes the page worse\" and advises: \"If traffic fell right after an edit, restore it. Don't rewrite it.\"",
+   "source": "https://martech.org/before-you-refresh-that-page-run-this-test/"
+  },
+  {
+   "fact": "In one Ahrefs experiment (Patrick Stox, 2023), removing the body content from two posts cost them a few positions for many terms. \"Traffic dropped when I removed the content and recovered after I restored it.\" It was one test on two pages, so treat it as an example, not a rule.",
+   "source": "https://ahrefs.com/blog/impact-removing-content/"
+  },
+  {
+   "fact": "WordPress stores a revision for each saved draft or published update. The revisions screen shows what was added, what stayed the same and what was removed, and a Restore button brings back an older revision.",
+   "source": "https://wordpress.org/documentation/article/revisions/"
+  },
+  {
+   "fact": "Demand: in the r/content_marketing thread 'How do you decide whether to update old content' (7 comments), people ask what to do with a post that 'still gets traffic but feels outdated'. The thread could not be fetched directly and is quoted from our 2026-11-29 social listening.",
+   "source": "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
+  },
+  {
+   "fact": "Example only (not real data): the Search Console query rows on Maya's screen, such as 'lisbon airport to city centre cheap', are made up for the story and must look like Maya's own example.",
+   "source": "Flowra finding"
+  }
+ ],
+ "visualIdea": "The check moment is a DUO.listInsert cutaway to Maya's laptop. Title: \"Search Console: Queries\", sub: \"Page: /lisbon-on-a-budget, 3 months before the edit\". The rows are clearly Maya's own example: \"lisbon budget itinerary\", \"cheap things to do lisbon\", \"lisbon airport to city centre cheap\" (hi), \"lisbon 2 days\", each with a click count. The ring grows on the airport row. Cut to mayaTight for \"Oh.\" with a \"!\" mark, coffee mug in hand (cold, of course). Before that comes the hook: Maya in mayaTight, panic pose, saying \"I refreshed my best post and now it's gone quiet.\" Floey stays on the laptop lid and asks \"What did you cut?\" Maya: \"Just the boring bit. The airport section.\" Floey gives the tip in the floey shot. Payoff: Maya types and clicks (click sfx) to restore the section, and a small \"+\" stat pill eases in, kept as a feeling and not a claimed result. Button: Floey, deadpan: \"Boring paid the rent.\" Maya sips, winces at cold coffee, looks to camera. The on-screen send line on the end card: \"Send this to whoever's refreshing old posts this week.\"",
+ "pillar": "problem",
+ "instinct": "My best post feels old, so I should rewrite the whole thing to make it look fresh for Google.",
+ "flip": "Google says removing lots of old content just to look fresh won't help rankings, and Search Console's Queries tab for that one page shows which searches bring its clicks, so the sections those searches land on are the ones to keep.",
+ "idea": "Maya's best post had enough: she rewrote the part Google liked",
+ "style": "duo"
+}
