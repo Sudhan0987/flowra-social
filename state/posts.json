@@ -631,7 +631,7 @@
   },
   {
    "id": "r038-a-client-says-ai-writes-the-posts-now-so",
-   "status": "approved",
+   "status": "published",
    "topic": "A client says \"AI writes the posts now, so why do we pay you?\" and asks for a discount. Floey's answer: show them which old pages lost clicks and which ones you fixed, not how many posts you wrote.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-18T14:21:51.272Z",
@@ -639,7 +639,14 @@
    "idea": "\"AI writes the posts now, so why do we pay you?\" Show the client which old pages you fixed, not how many posts you wrote.",
    "style": "duo",
    "run": 44318473185,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-04",
+    "instagram": "18101305223112668",
+    "facebook": "1497290642351824",
+    "youtube": "X1k1ncNMD00",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r039-maya-spent-the-afternoon-on-a-geo-checkl",
