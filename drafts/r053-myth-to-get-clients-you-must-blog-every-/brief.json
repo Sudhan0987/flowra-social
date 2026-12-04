@@ -1,0 +1,51 @@
+{
+ "topic": "Myth: to get clients you must blog every week for a year. Sometimes one page for the exact words a buyer types does the job.",
+ "angle": "Maya wants one paying client for her freelance recipe work and has a whole year of weekly posts planned because \"everyone says so\". Floey flips it: Google does not count blog posts, and a buyer types specific words, so write one page that answers those words. Maya opens Search Console's Queries list, finds a \"hire me\" type search she already shows up for, and sees she has no page for it. It works as a send because every small site owner has a friend who was told \"just start a blog and wait\". Experiment field: short-25s (about 25 seconds, no number in the hook).",
+ "whyNow": "This week's social listening found a r/juststart post (5 comments) where a consultant wrote one page for a very specific buyer search and says it has ranked first for months. The poster's numbers are their own and stay out of the reel. The question keeps coming back: when a Redditor asked whether startups need a blog, Google's John Mueller just replied \"no\" (Search Engine Roundtable, Jan 2025). This is mostly evergreen; the thread is this week's reason to post it.",
+ "goal": "send",
+ "audience": "Solo bloggers, freelancers and small service businesses with a site who want clients from Google and were told to \"blog weekly and wait\", plus the small agency people who give clients that advice.",
+ "facts": [
+  {
+   "fact": "Asked on Reddit whether startups in 2025 need a blog, Google's John Mueller replied with one word: \"no\".",
+   "source": "https://www.seroundtable.com/google-startups-blog-38655.html"
+  },
+  {
+   "fact": "Google's Danny Sullivan said a blog may be worth it if \"you have something unique and interesting to say\" and \"you have time for all the other things a business typically does\". He still recommends a business have at least a basic site.",
+   "source": "https://www.seroundtable.com/google-startups-blog-38655.html"
+  },
+  {
+   "fact": "John Mueller, March 2021: \"Google doesn't count your blog posts.\" Also: \"More pages, or more words on a page, don't make something better.\" and \"I'd focus on quality rather than quantity.\"",
+   "source": "https://www.seroundtable.com/google-number-blog-posts-31108.html"
+  },
+  {
+   "fact": "Google's SEO Starter Guide: \"Think about the words that a user might search for to find a piece of your content.\" It notes experts and beginners use different words (example: \"charcuterie\" vs \"cheese board\").",
+   "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  {
+   "fact": "Google's SEO Starter Guide: \"The length of the content alone doesn't matter for ranking purposes\", and there is \"no magical word count target, minimum or maximum\".",
+   "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  {
+   "fact": "Google's helpful content guidance treats this as a warning sign: \"Are you producing lots of content on many different topics in hopes that some of it might perform well in search results?\"",
+   "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  {
+   "fact": "The tip Floey gives: in Search Console's Performance report, the Queries view groups your data \"by the search query users typed\". Impressions count how often your site appeared in results, and position is the average position of your top result. So you can see the words people already type when your site shows up, including any buyer words you have no page for.",
+   "source": "https://support.google.com/webmasters/answer/7576553"
+  },
+  {
+   "fact": "Demand only, not for the script: this week a r/juststart poster said they wrote one page for a very specific buyer search where the current results were weak, and that it has ranked first on Google for about 5 months. The numbers are the poster's own. I could not open the thread to check it, so do not quote it on screen.",
+   "source": "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/"
+  },
+  {
+   "fact": "Any numbers on Maya's screen (impressions, position, how many posts she planned) are her own example numbers, framed as hers, not statistics.",
+   "source": "Flowra facts file"
+  }
+ ],
+ "visualIdea": "Day set, about 25 seconds. HOOK (mayaTight, pose cheeks, expr panic): a phone notification slides down first (\"Mum: started that blog yet? x\"), then Maya says: \"Everyone says blog every week and wait. I just want ONE client!\" Floey on floeyLaptop, deadpan (floeyTight): \"Google doesn't count your posts, Maya.\" Maya, shrugging (wide): \"So what do I write?\" Floey (floey shot): \"One page. The exact words your client types.\" Maya types (pose type, typing sfx), then a whoosh to the central image: a DUO.listInsert titled \"Search Console · Queries\", sub \"Maya's site, last 3 months (example)\", with columns Query / Impr. / Pos. Rows slide in: \"banana bread no eggs\" 4,210 / 6.2, \"cheap tray bakes\" 1,880 / 9.4, \"vegan brownies uk\" 960 / 12.1, \"recipe developer for hire\" 38 / 31.0 (hi, tone bad, ring grows), \"lemon drizzle loaf\" 720 / 8.8. Floey over the ring: \"Someone already typed it. Give them a page.\" Maya: \"Oh.\" (mayaTight, surprised, then a small fist). BUTTON (wide): Maya: \"Mum'll miss the Sunday post.\" Floey, turning front: \"Mum isn't hiring.\" Maya looks to camera, sips cold coffee (pose mug, no DUO.mug drawn). Spoken send line in captions or a fifth-field caption: \"Send this to whoever told you to just start a blog.\" Then the end card. Sounds: buzz on the notification, typing, whoosh for the insert, ding when the ring lands, boing on \"Mum isn't hiring\", thump on the end card.",
+ "pillar": "myth",
+ "instinct": "To get one client from Google, I have to publish a blog post every week for a year and wait.",
+ "flip": "Google doesn't count your blog posts (John Mueller) and tells you to think about the words a user would search for, so one page for the exact words a buyer types can beat a year of posts.",
+ "idea": "Myth: a small business needs a blog. Sometimes it needs one page for the exact words a buyer types.",
+ "style": "duo"
+}

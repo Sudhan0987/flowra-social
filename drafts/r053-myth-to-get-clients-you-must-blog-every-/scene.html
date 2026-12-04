@@ -1,0 +1,172 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../../node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="../../brand/mascot/hum.js"></script>
+<script src="../../brand/mascot/floey.js"></script>
+<script src="../../brand/studio/props.js"></script>
+<script src="../../brand/cast/maya.js"></script>
+<script src="../../brand/cast/duo.js"></script>
+<script src="lines.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";src:url("../../reel/assets/SpaceGrotesk.woff2") format("woff2");font-weight:300 700}
+@font-face{font-family:"Public Sans";src:url("../../reel/assets/PublicSans.woff2") format("woff2");font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#efe6f3}svg{display:block}
+</style>
+</head><body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+// r053 "One client, not a year of posts" (duo style, day set).
+// Maya has planned 52 weekly posts to land one recipe client (frame one: the
+// plan pill and Mum's notification already up, Maya clutching her head).
+// Floey: Google doesn't count posts; the words a client types are in Search
+// Console, Queries. The check: the Queries list on her laptop, "recipe
+// developer for hire" found. Button: Mum's notification again, "Mum isn't
+// hiring.", Maya's flat look to camera, then the end card.
+const M = window.MOUTHS || {};
+const LINES = window.LINES;
+// the pause after each line, from the story
+const GAP = { hook0: 0.3, reframe1: 0.2, doubt2: 0.2, tip3: 0.35, check4: 0.3, payoff5: 0.4, button6: 0.2, button7: 0.6 };
+const { B, DUR: SPOKEN } = DUO.timing(LINES, M, GAP);
+// the silent button (Maya's flat look to camera and one slow nod) plays out before the end card
+const END = SPOKEN + 1.5, DUR = END + 1.6, b = B, SH = DUO.SHOT, SP = DUO.SPOT;
+
+// ---------- the cast ----------
+const F = FLOEY.create({ ...SP.floeyLaptop, facing: -1, mood: "hello", perched: true, view: "side" });
+const MY = MAYA.create({ ...SP.maya, expr: "worried", pose: "cheeks", floey: F });
+// a worried or doubtful line keeps the mouth small and tense, so it never reads as a grin
+const tense = (id, k) => (M[id] || []).map((v) => v * k);
+// Maya's own poses for this scene: hands clutching her head (stress, not cheering),
+// and a palms-up shrug held high and wide of the laptop so her hand never reaches Floey
+const CLUTCH = { L: [200, 178], R: [400, 178] };
+const SHRUG = { L: [168, 432], R: [452, 432], kL: "open", kR: "open" };
+// Floey's close-up: she fills the frame on the lid, Maya fully out of shot
+const FT = { camX: 305, camY: 1040, zoom: 3.6 };
+const OPEN = { camX: 700, camY: 800, zoom: 1.7 };
+const W = { ...OPEN, plan: 1, note: 1, insert: 0, rows: 0, hi: 0, end: 0 };
+const wt = gsap.timeline({ paused: true });
+const shot = (t, s, d = 0.6, ease = "power3.inOut") => wt.to(W, { ...s, duration: d, ease }, t);
+const cut = (t, s) => wt.set(W, { ...s }, t);
+const NOTE_FROM = "Mum", NOTE_TEXT = "Loved Sunday's post! x";
+
+// HOOK0: frame one is the problem already happening: Mum's notification is down,
+// the "52 posts" plan is up, Maya squeezes her cheeks, worried, eyes on her phone
+MY.look(0, 0.3, -0.7).say(b.hook0.start, tense("hook0", 0.4), "hook0");
+F.sfx(0.03, "buzz");
+F.look(0, -0.3, 0).mood(0, "think");
+MY.look(b.hook0.start + 0.9, -0.2, 0.1);
+// "I just want one client!": she clutches her head in a panic, push in on her face
+const want = b.hook0.start + b.hook0.len * 0.58;
+MY.expr(want - 0.05, "panic").pose(want - 0.08, CLUTCH, 0.22).look(want, 0, 0.1)
+  .leanTo(want + 0.1, -2.5, 0.12).leanTo(want + 0.25, 2, 0.14).leanTo(want + 0.42, 0, 0.2);
+F.sfx(want, "boing");
+// mayaTight nudged up a touch so her hands on her head stay in frame
+shot(want - 0.05, { ...SH.mayaTight, camY: 815, zoom: 1.95 }, 0.45, "power3.out");
+wt.to(W, { plan: 0, duration: 0.2 }, want - 0.1);   // the pill would sit on her face in the tight shot
+wt.to(W, { note: 0, duration: 0.35, ease: "power2.in" }, b.hook0.start + 2.6);
+F.sfx(b.hook0.start + 2.6, "whoosh");
+
+// REFRAME1: hard cut to Floey alone, deadpan; one slow half-lidded blink, then a dry tilt
+cut(b.reframe1.start - 0.2, FT);
+MY.expr(b.reframe1.start, "surprised").pose(b.reframe1.start, "rest", 0.4).look(b.reframe1.start, -0.8, 0);
+F.mood(b.reframe1.start - 0.2, "hello").look(b.reframe1.start - 0.2, -0.4, 0).say(b.reframe1.start, M.reframe1 || [], "reframe1");
+F.tl.to(F.S, { squint: 1, duration: 0.14 }, b.reframe1.start + 0.5).to(F.S, { squint: 0, duration: 0.25 }, b.reframe1.start + 0.95);
+F.tiltTo(b.reframe1.start + 1.2, -12, 0.25);
+
+// DOUBT2: wide, Maya's palms-up shrug, doubtful; Floey tilts her head down to the laptop screen, the hint
+shot(b.doubt2.start - 0.25, SH.wide, 0.5);
+MY.expr(b.doubt2.start - 0.05, "think").pose(b.doubt2.start - 0.12, SHRUG, 0.28).leanTo(b.doubt2.start - 0.1, 3)
+  .say(b.doubt2.start, tense("doubt2", 0.6), "doubt2").tiltTo(b.doubt2.start + 0.2, -6).look(b.doubt2.start, -0.9, 0.9);
+F.tiltTo(b.doubt2.start, 0, 0.2).look(b.doubt2.start + 0.1, -0.4, 0);
+F.tiltTo(b.doubt2.start + 1.2, 14, 0.25).look(b.doubt2.start + 1.2, 0.2, 0.9);
+
+// TIP3: push in on Floey for the tip; a chip on "exact words"; Maya listens, chin in hand
+shot(b.tip3.start - 0.15, SH.floey, 0.8, "power2.inOut");
+F.mood(b.tip3.start - 0.1, "think").tiltTo(b.tip3.start, 0, 0.2).look(b.tip3.start, -0.6, 0).say(b.tip3.start, M.tip3 || [], "tip3").chips(b.tip3.start + 0.75, 1);
+MY.leanTo(b.tip3.start, 0).tiltTo(b.tip3.start, 0).expr(b.tip3.start, "think").pose(b.tip3.start + 0.1, "chin", 0.4).look(b.tip3.start + 0.1, -0.9, 0.6);
+// "Search Console, Performance, Queries": back to wide, she types along
+const typeAt = b.tip3.start + 1.45;
+shot(typeAt - 0.1, SH.wide, 0.55);
+MY.pose(typeAt, "type", 0.3).look(typeAt, -0.4, 1.6);
+F.sfx(typeAt + 0.1, "typing", { d: 1.4 });
+F.tiltTo(typeAt + 0.3, 12, 0.2).look(typeAt + 0.3, 0.3, 0.9);
+// the Queries list swings in as she finishes typing; the rows slide in under "Wait."
+const insAt = b.tip3.end - 0.1;
+wt.to(W, { insert: 1, duration: 0.35, ease: "power3.out" }, insAt)
+  .to(W, { rows: 1, duration: 1.0, ease: "none" }, insAt + 0.25);
+F.sfx(insAt, "whoosh");
+
+// CHECK4: "Wait. Recipe developer for hire." the row gets its ring, a hopeful find
+MY.expr(b.check4.start, "surprised").pose(b.check4.start, "rest", 0.3).say(b.check4.start, M.check4 || [], "check4");
+wt.to(W, { hi: 1, duration: 0.5, ease: "power2.out" }, b.check4.start + 0.75);
+F.sfx(b.check4.start + 1.2, "ding");
+// "That's me.": out of the screen, onto Maya: a jolt, then a happy face and a small fist
+const meAt = b.check4.start + b.check4.len * 0.68;
+wt.to(W, { insert: 0, duration: 0.25, ease: "power2.in" }, meAt - 0.3);
+cut(meAt - 0.05, { ...SH.maya, camX: 760 });
+MY.look(meAt - 0.05, -0.3, 0.2).jolt(meAt).expr(meAt + 0.2, "happy").pose(meAt + 0.3, "fist", 0.25);
+F.tiltTo(meAt, 0, 0.2).look(meAt, -0.6, 0);
+
+// PAYOFF5: Floey alone; a tilt on "Someone typed it", a held wink on "its own page"
+cut(b.payoff5.start - 0.15, FT);
+MY.expr(b.payoff5.start, "happy").pose(b.payoff5.start, "rest", 0.4).look(b.payoff5.start, -0.8, 0);
+F.mood(b.payoff5.start - 0.15, "hello").look(b.payoff5.start - 0.15, -0.5, 0).say(b.payoff5.start, M.payoff5 || [], "payoff5");
+F.tiltTo(b.payoff5.start + 0.1, -10, 0.2).tiltTo(b.payoff5.start + 0.9, 0, 0.25);
+const winkAt = b.payoff5.start + b.payoff5.len * 0.7;
+F.sfx(winkAt, "ting");
+F.tl.to(F.S, { squint: 1, duration: 0.06 }, winkAt).to(F.S, { squint: 0, duration: 0.12 }, winkAt + 0.65);
+
+// BUTTON6: wide; Mum's message comes down again; Maya, flat, glances up at it, then at Floey
+shot(b.button6.start - 0.35, SH.wide, 0.5);
+wt.to(W, { note: 1, duration: 0.4, ease: "back.out(1.4)" }, b.button6.start - 0.3);
+F.sfx(b.button6.start - 0.3, "buzz");
+MY.expr(b.button6.start - 0.3, "deadpan").look(b.button6.start - 0.25, 0.15, -1).pose(b.button6.start - 0.3, "rest", 0.3)
+  .say(b.button6.start, tense("button6", 0.28), "button6").look(b.button6.start + 0.85, -0.8, 0).tiltTo(b.button6.start + 0.85, -5).expr(b.button6.start + 0.85, "sad"); // a sheepish pout at Floey: her last excuse
+F.mood(b.button6.start - 0.3, "think").look(b.button6.start - 0.25, 0.2, -0.9).tiltTo(b.button6.start - 0.2, -8, 0.2)
+  .tiltTo(b.button6.start + 0.9, 0, 0.2).look(b.button6.start + 0.9, -0.5, 0);
+
+// BUTTON7: Floey turns to the viewer on "Mum" and lands it; a quick preen; Maya side-eyes her
+shot(b.button7.start - 0.2, SH.floey, 0.5);
+F.pivot(b.button7.start - 0.1, "front").mood(b.button7.start - 0.1, "happy").say(b.button7.start, M.button7 || [], "button7")
+  .preen(b.button7.end + 0.15, 0.8);
+MY.expr(b.button7.start, "annoyed").look(b.button7.start, -0.7, 0).tiltTo(b.button7.start, 0);
+// the silent button: Maya gives the camera a long flat look, arms crossed, then one slow nod
+const lookAt = b.button7.end + 0.35;
+shot(lookAt - 0.1, { camX: 545, camY: 930, zoom: 1.32 }, 0.6, "power2.out");
+MY.expr(lookAt, "deadpan").look(lookAt, 0, 0.05).pose(lookAt, "crossed", 0.35);
+F.sfx(lookAt + 0.05, "boing");
+MY.nod(lookAt + 1.0, 1);
+wt.to(W, { note: 0, duration: 0.35, ease: "power2.in" }, END - 0.5);
+
+// END: the logo card drops in
+wt.to(W, { end: 1, duration: 0.5, ease: "back.out(1.6)" }, END);
+F.sfx(END + 0.05, "thump");
+wt.set({}, {}, DUR);
+
+const ROWS = [
+  { label: "banana bread no eggs", value: "4,210 · 6.2" },
+  { label: "cheap tray bakes", value: "1,880 · 9.4" },
+  { label: "vegan brownies uk", value: "960 · 12.1" },
+  { label: "recipe developer for hire", value: "38 · 31.0", tone: "brand", hi: true },
+  { label: "lemon drizzle loaf", value: "720 · 8.8" },
+];
+
+window.render = function (t) {
+  wt.seek(Math.min(DUR, t), false);
+  const world = DUO.room(t) + MY.svg(t) + DUO.deskFront() + DUO.laptop() + F.svg(t);
+  document.getElementById("stage").innerHTML = DUO.cam(world, W)
+    + DUO.stat(830, 560, W.plan, "52 posts", "warn")   // screen space beside her bun, so it never scales off the frame
+    + DUO.listInsert(W.insert, W.rows, { title: "Search Console: Queries", sub: "Maya's site, last 3 months (example)", cols: ["Query", "Impr. · Pos."], rows: ROWS, hiK: W.hi })
+    + DUO.notification(W.note, NOTE_FROM, NOTE_TEXT, 240)
+    + (W.end < 0.5 ? DUO.captions(LINES, B, t) : "")
+    + DUO.endCard(W.end, t);
+};
+window.DURATION = DUR;
+window.SOUND = () => ({ ...F.sound(DUR), style: "duo", musicFile: "assets/music/mk162.mp3" });
+window.CAMERA = (t) => { wt.seek(Math.min(DUR, t), false); return { camX: W.camX, camY: W.camY, zoom: W.zoom }; };
+window.FLOEY = F;
+window.BEATS = B;
+window.STYLE = "duo";
+window.render(0);
+document.fonts.ready.then(() => window.render(0));
+</script></body></html>

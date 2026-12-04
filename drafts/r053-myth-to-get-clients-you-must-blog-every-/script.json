@@ -1,0 +1,101 @@
+{
+ "title": "One client, not a year of posts",
+ "hookPattern": "The voiced frustration",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "Everyone says blog every week and wait. I just want one client!",
+   "emotion": "worried",
+   "visual": "Frame one, mayaTight, day set. DUO.notification slides down at y 240 (below Instagram's top bar) with a buzz: 'Mum: started that blog yet? x'. Maya in pose cheeks, expression panic. A number pill pops beside her head with a soft blip: 'my plan: 52 posts'."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.2,
+   "say": "Google doesn't count your posts, Maya.",
+   "emotion": "playful",
+   "visual": "floeyTight: Floey perched on the laptop, deadpan. One slow blink, then a small tilt of the head. The notification has slid away."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "So how does a client find me?",
+   "emotion": "curious",
+   "visual": "wide: here we see Maya's reaction to Floey's line. She shrugs, palms up, eyebrows raised, and the 'my plan: 52 posts' pill fades out beside her. Floey tilts her head toward the laptop screen."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.35,
+   "say": "They type exact words. Search Console, Performance, Queries.",
+   "emotion": "warm",
+   "visual": "floey shot: Floey pivots toward the laptop and chips once on 'exact words'. Cut to wide: Maya spins to the desk in pose type, with typing sounds panned left. Whoosh into the laptop screen insert (DUO.listInsert) titled 'Search Console · Queries', subtitle 'Maya's site, last 3 months (example)', columns Query / Impr. / Pos. Rows slide in one at a time: banana bread no eggs 4,210 / 6.2, cheap tray bakes 1,880 / 9.4, vegan brownies uk 960 / 12.1, recipe developer for hire 38 / 31.0, lemon drizzle loaf 720 / 8.8."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "Wait. Recipe developer for hire. That's me.",
+   "emotion": "bright",
+   "visual": "Hold on the insert: the row 'recipe developer for hire' (38 / 31.0, her example numbers) highlights in the bad tone and a red ring grows around it, landing with a ding. On 'That's me', cut to mayaTight: expression surprised, then a small fist."
+  },
+  {
+   "role": "payoff",
+   "speaker": "floey",
+   "pause": 0.4,
+   "say": "Someone typed it. Give it its own page.",
+   "emotion": "warm",
+   "visual": "floeyTight: Floey on the laptop, facing Maya. A tilt on 'Someone typed it', then a wink on 'its own page', with a soft chip."
+  },
+  {
+   "role": "button",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "Mum'll miss the Sunday post.",
+   "emotion": "warm",
+   "visual": "wide: DUO.notification slides down again at y 240 with a buzz: 'Mum: started that blog yet? x'. Maya, expression flat, glances up at it. Floey sits on the laptop, facing her."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.6,
+   "say": "Mum isn't hiring.",
+   "emotion": "proud",
+   "visual": "floey shot: Floey pivots to face the camera on 'hiring', with a boing and a quick preen. Cut to wide: Maya gives the camera a flat look and says nothing. Mum's notification is still at the top. Hold, then a thump into the end card."
+  }
+ ],
+ "loopNote": "The last frame before the end card is Maya's flat look to camera with Mum's 'started that blog yet? x' notification still showing at y 240. The first frame opens on that same notification sliding down with a buzz, so on a replay Mum asks again and Maya panics again.",
+ "caption": "Maya planned a whole year of weekly posts to land one recipe client, because \"everyone says so\". Floey wasn't impressed.\n\nThe tip: Google's John Mueller has said Google doesn't count your blog posts. Clients find you by typing exact words. Open Search Console, go to Performance, then Queries. It lists the words people typed when your site showed up. Look for the hiring words, like \"for hire\" or the name of your service. If one is there and no page is really about it, that's the one page to write.\n\nSend this to whoever told you to \"just start a blog and wait\". Or to the friend who's still waiting.\n\n(Maya and Floey are from Flowra.)",
+ "hashtags": [
+  "#seotips",
+  "#freelancelife",
+  "#bloggingtips",
+  "#searchconsole",
+  "#smallbusinessseo"
+ ],
+ "sticky": 50,
+ "id": "r053-myth-to-get-clients-you-must-blog-every-",
+ "format": "duo-sitcom",
+ "goal": "send",
+ "topic": "Myth: to get clients you must blog every week for a year. Sometimes one page for the exact words a buyer types does the job.",
+ "editorNotes": [
+  "Mum's notification, 'Mum: started that blog yet? x', contradicts the reel's own world. Maya clearly already has a blog: the insert shows banana bread getting 4,210 impressions. The cast also says Mum reads the blog and is the only reader on Sundays. The text also breaks the button: if Mum is asking whether the blog exists, she can't miss 'the Sunday post'. Change the notification so it sets up the button, for example 'Mum: loved Sunday's post! x', and use the same one for the callback at the end.",
+  "Floey's tip line, 'They type exact words. Search Console, Performance, Queries.', sounds written, not spoken. The second half is a menu path read aloud: three nouns that the Kokoro voice will flatten and a viewer won't follow. It also leaves out the plain version (what the list shows you), and 'They type exact words' is stiff. Floey needs one short spoken sentence that names the place and says what it shows, roughly: the words people already type to find you are in Search Console, under Queries. Put the click path on screen in the insert title, not in her mouth.",
+  "The tip beat crams more action into one line than the shot can hold: a Floey close shot with a chip, a cut to wide, Maya typing, a whoosh into the insert, then five rows sliding in. All of that happens over about 4 seconds of speech and a 0.35 s pause, so the rows land on top of Maya's 'Wait.' Split it. Floey speaks in the floey shot. Maya types in wide during the pause, which needs to be longer. The whoosh and the rows come on Maya's 'Wait.', and the highlight ring lands on 'Recipe developer for hire'.",
+  "The hook opens with the notification sliding in. Frame one has to show the problem already happening, so the notification should already be on screen at t=0, with the buzz on the first frame. The 'my plan: 52 posts' pill also has a problem: the rules put it at around x 880, y 610 near her head in world space, and in mayaTight that is likely pushed off frame or over her face. Either show it in a shot where it fits or move it so it sits fully inside the frame in mayaTight. Check this at phone size.",
+  "(polish) 'Give it its own page.' is a tongue-twister aloud ('it its'), and the TTS voice will slur it. Use something easier to say, such as 'Give them a page.' from the brief, which also keeps the focus on the buyer.",
+  "(polish) Several of Maya's expressions are missing or aren't in the studio list. Line 3 says 'eyebrows raised'; name it (think or surprised). Line 4 gives no face while she types (think). Line 5 is voiced bright but drawn surprised; move to happy on 'That's me'. Line 7 says 'flat'; the studio's name is deadpan. The final test samples frames, so set a named expression at the start of every Maya line, including the lines she only listens to.",
+  "(polish) On 'Mum'll miss the Sunday post.', the voice is warm but the face is flat. The line is sheepish and guilty. Pick one feeling and use it for both the voice and the face (for example, voice worried and face sad, or deadpan for both).",
+  "(polish) Some directions can't be drawn with the studio. 'Maya spins to the desk': she is always behind the desk, so use pose type and look down. 'Floey pivots toward the laptop': she is perched on it, and pivot only takes front or side, so use a tilt and look down. A 'soft blip' sound doesn't exist; use pop or tick. A small fist in mayaTight may fall below the frame, so push out to the maya shot for the fist.",
+  "(polish) The ring on 'recipe developer for hire' is red (the bad tone) and lands with a ding. This is the good discovery, not an error. Red plus a ding sends mixed signals and reads like a warning. Keep the low position visible as a fact, but make the ring itself the hopeful find, or use a different sound.",
+  "(polish) Nothing on screen shows that Maya has no page for the query; the viewer only infers it from Floey's line. That's acceptable, but if Maya reacts with a quick 'No page.' or 'I've never written that.' the payoff lands harder and stays true to the Search Console fact.",
+  "(polish) Floey turns to camera on 'hiring', which is the last word of a three-word line, so the turn lands after the joke. Start the pivot on 'Mum' so she is facing front for the punchline. Give the boing to Maya's look to camera after the line, not to the line itself, so the two sounds don't collide.",
+  "(polish) The loopNote uses the loop rule, but the standing rules say loops are for the narrated styles only. Duo reels end on the button and then the end card, which sits between the last frame and a replay anyway. Drop the loop idea. Fade Mum's notification out before the end card thump so it doesn't sit over the logo.",
+  "(polish) Emotion on Floey's reframe: 'playful' fights the deadpan blink and tilt in the visual. 'Google doesn't count your posts, Maya.' works best as flat and dry. Consider a calmer delivery so the voice matches her character."
+ ],
+ "style": "duo",
+ "template": "../drafts/r053-myth-to-get-clients-you-must-blog-every-/scene.html"
+}

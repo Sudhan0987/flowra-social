@@ -1,0 +1,10 @@
+{
+ "pass": false,
+ "problems": [
+  "Frame 08 (Floey's payoff, 'it its own page'): this floeyTight shot has drifted, and Maya is cut off at the right edge. Part of her face outline and her yellow hoodie stick in from the frame edge. The duo README says 'check that nobody is sliced at the frame edge'. Frames 02 and 07 use the same shot without this, so the shot or camera drifted here.",
+  "Frame 08: Mum's notification has already slid down during Floey's payoff line, a whole line early. The script brings it back on Maya's button ('Mum'll miss the Sunday post'). Here it lands on Floey's key tip and pulls attention from it, and it doesn't match what's being said at that moment. Move the notification to the start of Maya's button line, in the wide shot.",
+  "Frame 03 ('So how does a client find me?', meant to sound curious): Maya has a wide, open-mouthed grin with her hands up, which reads as excited or happy. The script asks for a shrug with palms up and raised eyebrows. The duo rules say the face must match the line in every frame.",
+  "Frames 00 and 01 (minor): the pill reads '52 posts', not 'my plan: 52 posts'. Next to 'Loved Sunday's post! x' it looks like she has already written 52 posts, not that she's planning to, which weakens the hook. Restore 'my plan:' or similar. The notification text also differs from the script ('started that blog yet?'). It still works with the button, but make sure the change was intended.",
+  "Frames 02, 07 and 08 (minor): in the floeyTight shots the caption box covers the top point of the large coral spark sticker on the laptop, so the spark looks clipped. Nudge the shot so the sticker sits clear of the captions or is out of frame."
+ ]
+}
