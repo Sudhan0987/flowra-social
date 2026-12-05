@@ -1,0 +1,107 @@
+{
+ "title": "Nobody Hires Pancakes",
+ "hookPattern": "The voiced frustration",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "I keep posting recipes. Still no clients.",
+   "emotion": "worried",
+   "visual": "Day set. Shot is mayaTight. On frame one, the phone notification from 'Mum' is already showing at the top in screen space: 'Any clients yet, love?' Maya is slumped at her desk with a worried expression, looking up at the ceiling. The notification slides away at the end of the line."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.35,
+   "say": "Clients don't search for pancakes.",
+   "emotion": "warm",
+   "visual": "Shot is floeyTight. Floey is perched on the laptop lid. She tilts her head, blinks once and gives a small tongue flick after 'pancakes'."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "But I'm meant to post about everything till something ranks.",
+   "emotion": "curious",
+   "visual": "Shot is maya. Maya sits up out of the slump and shrugs on 'everything', with a flat, annoyed expression. On 'ranks' the shot cuts to wide to catch Floey on the laptop lid giving a slow, deadpan blink at Maya."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.4,
+   "say": "Google lists that as a warning sign.",
+   "emotion": "playful",
+   "visual": "Shot is wide. Floey says it from the laptop lid with a small head tilt toward Maya. Maya drops out of the shrug, and her expression switches from flat to surprised on 'warning sign'."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.35,
+   "say": "Search Console. Performance, Queries tab. What people typed to find you.",
+   "emotion": "warm",
+   "visual": "Shot is wide. Floey turns her head down toward the screen side of the laptop on 'Search Console'. Maya leans in and types, with typing sounds panned to the keyboard and a click sound on 'Queries tab'."
+  },
+  {
+   "role": "check",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "Hire a recipe developer... Oh. They're already looking.",
+   "emotion": "bright",
+   "visual": "Cutaway to the laptop screen insert (listInsert). Title: 'Queries, last 3 months'. Sub line: 'Search Console, Performance (Maya's example)'. Columns: 'Query' and 'Clicks'. Rows: 'banana bread recipe' 41, 'easy pancakes' 28, 'hire a recipe developer' 6 (the hi row). On 'Hire a recipe developer...' a ring grows on the hi row and a '!' pops in beside it. On 'Oh.' cut to mayaTight: Maya's expression goes from surprised to bright."
+  },
+  {
+   "role": "payoff",
+   "speaker": "floey",
+   "pause": 0.3,
+   "say": "And landing on your pancakes.",
+   "emotion": "playful",
+   "visual": "Cutaway to a second laptop screen insert (listInsert), held for the whole line while Floey speaks over it. Title: 'Pages'. Sub line: 'Query: hire a recipe developer'. Columns: 'Page' and 'Clicks'. Single hi row: '/fluffy-pancakes' 6, ringed from the start. A soft pop sound on 'pancakes'."
+  },
+  {
+   "role": "payoff",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "One page for that search. Not more pancakes.",
+   "emotion": "determined",
+   "visual": "Shot is wide. Maya has a determined expression and types fast, with typing sounds panned to the keyboard. On the laptop lid Floey gives a slow, approving head tilt on 'Not more pancakes'."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.6,
+   "say": "You're welcome.",
+   "emotion": "proud",
+   "visual": "Shot is wide. Floey preens one wing, then says the line straight to camera. Maya stops typing, picks up her mug (a held prop, so DUO.mug() is not drawn on the desk as well), sips, makes a flat face because the coffee is cold, and looks to camera without a word. Hold, then the end card."
+  }
+ ],
+ "loopNote": "No loop. Loops are a rule for the narrated styles, so this duo reel ends on the button: Floey's 'You're welcome.', Maya's cold coffee sip and her look to camera, a 0.6 second hold, then the end card. Nothing new appears after the button.",
+ "caption": "Posting recipe after recipe and still no clients? Maya was too.\n\nFloey's fix: open Search Console, go to Performance and click the Queries tab. Those are the words people typed when your site showed up. If a buyer's words are in there (in Maya's example it's \"hire a recipe developer\"), click that query and open the Pages tab. Hers were landing on a pancake post. She doesn't need more posts. She needs one page that answers exactly what that buyer searched for.\n\nGoogle's own guidance lists producing lots of content on many different topics, hoping some of it ranks, as a warning sign.\n\nWho told you to \"just post more and wait\"? Send this to the freelancer who's still waiting.",
+ "hashtags": [
+  "#freelancetips",
+  "#searchconsole",
+  "#seotips",
+  "#smallbusinessmarketing",
+  "#contentmarketing"
+ ],
+ "sticky": 51,
+ "id": "r054-myth-a-small-business-needs-a-blog-and-a",
+ "format": "duo-sitcom",
+ "goal": "send",
+ "topic": "Myth: a small business needs a blog and a year of waiting. Sometimes it needs one page written for the exact words a buyer types.",
+ "editorNotes": [
+  "The reel never states the myth it is busting. The topic, pillar and instinct are all 'start a blog and wait a year'. No line says 'blog' or 'wait': the hook is 'I keep posting recipes. Still no clients.' and the doubt line becomes 'post about everything'. The viewer we want to send it to is the freelancer who was told 'just start a blog', and they won't recognise their own advice being knocked down. Put the 'everyone said blog and wait' advice into Maya's hook or her pushback, in her own panicky words. Her last line also loses the 'not a blog' contrast the brief set up.",
+  "The logic breaks between the hook and the doubt. Maya says she posts recipes, which is one topic. Then she says she's 'meant to post about everything till something ranks', and Floey says Google lists that as a warning sign. Google's warning is about lots of content on many different topics, which isn't what Maya has been doing. So the flip doesn't land on her real problem, which is writing for readers instead of for the words a client types. Her pushback also sounds like a rule she half-believes rather than the viewer's natural doubt. Make the doubt the real thing she was told (post loads, keep going, wait), so Floey's warning-sign answer hits what Maya actually did.",
+  "Floey's punchline 'And landing on your pancakes.' is delivered over a second listInsert for the whole line, so neither character is on screen for the funniest beat. The studio rule says to cut to the listener's face for the punchline reaction, and the listener must never be frozen or unseen. The cut pattern is also insert, then mayaTight, then insert again inside about 5 seconds, which reads as choppy. Show the page as part of the first insert, or keep the insert short. Then land the line on Maya's face: her 'bright' should drop into a facepalm or a deadpan look.",
+  "The button has three timing and staging gaps. (1) Floey preens, then her line, then Maya stops typing, picks up the mug, sips, pulls a cold-coffee face and looks to camera. That needs about 2.5 to 3 seconds of silent acting after 'You're welcome.', but the script gives a 0.6 second pause and a 0.6 second hold, so the end card would cover the look to camera. State that END is pushed back to fit the acting. (2) The mug is never set up: if DUO.mug() isn't drawn earlier, Maya picks up a mug from nowhere. Draw it on the desk from frame one and hide it on the frame her pose becomes 'mug'. (3) Maya is typing at desk centre while the mug sits at the desk's right end, so give her time to reach it.",
+  "(polish) Three running jokes are stacked in one reel: Mum's notification, Floey's 'You're welcome.' and the cold coffee. The cast rule is one every few reels. The cold coffee also doesn't fit its own setup: the joke is that it goes cold 'by the time she finds out it was fine', and here nothing turned out fine, she just found a fix. Keep Mum (it sets up the hook) and one other. A button that calls back to pancakes would likely beat a generic 'You're welcome.'",
+  "(polish) The doubt line's voice and face don't match. The emotion is 'curious', but the visual asks for a 'flat, annoyed expression' and a shrug. Pushback is defensive, not curious. Pick a voice emotion that matches the face; the cast note says Maya goes flat when she's annoyed.",
+  "(polish) Floey's 'Clients don't search for pancakes.' is tagged 'warm'. It's a deadpan reframe, and warm delivery softens the dryness that makes Floey funny. 'Playful' fits her character better.",
+  "(polish) The check line is one emotion ('bright') over two different moments. 'Hire a recipe developer...' is Maya reading the screen, which should be curious or puzzled. 'Oh. They're already looking.' is the realisation. Sound and face are set per line, so either split the line so 'Oh.' gets its own surprised beat, or tag it so the read-out doesn't sound happy before she's understood it.",
+  "(polish) The '!' that 'pops in beside' the row inside the insert is a misuse. DUO.mark is a comic mark drawn by a character's head in the room, not inside a screen insert. Put the '!' by Maya's head on the cut to mayaTight on 'Oh.', and let the ring on the hi row do the job inside the insert.",
+  "(polish) It runs long for the 'short-25s' experiment. The dialogue is about 66 words, plus about 3 seconds of pauses, plus the silent button acting and the 1.6 second end card, which puts it near 30 seconds. Trim words: the tip line and Maya's doubt line are the wordiest.",
+  "(polish) A few lines read as written rather than spoken. 'Search Console. Performance, Queries tab. What people typed to find you.' sounds like a menu path. It's accurate and checkable, but it's the least Floey-sounding line; make it shorter and drier. Maya's 'One page for that search.' is also a bit stiff for a fast, excited Maya."
+ ],
+ "style": "duo",
+ "template": "../drafts/r054-myth-a-small-business-needs-a-blog-and-a/scene.html"
+}

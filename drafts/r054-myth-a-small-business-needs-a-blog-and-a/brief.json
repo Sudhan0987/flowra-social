@@ -1,0 +1,47 @@
+{
+ "topic": "Myth: a small business needs a blog and a year of waiting. Sometimes it needs one page written for the exact words a buyer types.",
+ "angle": "Maya wants freelance work (developing recipes for brands) and has been told to \"blog for a year and wait\". Floey flips it with Google's own warning against \"lots of content on many different topics\" hoping some of it ranks. Then she sends Maya to her Search Console queries, where Maya finds that people are already searching words like \"hire a recipe developer\" and landing on her pancake post. The payoff is that she doesn't need fifty posts. She needs one page that answers the words a client already types.",
+ "whyNow": "This came up in this week's social listening (29 Nov): a r/juststart thread (5 comments) where a consultant says one page written for a narrow buyer search has held number one for months, plus repeated r/content_marketing questions about whether to write new posts or fix what you already have. The poster's numbers are their own, so they stay out of the reel. Experiment field: 'short-25s' (aim for about 25 seconds, and the hook has no number).",
+ "goal": "send",
+ "audience": "Freelancers, consultants and small business owners with a site (plus the bloggers and agency people who build those sites) who were told \"just start a blog\" and are tired of waiting for it to bring in a single client.",
+ "facts": [
+  {
+   "fact": "Google's SEO Starter Guide, under the heading 'Expect your readers' search terms', says: 'Think about the words that a user might search for to find a piece of your content.'",
+   "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  {
+   "fact": "The same guide gives the example that some people search 'charcuterie' and others 'cheese board', and adds that you need not worry about anticipating every variation, because Google's language matching can relate a page to many queries.",
+   "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  {
+   "fact": "Google's SEO Starter Guide says content length alone doesn't matter for ranking and there is no magical word count target, minimum or maximum. The guide does not mention blogs at all.",
+   "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  {
+   "fact": "Google's helpful content guidance lists 'Are you producing lots of content on many different topics in hopes that some of it might perform well in search results?' as a warning sign of search-engine-first content.",
+   "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  {
+   "fact": "Google's helpful content guidance asks whether you have an existing or intended audience for your business or site that would find the content useful if they came to you directly.",
+   "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  {
+   "fact": "In the Search Console Performance report, the Queries dimension groups your data by the search terms people typed into Google. You open it with the Queries tab above the table.",
+   "source": "https://support.google.com/webmasters/answer/7576553"
+  },
+  {
+   "fact": "Demand: a r/juststart post describes a consultant who wrote one page for a very specific buyer search (where the existing results were weak) and says it has ranked number one for months. Those are the poster's own claims and are not shown as numbers in the reel. The post could not be opened directly from here; the link comes from the 29 Nov social listening.",
+   "source": "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/"
+  },
+  {
+   "fact": "Any query names, impressions or clicks shown on Maya's screen are Maya's own example numbers, not real data or statistics.",
+   "source": "Flowra finding"
+  }
+ ],
+ "visualIdea": "Day set. Hook: a phone notification slides down from \"Mum\": \"Any clients yet, love?\" Maya slumps over her laptop: \"Everyone said start a blog and wait. I just want one client.\" Floey is perched on the laptop lid (floeyTight): \"Then write one page for the words that client types.\" Maya pushes back (\"But Google wants loads of posts\"), and Floey answers dryly that Google actually lists that as a warning sign. The check is a listInsert of Maya's Search Console Queries with the title \"Queries, last 3 months\". The rows are example values: \"banana bread recipe\", \"easy pancakes\", \"hire recipe developer\" (the hi row, shown landing on /fluffy-pancakes), and so on. The ring grows on the hire row, a \"!\" mark appears and Maya says \"Oh. They're already looking.\" Floey: \"And finding pancakes.\" Button: Maya types fast (typing sfx): \"Writing one page. Not a blog.\" Floey: \"You're welcome.\" Maya sips her coffee, finds it cold, and looks to camera. End card. Keep it to about 25 seconds, with no number in the hook.",
+ "pillar": "myth",
+ "instinct": "To get found on Google and win a client, I need a blog full of posts and months of waiting.",
+ "flip": "Google's own guidance tells you to think about the words people search for, and it lists churning out lots of content on many topics as a warning sign, so one useful page for the exact words a buyer types can beat a pile of posts.",
+ "idea": "Myth: a small business needs a blog. Sometimes it needs one page for the exact words a buyer types.",
+ "style": "duo"
+}

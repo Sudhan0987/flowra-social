@@ -1,0 +1,268 @@
+{
+ "style": "Day set in Maya's room (DUO.room, day sky with a drifting cloud), warm daylight palette; Maya behind the desk with her pencil bun, Floey perched on the laptop lid facing her (facing -1). One notification (Mum) in the hook, one listInsert cutaway for the check, the mug in Maya's hand only for the button, music mk162, Flowra only on the end card.",
+ "panels": [
+  {
+   "beat": 0,
+   "at": 0,
+   "shot": "close",
+   "camera": "drift",
+   "subject": "mayaTight: Maya slumped at the desk, worried, eyes up at the ceiling; phone notification from 'Mum' already showing at the top in screen space",
+   "action": "Frame one is the problem: the notification is already down, Maya slumps lower as she starts 'I keep posting recipes'. Slow drift in.",
+   "onScreenData": "Any clients yet, love?",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "buzz"
+    }
+   ]
+  },
+  {
+   "beat": 0,
+   "at": 1.6,
+   "shot": "close",
+   "camera": "static",
+   "subject": "mayaTight: Maya, worried, hands coming up to her cheeks",
+   "action": "On 'Still no clients' she drops her face into her hands (pose cheeks) and the notification slides up and away at the end of the line.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 1.1,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "beat": 1,
+   "at": 0,
+   "shot": "close",
+   "camera": "static",
+   "subject": "floeyTight: Floey alone, perched on the laptop lid, calm and dry",
+   "action": "Quick cut to Floey: she tilts her head, blinks once, delivers the line flat, then a small tongue flick after 'pancakes'.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 2,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya alone, Floey out of frame",
+   "action": "She sits up out of the slump, annoyed and flat, and shrugs on 'everything' (pose shrug).",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 2,
+   "at": 2.2,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya mid-shrug behind the desk, Floey on the laptop lid",
+   "action": "Cut on 'ranks' to the two-shot: Floey gives Maya a slow, deadpan blink while Maya holds the shrug.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 3,
+   "at": 0,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Floey on the laptop lid, Maya still in the shrug",
+   "action": "Floey tilts her head toward Maya and says the line; Maya's shrug starts to sag.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 3,
+   "at": 1.1,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya, the listener reaction",
+   "action": "On 'warning sign' cut to her face: she drops the shrug with a startled jolt, flat face switches to surprised, a '?' mark pops by her bun. Push-in for the realisation.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: closer two-shot favouring Floey on the lid, Maya at the edge",
+   "action": "On 'Search Console' Floey turns her head down toward the screen side of the laptop, giving the tip calmly. Maya looks at her (look x -1).",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 4,
+   "at": 1.6,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya leaning in to the laptop, hands on the keys",
+   "action": "Maya leans in and types (pose type, look down at the laptop); a sharp key click on 'Queries tab'.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "type"
+    },
+    {
+     "at": 0.8,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "at": 3,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: Maya hunched over the laptop, Floey on the lid",
+   "action": "Pull out on 'What people typed to find you': Maya scrolls, think face, Floey peers down at the screen with her.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 0,
+   "shot": "insert",
+   "camera": "static",
+   "subject": "Laptop screen insert (DUO.listInsert): title 'Queries, last 3 months', sub 'Search Console, Performance (Maya's example)', columns Query and Clicks; rows banana bread recipe 41, easy pancakes 28, hire a recipe developer 6 (hi)",
+   "action": "The insert swings in and the rows slide in; as Maya reads 'Hire a recipe developer...' a ring grows on the hi row and a '!' pops in beside it.",
+   "onScreenData": "6",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "whoosh"
+    },
+    {
+     "at": 1.2,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 1.9,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya's face lit by the screen",
+   "action": "Cut on 'Oh.': surprised turns bright (expr happy) on 'They're already looking', slow push-in.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "kind": "ding"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "floey: closer two-shot favouring Floey on the lid, Maya's bright face beside her",
+   "action": "Floey adds the sting dryly; on 'pancakes' Maya's bright face sinks to deadpan and she turns slowly to look at Floey (look x -1).",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 1.2,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya, determined, typing fast",
+   "action": "Determined face, pose type with fast hands as she says 'One page for that search'.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "type"
+    },
+    {
+     "at": 0.7,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "at": 1.4,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya typing, Floey on the laptop lid",
+   "action": "Cut to the two-shot on 'Not more pancakes': Floey gives a slow, approving head tilt while Maya keeps hammering the keys, then Floey preens one wing.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "at": 0,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "floeyTight: Floey on the lid",
+   "action": "Floey finishes the preen, pivots front and says 'You're welcome.' straight to camera.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 8,
+   "at": 1,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "wide: Maya and Floey; mug now in Maya's hand (pose mug), no DUO.mug() on the desk",
+   "action": "Maya stops typing, picks up her mug and sips.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 8,
+   "at": 2,
+   "shot": "close",
+   "camera": "static",
+   "subject": "mayaTight: Maya holding the mug",
+   "action": "Cold coffee: her face goes flat (deadpan), she lowers the mug and gives the camera a silent look. Hold.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "bonk"
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "at": 3.6,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "End card (DUO.endCard): Flowra logo intact, 'Maya & Floey, every day', Floey perched on the spark's left arm facing camera",
+   "action": "The end card drops in and holds.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0,
+     "kind": "slam"
+    }
+   ]
+  }
+ ],
+ "posterAt": 1
+}
