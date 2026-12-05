@@ -650,7 +650,7 @@
   },
   {
    "id": "r039-maya-spent-the-afternoon-on-a-geo-checkl",
-   "status": "approved",
+   "status": "published",
    "topic": "Maya spent the afternoon on a GEO checklist for a new post (an llms file, chopping it into chunks, \"AI schema\"), and Google's AI Overview still quoted her plain old post that already ranks.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-19T14:55:57.670Z",
@@ -658,7 +658,14 @@
    "idea": "Follow the GEO checklist, they said. The AI still quoted the page that already ranked.",
    "style": "duo",
    "run": 44543050012,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-05",
+    "instagram": "18079322510774561",
+    "facebook": "1866187267752101",
+    "youtube": "oGWTQCJL2qA",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r040-maya-searches-her-brand-new-site-s-name-",
