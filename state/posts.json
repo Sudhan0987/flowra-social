@@ -669,7 +669,7 @@
   },
   {
    "id": "r040-maya-searches-her-brand-new-site-s-name-",
-   "status": "approved",
+   "status": "published",
    "topic": "Maya searches her brand new site's name and finds every site but hers. Is Google ignoring her, or does it simply not know she exists yet?",
    "format": "duo-sitcom",
    "madeAt": "2026-11-20T14:27:12.862Z",
@@ -677,7 +677,14 @@
    "idea": "Maya searches her own brand new site's name and Google shows everyone but her",
    "style": "duo",
    "run": 44749003162,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-06",
+    "instagram": "18121665514998389",
+    "facebook": "2751019238651974",
+    "youtube": "bA1fArUJIfU",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r041-myth-google-wants-long-posts-maya-is-pad",
