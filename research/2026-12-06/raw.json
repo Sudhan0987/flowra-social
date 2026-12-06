@@ -1,0 +1,290 @@
+[
+  {
+    "query": "Google Search Console traffic drop",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/",
+    "title": "I made one page for a keyword with 41 impressions a month instead of starting a blog. It's been #1 on Google for 5 months.",
+    "date": "2026-11-28",
+    "engagement": "89 num_comments, 8 score",
+    "summary": "For a freelancer or a small service business, the SEO advice is usually one of two things: start a blog and wait 6 months, or pay for links. Both are slow or expensive when you're one person.\n\nThere's a third option I keep coming back to: one page, for one very specific keyword a buyer types, where the current results are weak.\n\nWhat I did, in June, on my own consulting site (I'm in France, so the"
+  },
+  {
+    "query": "Google Search Console traffic drop",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/content_marketing/comments/1ye4gmr/google_search_console_now_shows_clicks_from_ai/",
+    "title": "google search console now shows clicks from ai overviews, anyone using it for reporting?",
+    "date": "2026-12-06",
+    "engagement": "7 num_comments, 1 score",
+    "summary": "google added clicks and ctr for ai overviews and ai mode to search console on dec 1. it's under performance, search results, generative ai. you can split ai features from regular web results, but not ai overviews from ai mode.\n\n  \nthe clicks were already counted in the normal numbers, so nothing new is added, you can just see them now.\n\n  \ni'm still learning seo and content, so i'm not sure how to"
+  },
+  {
+    "query": "Google Search Console traffic drop",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/TechSEO/comments/1ydhiib/google_serp_results_now_return_googlecomgotourl/",
+    "title": "Google SERP results now return google.com/goto?url=... links instead of real URLs. How I handled it in n8n",
+    "date": "2026-12-05",
+    "engagement": "5 num_comments, 2 score",
+    "summary": "**Posting this in case it helps someone hitting the same thing.**\n\n**The problem I faced when I saw it falling apart:** I have an n8n workflow that pulls Google results for site:example.com <keyword> and extracts the URLs for later steps. It worked until the URLs in the organic results stopped being real links.\n\nEvery result looked like this:\n\nhttps://google.com/goto?url=XX...&gsessionid=...\n\nGoog"
+  },
+  {
+    "query": "Google Search Console traffic drop",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/bigseo/comments/1ycljpr/has_anyone_recovered_from_a_google_spam_manual/",
+    "title": "Has Anyone Recovered from a Google Spam Manual Action?",
+    "date": "2026-12-04",
+    "engagement": "25 num_comments, 4 score",
+    "summary": "My website recently received a Google manual action for spam-related content, specifically affecting the /blog/ section.\n\nI deleted the old /blog/ section and created a new /petcare/ section. I’m now publishing two high-quality, original articles per week.\n\nI submitted a reconsideration request on November 23, but it’s been more than 10 days and I haven’t received any response from Google.\n\nMy big"
+  },
+  {
+    "query": "Google Search Console traffic drop",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/TechSEO/comments/1ydjndu/a_few_google_search_and_search_console_updates/",
+    "title": "A few Google Search and Search Console updates from November 2026 worth knowing about",
+    "date": "2026-12-05",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "Google Search Console traffic drop",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/TechSEO/comments/1ydmb4m/what_are_some_common_reasons_why_a_website_passes/",
+    "title": "What are some common reasons why a website passes PageSpeed Insights but fails Core Web Vitals in Google Search Console?",
+    "date": "2026-12-05",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "hackernews",
+    "url": "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11",
+    "title": "Reddit's traffic is down 13%, partly thanks to AI Overviews",
+    "date": "2026-11-15",
+    "engagement": "3 comments, 15 points",
+    "summary": "or because of the Ai slop content?\nThere is less value there for me these days and with the coming login wall, I doubt I will visit the site at all. Gotta be partially due to random blocking access for those who don't have accounts as well as AI.\nReddit is a dead man walking (it's IPO and subsequent price seems pretty darn healthy though, barring the recent, on-going tech correction). Or forcing users to create accounts and log in, then banning them if they dare try and participate in the conver"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/TechSEO/comments/1ydzdor/google_ai_seo_ai_overviews_ai_mode_seo_outback/",
+    "title": "Google AI SEO: AI Overviews & AI Mode - SEO Outback",
+    "date": "2026-12-06",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "hackernews",
+    "url": "https://gizmodo.com/the-faa-is-rolling-out-its-ai-air-traffic-tool-nationwide-2000839347",
+    "title": "The FAA Rolled Out AI Air Traffic Tool a Few Days Ago?",
+    "date": "2026-11-14",
+    "engagement": "3 comments, 5 points",
+    "summary": "The FAA Rolled Out AI Air Traffic Tool a Few Days Ago?"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/juststart/comments/1y170cc/has_ai_traffic_caught_up_with_google_on_your/",
+    "title": "Has AI traffic caught up with Google on your sites yet? On one store I watch, it's now almost 1 to 1",
+    "date": "2026-11-20",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/SEO/comments/1ydup26/i_built_an_ai_visibility_tool_that_asked_chatgpt/",
+    "title": "I built an AI Visibility Tool that asked ChatGPT, Gemini, Perplexity and Claude the same 20 local questions.",
+    "date": "2026-12-05",
+    "engagement": "1 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "hackernews",
+    "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+    "title": "All AI-generated code should be Open Source",
+    "date": "2026-11-15",
+    "engagement": "674 comments, 1293 points",
+    "summary": "If AI generated code is not copyrightable, releasing it under an open source license is meaningless. What’s the point, if you can generate infinte code? agreed. The problem is _which_ open source, because what we're probably going to slowly realize is most software will now be a public good and proper governance is needed thats indistinguishable from a public utility.\nBut we're not headed in that direction are we."
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "hackernews",
+    "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+    "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+    "date": "2026-11-12",
+    "engagement": "106 comments, 358 points",
+    "summary": "Ok buddy Is this a derived from flash next? That's the impression I get from reading over everything. Using Strata +  Qwen 3.8 Flash Next now and I am beyond impressed. It's basically as capable as 5.6 Luna in my hands so far. If this is an upgrade I can't wait to try it out. This is not open source, this is open weights"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/bigseo/comments/1ycneu9/ai_seo_workflows/",
+    "title": "AI SEO Workflows",
+    "date": "2026-12-04",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/SEO/comments/1yduux4/can_a_single_ai_instructions_page_hurt_a_site_in/",
+    "title": "Can a single “AI Instructions” page hurt a site in Google Search?",
+    "date": "2026-12-05",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "AI Overviews clicks lost blog traffic",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/SEO/comments/1ydtufi/building_ai_projects_on_a_budget_some_useful/",
+    "title": "Building AI projects on a budget — some useful platforms I've come across",
+    "date": "2026-12-05",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "content decay updating old blog posts",
+    "source": "hackernews",
+    "url": "https://lordmatt.co.uk/technology/the-internet/blogs-and-blogging/i-dare-you-to-make-a-best-content-algorithm-for-your-blog/",
+    "title": "I dare you to make a \"best content algorithm\" for your blog",
+    "date": "2026-11-30",
+    "engagement": "0 comments, 3 points",
+    "summary": "I dare you to make a \"best content algorithm\" for your blog"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/content_marketing/comments/1ye4gmr/google_search_console_now_shows_clicks_from_ai/",
+    "title": "google search console now shows clicks from ai overviews, anyone using it for reporting?",
+    "date": "2026-12-06",
+    "engagement": "7 num_comments, 1 score",
+    "summary": "google added clicks and ctr for ai overviews and ai mode to search console on dec 1. it's under performance, search results, generative ai. you can split ai features from regular web results, but not ai overviews from ai mode.\n\n  \nthe clicks were already counted in the normal numbers, so nothing new is added, you can just see them now.\n\n  \ni'm still learning seo and content, so i'm not sure how to"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "hackernews",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "date": "2026-12-05",
+    "engagement": "447 comments, 840 points",
+    "summary": "The best case scenario is Google continuing to lock down its platform, proving it's a monopoly, forcing people to finally develop a non-Android alternative. Chasing Google's platform only leads back here, and Android requires expensive hardware to run without performance issues. Alternative devices ... I mean it's not exactly the strongest case when the argument from GraphineOS is \"let me in the exclusive club\" instead of attestation being fundamentally user hostile and supporting software's abi"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/TechSEO/comments/1ydhiib/google_serp_results_now_return_googlecomgotourl/",
+    "title": "Google SERP results now return google.com/goto?url=... links instead of real URLs. How I handled it in n8n",
+    "date": "2026-12-05",
+    "engagement": "5 num_comments, 2 score",
+    "summary": "**Posting this in case it helps someone hitting the same thing.**\n\n**The problem I faced when I saw it falling apart:** I have an n8n workflow that pulls Google results for site:example.com <keyword> and extracts the URLs for later steps. It worked until the URLs in the organic results stopped being real links.\n\nEvery result looked like this:\n\nhttps://google.com/goto?url=XX...&gsessionid=...\n\nGoog"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "hackernews",
+    "url": "https://cleanyour.tv",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "date": "2026-12-04",
+    "engagement": "204 comments, 595 points",
+    "summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/SEO/comments/1ye5lu4/can_a_google_spam_update_hit_a_site_before_google/",
+    "title": "Can a Google spam update hit a site before Google announces it?",
+    "date": "2026-12-06",
+    "engagement": "1 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/TechSEO/comments/1ydmb4m/what_are_some_common_reasons_why_a_website_passes/",
+    "title": "What are some common reasons why a website passes PageSpeed Insights but fails Core Web Vitals in Google Search Console?",
+    "date": "2026-12-05",
+    "engagement": "0 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/",
+    "title": "I made one page for a keyword with 41 impressions a month instead of starting a blog. It's been #1 on Google for 5 months.",
+    "date": "2026-11-28",
+    "engagement": "89 num_comments, 8 score",
+    "summary": "For a freelancer or a small service business, the SEO advice is usually one of two things: start a blog and wait 6 months, or pay for links. Both are slow or expensive when you're one person.\n\nThere's a third option I keep coming back to: one page, for one very specific keyword a buyer types, where the current results are weak.\n\nWhat I did, in June, on my own consulting site (I'm in France, so the"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "hackernews",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "title": "Google account banned due to Gemini usage?",
+    "date": "2026-11-29",
+    "engagement": "373 comments, 597 points",
+    "summary": "Google account banned due to Gemini usage?"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "hackernews",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "date": "2026-11-29",
+    "engagement": "322 comments, 667 points",
+    "summary": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "hackernews",
+    "url": "https://bannedfromgoogle.com/",
+    "title": "Banned from Google?",
+    "date": "2026-11-29",
+    "engagement": "464 comments, 991 points",
+    "summary": "I put up a quick website for people who were banned from Google, or who are worried about getting banned. Some things are huge lifts and not really feasible (replacing Gmail), but others like replacing Authenticator or Google Photos are easier than you might expect. I swapped out Authenticator and p... Why aren't there regulations against being banned by Google. Side question: what if I get banned by all supermarkets etc.; where would I get food? I just tried to translate a German subtitle for t"
+  },
+  {
+    "query": "Google core update recovery content",
+    "source": "hackernews",
+    "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+    "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
+    "date": "2026-11-25",
+    "engagement": "375 comments, 515 points",
+    "summary": "Google releases Cogentic papers on integer factorization, discrete logs and more"
+  },
+  {
+    "query": "SEO client reporting agency",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/content_marketing/comments/1ye4gmr/google_search_console_now_shows_clicks_from_ai/",
+    "title": "google search console now shows clicks from ai overviews, anyone using it for reporting?",
+    "date": "2026-12-06",
+    "engagement": "7 num_comments, 1 score",
+    "summary": "google added clicks and ctr for ai overviews and ai mode to search console on dec 1. it's under performance, search results, generative ai. you can split ai features from regular web results, but not ai overviews from ai mode.\n\n  \nthe clicks were already counted in the normal numbers, so nothing new is added, you can just see them now.\n\n  \ni'm still learning seo and content, so i'm not sure how to"
+  },
+  {
+    "query": "SEO client reporting agency",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/bigseo/comments/1yd44mr/should_i_invest_in_seo/",
+    "title": "Should I invest in SEO?",
+    "date": "2026-12-05",
+    "engagement": "4 num_comments, 0 score",
+    "summary": "I run a video agency and our website launched in February 2026 From February through August, we were getting a steady flow of inbound pricing requests, mainly from Google Search and YouTube.  \nThen things slowed down around September, and October/November were basically dead.\n\nHere's what an audit found.  \nGoogle Search Console:  \nFeb-Aug: 133 clicks, 5,108 impressions   \nSeptember: 43 clicks, 3,2"
+  },
+  {
+    "query": "ChatGPT Perplexity referral traffic SEO",
+    "source": "reddit",
+    "url": "https://www.reddit.com/r/SEO/comments/1ydup26/i_built_an_ai_visibility_tool_that_asked_chatgpt/",
+    "title": "I built an AI Visibility Tool that asked ChatGPT, Gemini, Perplexity and Claude the same 20 local questions.",
+    "date": "2026-12-05",
+    "engagement": "1 num_comments, 1 score",
+    "summary": "[removed]"
+  },
+  {
+    "query": "ChatGPT Perplexity referral traffic SEO",
+    "source": "hackernews",
+    "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+    "title": "ChatGPT Wallet",
+    "date": "2026-11-16",
+    "engagement": "80 comments, 46 points",
+    "summary": "ChatGPT Wallet"
+  }
+]

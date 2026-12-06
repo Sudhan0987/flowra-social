@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "reels": [
   {
    "id": "r002-find-the-pages-quietly-losing-traffic-in",
@@ -16,8 +16,8 @@
    "experiment": "",
    "style": "floey-garden",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 53.8,
+    "date": "2026-12-06",
+    "ageDays": 60.8,
     "instagram": {
      "views": 89,
      "reach": 79,
@@ -31,7 +31,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 16,
+     "viewCount": 17,
      "likeCount": 1,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -222,6 +222,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 60.8,
+     "instagram": {
+      "views": 89,
+      "reach": 79,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 4207,
+      "ig_reels_video_view_total_time": 370285
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 17,
+      "likeCount": 1,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -240,8 +263,8 @@
    "experiment": "",
    "style": "floey-garden",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 52.8,
+    "date": "2026-12-06",
+    "ageDays": 59.8,
     "instagram": {
      "views": 18,
      "reach": 19,
@@ -255,7 +278,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 58,
+     "viewCount": 59,
      "likeCount": 1,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -446,6 +469,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 59.8,
+     "instagram": {
+      "views": 18,
+      "reach": 19,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2240,
+      "ig_reels_video_view_total_time": 42561
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 59,
+      "likeCount": 1,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -464,8 +510,8 @@
    "experiment": "",
    "style": "floey-garden",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 52.6,
+    "date": "2026-12-06",
+    "ageDays": 59.6,
     "instagram": {
      "views": 5,
      "reach": 5,
@@ -479,7 +525,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 136,
+     "viewCount": 137,
      "likeCount": 1,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -670,6 +716,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 59.6,
+     "instagram": {
+      "views": 5,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 9861,
+      "ig_reels_video_view_total_time": 59166
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 137,
+      "likeCount": 1,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -688,8 +757,8 @@
    "experiment": "",
    "style": "floey-garden",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 50.7,
+    "date": "2026-12-06",
+    "ageDays": 57.7,
     "instagram": {
      "views": 117,
      "reach": 104,
@@ -703,7 +772,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 28,
+     "viewCount": 29,
      "likeCount": 0,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -894,6 +963,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 57.7,
+     "instagram": {
+      "views": 117,
+      "reach": 104,
+      "saved": 2,
+      "shares": 1,
+      "likes": 3,
+      "comments": 0,
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 3031,
+      "ig_reels_video_view_total_time": 324342
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 29,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -912,8 +1004,8 @@
    "experiment": "short-first-frame",
    "style": "pro",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 47.8,
+    "date": "2026-12-06",
+    "ageDays": 54.8,
     "instagram": {
      "views": 15,
      "reach": 12,
@@ -927,7 +1019,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 10,
+     "viewCount": 11,
      "likeCount": 0,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -1072,6 +1164,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 54.8,
+     "instagram": {
+      "views": 15,
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2676,
+      "ig_reels_video_view_total_time": 37465
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 11,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -1090,8 +1205,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 45.8,
+    "date": "2026-12-06",
+    "ageDays": 52.8,
     "instagram": {
      "views": 12,
      "reach": 10,
@@ -1250,6 +1365,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 52.8,
+     "instagram": {
+      "views": 12,
+      "reach": 10,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 8333,
+      "ig_reels_video_view_total_time": 91669
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 20,
+      "likeCount": 2,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -1268,8 +1406,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 43.8,
+    "date": "2026-12-06",
+    "ageDays": 50.8,
     "instagram": {
      "views": 117,
      "reach": 101,
@@ -1428,6 +1566,29 @@
       "favoriteCount": 0,
       "commentCount": 1
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 50.8,
+     "instagram": {
+      "views": 117,
+      "reach": 101,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7268,
+      "ig_reels_video_view_total_time": 748623
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 508,
+      "likeCount": 8,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 1
+     }
     }
    ]
   },
@@ -1446,8 +1607,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 42.9,
+    "date": "2026-12-06",
+    "ageDays": 49.9,
     "instagram": {
      "views": 193,
      "reach": 162,
@@ -1606,6 +1767,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 49.9,
+     "instagram": {
+      "views": 193,
+      "reach": 162,
+      "saved": 0,
+      "shares": 1,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 9642,
+      "ig_reels_video_view_total_time": 1571686
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 143,
+      "likeCount": 4,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -1624,8 +1808,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 40.7,
+    "date": "2026-12-06",
+    "ageDays": 47.7,
     "instagram": {
      "views": 113,
      "reach": 101,
@@ -1761,6 +1945,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 47.7,
+     "instagram": {
+      "views": 113,
+      "reach": 101,
+      "saved": 1,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5216,
+      "ig_reels_video_view_total_time": 537332
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 23,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -1779,8 +1986,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 39.8,
+    "date": "2026-12-06",
+    "ageDays": 46.8,
     "instagram": {
      "views": 118,
      "reach": 109,
@@ -1916,6 +2123,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 46.8,
+     "instagram": {
+      "views": 118,
+      "reach": 109,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4769,
+      "ig_reels_video_view_total_time": 515104
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 43,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -1934,8 +2164,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 38.8,
+    "date": "2026-12-06",
+    "ageDays": 45.8,
     "instagram": {
      "views": 141,
      "reach": 124,
@@ -2071,6 +2301,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 45.8,
+     "instagram": {
+      "views": 141,
+      "reach": 124,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 8770,
+      "ig_reels_video_view_total_time": 1087483
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 45,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2089,8 +2342,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 33.7,
+    "date": "2026-12-06",
+    "ageDays": 40.7,
     "instagram": {
      "views": 136,
      "reach": 115,
@@ -2104,7 +2357,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 188,
+     "viewCount": 189,
      "likeCount": 3,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -2203,6 +2456,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 40.7,
+     "instagram": {
+      "views": 136,
+      "reach": 115,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 9543,
+      "ig_reels_video_view_total_time": 1107041
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 189,
+      "likeCount": 3,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2221,8 +2497,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 31.8,
+    "date": "2026-12-06",
+    "ageDays": 38.8,
     "instagram": {
      "views": 118,
      "reach": 108,
@@ -2236,7 +2512,7 @@
     },
     "facebook": {},
     "youtube": {
-     "viewCount": 4,
+     "viewCount": 5,
      "likeCount": 0,
      "dislikeCount": 0,
      "favoriteCount": 0,
@@ -2335,6 +2611,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 38.8,
+     "instagram": {
+      "views": 118,
+      "reach": 108,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 8706,
+      "ig_reels_video_view_total_time": 948999
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 5,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2353,8 +2652,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 26.9,
+    "date": "2026-12-06",
+    "ageDays": 33.9,
     "instagram": {
      "views": 148,
      "reach": 137,
@@ -2467,6 +2766,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 33.9,
+     "instagram": {
+      "views": 148,
+      "reach": 137,
+      "saved": 1,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 8224,
+      "ig_reels_video_view_total_time": 1126805
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 10,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2485,8 +2807,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 23.9,
+    "date": "2026-12-06",
+    "ageDays": 30.9,
     "instagram": {
      "views": 122,
      "reach": 107,
@@ -2599,6 +2921,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 30.9,
+     "instagram": {
+      "views": 122,
+      "reach": 107,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7882,
+      "ig_reels_video_view_total_time": 835592
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 102,
+      "likeCount": 2,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2617,18 +2962,18 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 21.7,
+    "date": "2026-12-06",
+    "ageDays": 28.7,
     "instagram": {
-     "views": 150,
-     "reach": 134,
+     "views": 151,
+     "reach": 135,
      "saved": 0,
      "shares": 0,
-     "likes": 1,
+     "likes": 2,
      "comments": 0,
-     "total_interactions": 1,
-     "ig_reels_avg_watch_time": 7466,
-     "ig_reels_video_view_total_time": 1037859
+     "total_interactions": 2,
+     "ig_reels_avg_watch_time": 7487,
+     "ig_reels_video_view_total_time": 1048254
     },
     "facebook": {},
     "youtube": {
@@ -2731,6 +3076,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 28.7,
+     "instagram": {
+      "views": 151,
+      "reach": 135,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 7487,
+      "ig_reels_video_view_total_time": 1048254
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 1233,
+      "likeCount": 12,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2749,8 +3117,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 18.9,
+    "date": "2026-12-06",
+    "ageDays": 25.9,
     "instagram": {
      "views": 126,
      "reach": 118,
@@ -2840,6 +3208,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 25.9,
+     "instagram": {
+      "views": 126,
+      "reach": 118,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6524,
+      "ig_reels_video_view_total_time": 769883
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 139,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2858,8 +3249,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 16.9,
+    "date": "2026-12-06",
+    "ageDays": 23.9,
     "instagram": {
      "views": 139,
      "reach": 125,
@@ -2949,6 +3340,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 23.9,
+     "instagram": {
+      "views": 139,
+      "reach": 125,
+      "saved": 1,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6404,
+      "ig_reels_video_view_total_time": 806929
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 499,
+      "likeCount": 2,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -2967,8 +3381,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 12.9,
+    "date": "2026-12-06",
+    "ageDays": 19.9,
     "instagram": {
      "views": 121,
      "reach": 109,
@@ -3035,6 +3449,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 19.9,
+     "instagram": {
+      "views": 121,
+      "reach": 109,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 9331,
+      "ig_reels_video_view_total_time": 1017120
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 16,
+      "likeCount": 1,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -3053,8 +3490,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 11.9,
+    "date": "2026-12-06",
+    "ageDays": 18.9,
     "instagram": {
      "views": 114,
      "reach": 100,
@@ -3121,6 +3558,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 18.9,
+     "instagram": {
+      "views": 114,
+      "reach": 100,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7213,
+      "ig_reels_video_view_total_time": 735763
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 29,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -3139,8 +3599,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 10.9,
+    "date": "2026-12-06",
+    "ageDays": 17.9,
     "instagram": {
      "views": 132,
      "reach": 110,
@@ -3207,6 +3667,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 17.9,
+     "instagram": {
+      "views": 132,
+      "reach": 110,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9846,
+      "ig_reels_video_view_total_time": 1083142
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 99,
+      "likeCount": 1,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -3225,8 +3708,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 9.9,
+    "date": "2026-12-06",
+    "ageDays": 16.9,
     "instagram": {
      "views": 114,
      "reach": 100,
@@ -3293,6 +3776,29 @@
       "favoriteCount": 0,
       "commentCount": 0
      }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 16.9,
+     "instagram": {
+      "views": 114,
+      "reach": 100,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6558,
+      "ig_reels_video_view_total_time": 662361
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 24,
+      "likeCount": 1,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
     }
    ]
   },
@@ -3311,8 +3817,8 @@
    "experiment": "",
    "style": "duo",
    "latest": {
-    "date": "2026-11-29",
-    "ageDays": 8.9,
+    "date": "2026-12-06",
+    "ageDays": 15.9,
     "instagram": {
      "views": 125,
      "reach": 109,
@@ -3375,6 +3881,218 @@
      "youtube": {
       "viewCount": 58,
       "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "ageDays": 15.9,
+     "instagram": {
+      "views": 125,
+      "reach": 109,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8380,
+      "ig_reels_video_view_total_time": 946978
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 58,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "r036-google-dropped-maya-overnight-in-the-mid",
+   "title": "Halloween Ended (no-number-open)",
+   "hook": "Google buried my blog. Right in the middle of the core update.",
+   "hookPattern": "The voiced frustration",
+   "format": "duo-sitcom",
+   "pillar": "problem",
+   "goal": "send",
+   "topic": "Google dropped Maya overnight in the middle of the core update. The update didn't do it: Halloween ended.",
+   "postedAt": "2026-12-03T14:27:46+0000",
+   "seconds": 31,
+   "idea": "Google dropped Maya overnight and Bing still sends visitors. The page didn't fail. The event it was about ended.",
+   "experiment": "",
+   "style": "duo",
+   "latest": {
+    "date": "2026-12-06",
+    "ageDays": 2.8,
+    "instagram": {
+     "views": 111,
+     "reach": 93,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "comments": 0,
+     "total_interactions": 1,
+     "ig_reels_avg_watch_time": 6677,
+     "ig_reels_video_view_total_time": 681075
+    },
+    "facebook": {},
+    "youtube": {
+     "viewCount": 47,
+     "likeCount": 0,
+     "dislikeCount": 0,
+     "favoriteCount": 0,
+     "commentCount": 0
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-06",
+     "ageDays": 2.8,
+     "instagram": {
+      "views": 111,
+      "reach": 93,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 6677,
+      "ig_reels_video_view_total_time": 681075
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 47,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "r038-a-client-says-ai-writes-the-posts-now-so",
+   "title": "The chatbot discount (send-ask)",
+   "hook": "Client wants a discount. Says chatbots write posts now.",
+   "hookPattern": "The voiced frustration",
+   "format": "duo-sitcom",
+   "pillar": "problem",
+   "goal": "send",
+   "topic": "A client says \"AI writes the posts now, so why do we pay you?\" and asks for a discount. Floey's answer: show them which old pages lost clicks and which ones you fixed, not how many posts you wrote.",
+   "postedAt": "2026-12-04T16:23:24+0000",
+   "seconds": 31,
+   "idea": "\"AI writes the posts now, so why do we pay you?\" Show the client which old pages you fixed, not how many posts you wrote.",
+   "experiment": "",
+   "style": "duo",
+   "latest": {
+    "date": "2026-12-06",
+    "ageDays": 1.8,
+    "instagram": {
+     "views": 61,
+     "reach": 55,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5489,
+     "ig_reels_video_view_total_time": 307410
+    },
+    "facebook": {},
+    "youtube": {
+     "viewCount": 38,
+     "likeCount": 0,
+     "dislikeCount": 0,
+     "favoriteCount": 0,
+     "commentCount": 0
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-06",
+     "ageDays": 1.8,
+     "instagram": {
+      "views": 61,
+      "reach": 55,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 5489,
+      "ig_reels_video_view_total_time": 307410
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 38,
+      "likeCount": 0,
+      "dislikeCount": 0,
+      "favoriteCount": 0,
+      "commentCount": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "r039-maya-spent-the-afternoon-on-a-geo-checkl",
+   "title": "The AI-ready post nobody quoted",
+   "hook": "My new post is AI-ready, and Google's AI quoted my old one!",
+   "hookPattern": "The voiced frustration",
+   "format": "duo-sitcom",
+   "pillar": "myth",
+   "goal": "send",
+   "topic": "Maya spent the afternoon on a GEO checklist for a new post (an llms file, chopping it into chunks, \"AI schema\"), and Google's AI Overview still quoted her plain old post that already ranks.",
+   "postedAt": "2026-12-05T13:37:52+0000",
+   "seconds": 30,
+   "idea": "Follow the GEO checklist, they said. The AI still quoted the page that already ranked.",
+   "experiment": "",
+   "style": "duo",
+   "latest": {
+    "date": "2026-12-06",
+    "ageDays": 0.9,
+    "instagram": {
+     "views": 62,
+     "reach": 55,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "comments": 0,
+     "total_interactions": 1,
+     "ig_reels_avg_watch_time": 5557,
+     "ig_reels_video_view_total_time": 327894
+    },
+    "facebook": {},
+    "youtube": {
+     "viewCount": 770,
+     "likeCount": 8,
+     "dislikeCount": 0,
+     "favoriteCount": 0,
+     "commentCount": 0
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-06",
+     "ageDays": 0.9,
+     "instagram": {
+      "views": 62,
+      "reach": 55,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5557,
+      "ig_reels_video_view_total_time": 327894
+     },
+     "facebook": {},
+     "youtube": {
+      "viewCount": 770,
+      "likeCount": 8,
       "dislikeCount": 0,
       "favoriteCount": 0,
       "commentCount": 0

@@ -1,77 +1,66 @@
 {
-  "date": "2026-11-29",
-  "summary": "The most-discussed item this month is a widely shared report saying Google's AI answers are cutting search traffic. Commenters point out that its number is an average over keywords one tool tracks, so it says nothing about any one site. Small site owners are posting about sudden, site-wide drops and asking what to check first, and some ask whether a dated change log would have explained it. Content and agency teams keep asking whether to update an old post or write a new one, and how to keep old content fresh across many client sites without guessing.",
+  "date": "2026-12-06",
+  "summary": "The newest talking point is Search Console adding clicks and CTR for AI Overviews and AI Mode on December 1, and people are unsure how to report clicks that were already counted in their totals. The most active thread is still a small business owner ranking one page for one buyer keyword instead of starting a blog. Next to that sit worried owners: one asking whether to keep paying for SEO after enquiries went quiet, and one waiting on a spam manual action while publishing new posts.",
   "ideas": [
     {
-      "title": "The boss read the AI traffic headline. Check your own question searches before you panic.",
+      "title": "The new AI clicks line in Search Console: three checks before you celebrate it",
       "channel": "reel",
       "pillar": "news",
-      "hook": "Maya: \"My boss read that AI answers are eating search traffic and wants to know if it's us.\" Floey: \"Then look at your question searches, not the headline.\"",
-      "why": "The HN thread on Google's AI answers cutting search traffic got 714 points and 565 comments, and commenters note the figure comes from US keywords one tool tracks, so it is an average and not your site. Our only saves came on the 'Google shows you but nobody clicks' topic. Make it a duo reel with 'send-ask' in the experiment field, ending on 'send this to whoever forwarded you that headline', with the teaching step: filter Search Console queries to questions (how, what, why) and compare their clicks with everything else.",
+      "hook": "Your AI Overview clicks just showed up in Search Console. They aren't new clicks.",
+      "why": "Google added clicks and CTR for AI Overviews and AI Mode on December 1, and a beginner asked how to use it for reporting. The thread points out those clicks were already counted in the normal numbers, and AI Overviews can't be split from AI Mode. This is a duo-countdown with the save goal, on the 'Google shows you but nobody clicks' topic that has earned our saves. Our earlier reel showed the report. This one teaches the three catches: already in your total, two features lumped as one, then check page by page.",
       "sources": [
-        "https://revscope.co/blog/search-seo-geo-2026/",
-        "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11"
+        "https://www.reddit.com/r/content_marketing/comments/1ye4gmr/google_search_console_now_shows_clicks_from_ai/"
       ]
     },
     {
-      "title": "A cliff is not a slow slide: when the whole site drops in an hour, find what changed that hour",
+      "title": "Enquiries went quiet, so is SEO dead? First check whether search clicks actually fell",
       "channel": "reel",
       "pillar": "problem",
-      "hook": "Maya: \"My whole site fell off Google in an hour, even for my own name.\" Floey: \"That's a cliff, not a slide. What changed that day?\"",
-      "why": "In a r/TechSEO thread with 24 comments, the owner of a two-month-old site says hourly impressions fell from about 50 to about 1 within one hour on Nov 26, even for their brand name, and asks what to check next. The step this teaches is new for us: read the shape of the drop (a sudden cliff or a slow slide) before rewriting anything. It fits the aftermath-first pattern, and can be a 'short-25s' duo with no number in the hook.",
+      "hook": "Your enquiries already went quiet. Check whether search did too before you quit SEO.",
+      "why": "A video agency owner asks whether to keep investing in SEO because enquiries died after September. Their own numbers are 133 clicks for February to August combined and 43 clicks in September alone, so a seven month total is being read against a single month. Maya and Floey line up equal periods, then split Search from YouTube in GA4 before anyone blames Google.",
       "sources": [
-        "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/"
+        "https://www.reddit.com/r/bigseo/comments/1yd44mr/should_i_invest_in_seo/"
       ]
     },
     {
-      "title": "Maya's best post had enough: she rewrote the part Google liked",
+      "title": "Maya got a spam manual action, deleted her blog and is posting twice a week to make up for it",
       "channel": "reel",
-      "pillar": "product",
-      "hook": "Caption: \"Your best post had enough.\" Maya refreshed the whole thing, and the section that earned its clicks is gone.",
-      "why": "In r/content_marketing (7 comments), people ask what to do with a post that 'still gets traffic but feels outdated'. Teach this step: check which queries still bring the post its clicks, keep those sections, and rewrite only the stale parts. That is how Flowra's Rework Queue (Pro) works: it rewrites only the sections that need it and shows the changes before publishing.",
+      "pillar": "problem",
+      "hook": "I deleted the whole flagged section and Google still hasn't answered me.",
+      "why": "A bigseo thread with 25 comments: the owner got a manual action on /blog/, deleted it, started a new /petcare/ section with two new posts a week, and has had no reply to the reconsideration request after more than 10 days. Floey points Maya to the Manual actions report and her reconsideration request, not her posting schedule. That ties into the 'publishing more does not help' topic that has earned saves. Earlier we covered algorithmic updates. This one teaches the different step of telling a manual action apart from an update.",
       "sources": [
-        "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
+        "https://www.reddit.com/r/bigseo/comments/1ycljpr/has_anyone_recovered_from_a_google_spam_manual/",
+        "https://www.reddit.com/r/SEO/comments/1ye5lu4/can_a_google_spam_update_hit_a_site_before_google_announces_it/"
       ]
     },
     {
-      "title": "Myth: a small business needs a blog. Sometimes it needs one page for the exact words a buyer types.",
-      "channel": "reel",
-      "pillar": "myth",
-      "hook": "Maya: \"Everyone told me to start a blog and wait. I just want one client.\" Floey: \"Then write one page for the words that client types.\"",
-      "why": "A r/juststart post (5 comments) describes a consultant who wrote one page for a very specific buyer keyword with 41 impressions a month, where the current results were weak, and says it has been number one on Google for 5 months. Those are the poster's own numbers, so keep them out of the hook. Flowra has no keyword volume database, so the reel must not suggest it finds keywords. Make it a 'short-25s' duo.",
+      "title": "For client reports: show the new AI clicks as part of the clicks you already report, not as extra traffic",
+      "channel": "linkedin",
+      "pillar": "news",
+      "hook": "Your client is about to see 'AI Overview clicks' in Search Console and think it's bonus traffic.",
+      "why": "The thread asks directly whether anyone is using the new AI clicks for reporting, and says the clicks were already in the normal numbers. Agencies need one line explaining this to clients before someone adds it to the total twice. It also fits Flowra's per-site client reports without promising anything the product doesn't do.",
+      "sources": [
+        "https://www.reddit.com/r/content_marketing/comments/1ye4gmr/google_search_console_now_shows_clicks_from_ai/"
+      ]
+    },
+    {
+      "title": "If your workflow scrapes Google results, your links may now be google.com/goto redirects",
+      "channel": "x",
+      "pillar": "news",
+      "hook": "One TechSEO user's Google scraper broke this week: the results stopped being real URLs.",
+      "why": "A TechSEO post says organic results now come back as google.com/goto?url= links with a session id, and that this broke an n8n workflow built on site: searches. It makes a timely short note on why positions read from Search Console don't depend on scraping the results page, and that is how Flowra gets its positions.",
+      "sources": [
+        "https://www.reddit.com/r/TechSEO/comments/1ydhiib/google_serp_results_now_return_googlecomgotourl/"
+      ]
+    },
+    {
+      "title": "A query with tiny impressions can still be the one a buyer types",
+      "channel": "carousel",
+      "pillar": "story",
+      "hook": "41 impressions a month looks too small to bother with. One consultant has held #1 on it for 5 months.",
+      "why": "This is the most discussed thread of the month (89 comments): one page built for a very specific buyer keyword with 41 impressions a month has ranked #1 for 5 months. Our two blog-myth versions of this failed, so this carousel teaches a different step: judge a query in your own Search Console by who types it, not by how big the number is.",
       "sources": [
         "https://www.reddit.com/r/juststart/comments/1y7r33p/i_made_one_page_for_a_keyword_with_41_impressions/"
-      ]
-    },
-    {
-      "title": "Many client sites, old posts slipping on all of them: which one gets fixed Monday?",
-      "channel": "linkedin",
-      "pillar": "problem",
-      "hook": "Every client site has old posts slipping. The real question is which one you fix first, and age doesn't decide it.",
-      "why": "In r/bigseo (5 comments), someone asks how agencies handle old content across client sites: finding pages losing traffic, deciding what to update, and whether they use tools or Search Console and spreadsheets. Answer with this order: one decay queue per site, ranked by clicks already lost, with the biggest losses across all clients fixed first. Flowra's content decay report is on every plan, and Agency allows unlimited sites.",
-      "sources": [
-        "https://www.reddit.com/r/bigseo/comments/1y5p1r9/how_do_you_handle_updating_old_content_across/"
-      ]
-    },
-    {
-      "title": "Keep a dated change log, and log the plugin updates and deploys too, not just the content edits",
-      "channel": "linkedin",
-      "pillar": "problem",
-      "hook": "Traffic moves, and the first question is always \"what changed?\" Nobody on the team remembers.",
-      "why": "A r/SEO thread (11 comments) asks whether a dated change log has ever explained a ranking drop on sites where content, dev and plugin updates all touch things. The site-wide cliff thread shows why you need the date. Teach logging changes that aren't content (deploys, plugins, templates) so you can line them up against the day of a drop. Flowra lets you tag a change on a page, but it only compares before and after and is never a split test.",
-      "sources": [
-        "https://www.reddit.com/r/SEO/comments/1y8437x/do_you_keep_a_change_log_for_your_sites_and_has/",
-        "https://www.reddit.com/r/TechSEO/comments/1y7vrgy/whole_site_fell_out_of_google_within_an_hour_on/"
-      ]
-    },
-    {
-      "title": "Update the old post or write a new one? Ask Search Console one question first",
-      "channel": "carousel",
-      "pillar": "problem",
-      "hook": "Before you write the new post, check whether Google already shows an old one of yours for that search.",
-      "why": "The r/content_marketing thread asks how to decide between updating and writing new, and whether to judge by traffic, rankings, conversions, freshness or effort. One check answers it: if one of your pages already gets impressions for the query, update that page. If none does, a new page has a reason to exist. This is a different step from our posts on choosing the action for one page and on duplicate posts.",
-      "sources": [
-        "https://www.reddit.com/r/content_marketing/comments/1y86fpy/how_do_you_decide_whether_to_update_old_content/"
       ]
     }
   ]
