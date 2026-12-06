@@ -1,0 +1,337 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../../node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="../../brand/mascot/hum.js"></script>
+<script src="../../brand/mascot/floey.js"></script>
+<script src="../../brand/studio/props.js"></script>
+<script src="../../brand/cast/maya.js"></script>
+<script src="../../brand/cast/duo.js"></script>
+<script src="lines.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";src:url("../../reel/assets/SpaceGrotesk.woff2") format("woff2");font-weight:300 700}
+@font-face{font-family:"Public Sans";src:url("../../reel/assets/PublicSans.woff2") format("woff2");font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#efe6f3}svg{display:block}
+</style>
+</head><body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+// r055 "A slice, not a bonus". Duo style, day. The shape of reel/duo/template.html.
+// Frame one: the wide, Maya beaming with the phone at her ear, a green "+212" pill by her head and a
+// "New in Search Console: AI clicks" tag up top. Floey on the lid tilts her head at the pill. On "I'm
+// ringing Mum!" a push on Maya: her sum appears ("1,840 + 212 =" over a green "2,052!"), two proud nods.
+// Hard cut to Floey alone, deadpan, a slow blink: "Hang up, Maya. Don't add them." A tongue flick.
+// Maya alone, phone still up, leaning in: "Why not? They're brand new!", chin up. The wide (her green
+// sum still up): "The number's new." Maya's face drops; on "already in your web clicks" her Search
+// Console swings in: Web clicks 1,840, of which AI features 212 (ringed). Back on Maya: the green sum
+// deflates, a red "1,840" pops with a boing; she has swapped the phone for her coffee. "So I'm still on
+// eighteen forty?" flat, eyes up at the number, then the wide, "Then what's it good for?" Floey perks
+// up. The Floey two-shot: the tip, Floey lifts off and hovers over the lid peering down at the screen;
+// Maya puts the mug down and types. On "Console." the generative AI report's Pages list swings in, rows
+// popping on "Click Pages...": the lasagne post on top, ringed as she says "Oh." Tight on Maya: "They
+// mostly land on Mum's lasagne." A smile spreads. The wide: "Now call your mom.", one smug nod, and
+// Maya, still glowing, is already lifting the phone back to her ear; a smug look down the lens. End card.
+["700 44px 'Space Grotesk'", "700 36px 'Public Sans'", "800 52px 'Public Sans'", "800 26px 'Public Sans'", "600 28px 'Public Sans'", "700 54px 'Space Grotesk'", "700 34px 'Space Grotesk'", "800 34px 'Public Sans'", "800 40px 'Public Sans'"].forEach((ft) => document.fonts.load(ft));
+const M = window.MOUTHS || {};
+const LINES = window.LINES;
+// the pause after each line, from the story
+const GAP = { hook0: 0.3, reframe1: 0.2, doubt2: 0.2, reframe3: 0.35, doubt4: 0.3, tip5: 0.5, payoff6: 0.35, button7: 0.7 };
+const { B, DUR: SPOKEN } = DUO.timing(LINES, M, GAP);
+const b = B, SH = DUO.SHOT, SP = DUO.SPOT;
+const at = (id, k) => b[id].start + k * b[id].len;      // a fraction k of the way through a line
+// the button's silent acting (the phone back to her ear, the look down the lens) plays out before the end card
+const END = Math.max(SPOKEN + 0.6, b.button7.end + 2.2), DUR = END + 1.6;
+
+// ---------- shots (the named shots, nudged so nobody is sliced) ----------
+const WIDE = { ...SH.wide };
+const WIDE_IN = { camX: 585, camY: 985, zoom: 1.2 };            // the hook's slow drift towards the pair
+const MAYA_S = { ...SH.maya };
+const MAYA_IN = { camX: 712, camY: 812, zoom: 1.64 };
+const FL = { ...SH.floey };
+const FL_IN = { camX: 478, camY: 995, zoom: 1.38 };
+// Floey's close-up: centred on her with lead room in front of her beak, set high enough that the
+// shelf and plant fill the top of the frame and the whole lid sits under her (no empty wall)
+const FT = { camX: 300, camY: 905, zoom: 1.95 };
+const FT_IN = { camX: 304, camY: 915, zoom: 2.05 };
+// mayaTight, room for the phone at her ear; set a little low so Floey (on the lid, off frame left)
+// never projects into the caption band
+const TIGHT = { camX: 645, camY: 835, zoom: 2.0 };
+const TIGHT_IN = { camX: 645, camY: 842, zoom: 2.12 };
+
+// ---------- the cast ----------
+const F = FLOEY.create({ ...SP.floeyLaptop, facing: -1, mood: "hello", perched: true, view: "side" });
+const MY = MAYA.create({ ...SP.maya, expr: "happy", pose: "phone", floey: F });
+const W = { ...WIDE, tag: 1, plus: 1, sum: 0, real: 0, perf: 0, prow: 0, pring: 0, pages: 0, rows: 0, ring: 0, end: 0 };
+const wt = gsap.timeline({ paused: true });
+// every change is a fromTo from where the last one on that value ended, so any frame seeks the same
+const last = {}, lastEnd = {};
+function key(t, vals, d = 0.3, ease = "power2.out") {
+  const from = {}, ks = Object.keys(vals);
+  let t0 = t;
+  for (const k of ks) { from[k] = k in last ? last[k] : W[k]; t0 = Math.max(t0, lastEnd[k] ?? 0); }
+  wt.fromTo(W, from, { ...vals, duration: d, ease, immediateRender: false }, t0);
+  for (const k of ks) { last[k] = vals[k]; lastEnd[k] = t0 + d; }
+}
+const cam = (s) => ({ camX: s.camX, camY: s.camY, zoom: s.zoom });
+const shot = (t, s, d = 0.6, ease = "power3.inOut") => key(t, cam(s), d, ease);
+const cutTo = (t, s) => key(t, cam(s), 0.001, "none");
+// Floey's eyes half shut (deadpan, smug) and open again
+const lids = (t, v, d = 0.2) => F.tl.to(F.S, { squint: v, duration: d, ease: "power2.out" }, t);
+const slowBlink = (t, rest = 0.3) => { lids(t, 1, 0.2); lids(t + 0.42, rest, 0.26); };
+const F_MAYA = [0.7, -0.3], F_PILL = [0.8, -0.9], F_SCREEN = [0.5, 1], F_CAM = [0, 0];
+const M_FLOEY = [-1, 0.1], M_LAPTOP = [-0.5, 0.9], M_CAM = [0, 0], M_PILL = [0.7, -0.7];
+const MUG_X = 900, KEYS_X = 420, LID_X = SP.floeyLaptop.x, LID_Y = SP.floeyLaptop.y;
+const TYPE = { L: [105, 655], R: [178, 645], typing: 1 };       // her hands reach left to the laptop keys (as r050 to r052)
+// is the mug in her hand at t? (then the desk mug is not drawn: one mug only)
+const mugInHand = (t) => { const p = MY.state(t).pose; return (typeof p === "string" ? MAYA.POSES[p].hold : p.hold) === "mug"; };
+
+// HOOK0: frame one is the mistake already happening: the wide, Maya beaming, phone at her ear, the
+// green "+212" by her head, the Search Console tag up top. The pill settles; Floey turns her head and
+// tilts it at the pill. On "I'm ringing Mum!" a push on Maya, her sum appears, she nods twice, proud.
+const h = b.hook0.start;
+W.plus = 1.18; last.plus = 1.18;
+key(0, { plus: 1 }, 0.35, "back.out(3)");
+F.sfx(0.05, "pop");
+shot(0.05, WIDE_IN, 2.0, "sine.inOut");
+MY.look(0, 0.2, -0.2, 0.01).say(h, M.hook0 || [], "hook0").leanTo(h + 0.1, 3, 0.3).nod(h + 0.25, 1);
+F.look(0, ...F_MAYA, 0.01);
+F.look(h + 0.95, ...F_PILL, 0.12).tiltTo(h + 0.95, 22, 0.5);
+const mum = at("hook0", 0.62);
+cutTo(mum - 0.06, MAYA_S);
+shot(mum, MAYA_IN, b.hook0.end - mum + 0.25, "sine.inOut");
+key(mum, { plus: 0 }, 0.12, "power2.in");                   // the +212 turns into her sum
+key(mum + 0.1, { sum: 1 }, 0.3, "back.out(2)");
+F.sfx(mum + 0.02, "ding", { x: 860 });
+MY.expr(mum, "proud").leanTo(mum, 0, 0.3).nod(mum + 0.15, 2).look(mum, 0.3, 0, 0.1);
+key(b.hook0.end - 0.1, { tag: 0 }, 0.25, "power2.in");
+
+// REFRAME1: a hard cut to Floey alone, deadpan: a slow blink, then the line; a tongue flick at the end.
+const r1 = b.reframe1.start;
+cutTo(r1 - 0.12, FT);
+key(r1 - 0.12, { sum: 0 }, 0.001, "none");                  // her sum sits past the edge of Floey's close-up
+shot(r1, FT_IN, b.reframe1.len + 0.2, "sine.inOut");
+F.mood(r1 - 0.12, "think").tiltTo(r1 - 0.12, 0, 0.1).look(r1 - 0.12, ...F_MAYA, 0.05);
+lids(r1 - 0.12, 0.45, 0.1);
+slowBlink(r1 + 0.05, 0.45);
+F.say(r1, M.reframe1 || [], "reframe1").tongue(b.reframe1.end + 0.02, 1);
+MY.expr(r1 + 0.2, "surprised").look(r1 + 0.2, ...M_FLOEY, 0.12);   // off screen: her face is ready for the cut
+
+// DOUBT2: Maya alone, phone still at her ear, eyebrows up, leaning in to Floey. On "brand new!" her
+// chin goes up, proud.
+const d2 = b.doubt2.start;
+cutTo(d2 - 0.1, MAYA_S);
+key(d2 - 0.1, { sum: 1 }, 0.001, "none");                   // back on the cut: still by her head
+shot(d2, MAYA_IN, b.doubt2.len + 0.15, "sine.inOut");
+MY.expr(d2 - 0.1, "surprised").leanTo(d2 - 0.1, -6, 0.3).look(d2 - 0.1, ...M_FLOEY, 0.1).say(d2, M.doubt2 || [], "doubt2");
+const brandNew = at("doubt2", 0.42);
+MY.expr(brandNew, "proud").tiltTo(brandNew, -6, 0.25).nod(brandNew + 0.35, 1);
+lids(d2, 0.3, 0.2);
+
+// REFRAME3: the Floey two-shot, a slow push. "The number's new." Maya, phone still up, listens; her
+// face drops on "already". On "already in your web clicks" her Search Console: Web clicks 1,840, then
+// the AI features slice inside it, ringed. Under the card she swaps the phone for her coffee.
+const r3 = b.reframe3.start;
+// the wide, so her green "2,052!" sum stays up by her head until the card proves it wrong
+cutTo(r3 - 0.1, WIDE);
+shot(r3, WIDE_IN, b.reframe3.len * 0.5, "sine.inOut");
+F.mood(r3 - 0.1, "happy").look(r3 - 0.1, ...F_MAYA, 0.1).say(r3, M.reframe3 || [], "reframe3").tiltTo(r3 + 0.1, 10, 0.3);
+lids(r3 - 0.1, 0.35, 0.2);
+MY.leanTo(r3, 0, 0.3).tiltTo(r3, 0, 0.3).expr(r3 + 0.15, "think").look(r3, ...M_FLOEY, 0.1);
+const already = at("reframe3", 0.5);
+MY.expr(already - 0.1, "worried");
+key(already, { perf: 1 }, 0.32, "power3.out");
+F.sfx(already + 0.02, "whoosh");
+key(already + 0.3, { prow: 1 }, 0.8, "none");               // row 1 at +0.3, row 2 at +0.7
+F.sfx(already + 0.32, "tick", { x: 540 });
+F.sfx(already + 0.74, "tick", { x: 540 });
+key(already + 1.15, { pring: 1 }, 0.4, "power2.out");
+MY.pose(already + 0.5, "mug", 0.4).leanTo(already + 0.5, 0, 0.2).tiltTo(already + 0.5, 0, 0.2);   // hidden by the card
+const back3 = b.reframe3.end + 0.1;
+key(back3, { perf: 0 }, 0.24, "power2.in");
+cutTo(back3 + 0.12, MAYA_S);
+
+// the sum deflates: green 2,052 gone, a red 1,840 pops (the boing well after the last tick)
+key(back3 - 0.05, { sum: 1, plus: 0 }, 0.01, "none");
+key(back3 + 0.12, { sum: 0 }, 0.14, "power2.in");
+key(back3 + 0.22, { real: 1 }, 0.3, "back.out(2.2)");
+F.sfx(back3 + 0.22, "boing", { x: 860, gain: 0.7 });
+MY.expr(back3 + 0.12, "sad").slump(back3 + 0.2, 0.5).look(back3 + 0.12, ...M_PILL, 0.12);
+
+// DOUBT4: Maya alone, hugging the coffee, flat: "So I'm still on eighteen forty?" eyes up at the red
+// number. On "Then what's it good for?" the wide: she turns to Floey, annoyed; Floey perks up.
+const d4 = b.doubt4.start;
+shot(d4, MAYA_IN, b.doubt4.len * 0.5, "sine.inOut");
+// let down and flat: half-shut eyes up at the red number, no shock
+MY.expr(d4 - 0.05, "deadpan").look(d4 - 0.05, ...M_PILL, 0.15).say(d4, M.doubt4 || [], "doubt4");
+const what = at("doubt4", 0.53);
+key(what - 0.3, { real: 0 }, 0.22, "power2.in");           // gone before the wide (and the Floey shot after it)
+shot(what - 0.08, WIDE, 0.55, "power3.inOut");
+MY.expr(what, "annoyed").look(what, ...M_FLOEY, 0.12).sit(what, 0.35).tiltTo(what + 0.05, -5, 0.25);
+MY.pose(what + 0.05, { L: [250, 620], R: [400, 560], hold: "mug" }, 0.25).pose(what + 0.4, "mug", 0.3);   // a little mug-in-hand jab
+F.mood(what + 0.2, "think").look(what + 0.2, ...F_MAYA, 0.1).tiltTo(what + 0.2, 14, 0.25);
+lids(what + 0.2, 0.2, 0.15);
+
+// TIP5: the Floey two-shot. Floey hops to the lid's edge and peers over at the screen as she tells
+// her. Maya puts the mug down and types. On "Click Pages..." her screen: the generative AI report's
+// Pages list, rows popping in one by one.
+// The voice says "Open the AI report in Search Console" (ends about 2.3 s in), then "Click Pages..."
+// (from about 2.7 s): Floey lifts off and hovers over the lid, peering down at the screen while Maya
+// types; the report swings in as "Console." lands and its page rows pop in on "Click Pages...".
+const t5 = b.tip5.start;
+shot(t5 - 0.15, FL, 0.5, "power3.inOut");
+shot(t5 + 0.4, FL_IN, 1.4, "sine.inOut");
+F.mood(t5 - 0.1, "happy").tiltTo(t5 - 0.1, 0, 0.15).say(t5, M.tip5 || [], "tip5");
+lids(t5 - 0.1, 0.1, 0.15);
+const lift5 = t5 + 0.08, HOV = [LID_X - 35, LID_Y - 180];   // over the lid, clear of Maya's glasses as she leans in
+F.takeoff(lift5).move(lift5 + 0.38, HOV[0], HOV[1], 0.5, "power2.inOut");
+F.tiltTo(lift5 + 0.9, 24, 0.25).look(lift5 + 0.9, ...F_SCREEN, 0.12);
+MY.expr(t5 + 0.1, "think").look(t5 + 0.1, -0.7, -0.5, 0.12).tiltTo(t5 + 0.1, 0, 0.25);   // her eyes follow Floey up
+const down = t5 + 0.5;
+MY.pose(down, { L: [262, 650], R: [470, 690], hold: "mug" }, 0.3);
+MY.pose(down + 0.31, "rest", 0.001);                         // the mug is back on the desk
+F.sfx(down + 0.31, "tk", { x: MUG_X, gain: 0.7 });
+MY.pose(down + 0.35, TYPE, 0.3).leanTo(down + 0.35, -5, 0.3).look(down + 0.4, ...M_LAPTOP, 0.12).expr(down + 0.4, "neutral");
+F.sfx(down + 0.75, "typing", { d: 0.6, x: KEYS_X });
+const pages = t5 + 1.95;
+key(pages, { pages: 1 }, 0.34, "power3.out");
+F.sfx(pages + 0.02, "whoosh");
+const rows0 = t5 + 2.4;
+key(rows0, { rows: 1 }, 1.2, "none");                       // the rows at rows0, +0.4, +0.8
+[0, 0.4, 0.8].forEach((d) => F.sfx(rows0 + d + 0.02, "pop", { x: 540, gain: 0.7 }));
+MY.pose(pages + 0.2, "rest", 0.3).leanTo(pages + 0.2, 0, 0.3).expr(pages + 0.3, "think").look(pages + 0.2, -0.3, 1, 0.12);
+// under the card, Floey flies back down to her spot on the lid (Maya's close-up comes next)
+F.tiltTo(t5 + 3.0, 0, 0.2).look(t5 + 3.0, ...F_MAYA, 0.1).land(t5 + 3.1, LID_X, LID_Y, 0.45);
+
+// PAYOFF6: the list holds, the ring closes on the lasagne post as she says "Oh." Then tight on her:
+// "They mostly land on Mum's lasagne." Eyes wide, softening into a slow smile.
+const p6 = b.payoff6.start;
+const ringT = Math.max(p6 - 0.05, rows0 + 1.2);
+key(ringT, { ring: 1 }, 0.45, "power2.out");
+F.sfx(ringT + 0.1, "ding", { x: 540 });
+MY.expr(p6 - 0.05, "surprised").say(p6, M.payoff6 || [], "payoff6");
+const lasagne = at("payoff6", 0.36);
+key(lasagne - 0.2, { pages: 0 }, 0.22, "power2.in");
+cutTo(lasagne, TIGHT);
+shot(lasagne + 0.02, TIGHT_IN, b.payoff6.end - lasagne + 0.25, "sine.inOut");
+MY.look(lasagne - 0.05, 0.1, 0.4, 0.1).tiltTo(lasagne, -4, 0.4).leanTo(lasagne, -2, 0.4);
+MY.expr(lasagne + 0.15, "happy");                           // wide eyes on the cut, then the smile spreads (a bright line)
+
+// BUTTON7: the wide, the same frame as the opening. Floey, smug, to Maya: "Now call your mom.", one
+// nod. Maya looks at her, caught out. Then she lifts the phone back to her ear and gives the lens a
+// smug look as the camera pushes in. End card.
+const b7 = b.button7.start;
+cutTo(b7 - 0.12, WIDE_IN);
+F.mood(b7 - 0.12, "happy").look(b7 - 0.12, ...F_MAYA, 0.05).say(b7, M.button7 || [], "button7");
+lids(b7 - 0.12, 0.5, 0.1);
+F.tiltTo(b7 + 0.35, 14, 0.12).tiltTo(b7 + 0.5, 0, 0.2);   // one smug nod
+// Maya is still glowing from the lasagne; on the line she is already reaching for the phone, a little
+// caught out, then a smug look down the lens with the phone at her ear
+MY.expr(b7 - 0.12, "happy").tiltTo(b7 - 0.12, 0, 0.2).look(b7 - 0.12, ...M_FLOEY, 0.1);
+const lift = b7 + 0.3;
+MY.pose(lift, "phone", 0.4).expr(lift + 0.15, "smug").nod(lift + 0.5, 1);
+F.sfx(lift + 0.3, "pop", { x: 780, gain: 0.7 });
+const look7 = b.button7.end + 0.1;
+shot(look7, TIGHT, 0.6, "power3.out");
+shot(look7 + 0.61, TIGHT_IN, Math.max(0.3, END - look7 - 0.61), "sine.inOut");
+MY.look(look7 + 0.25, ...M_CAM, 0.3).tiltTo(look7 + 0.25, 5, 0.35);
+
+// END: the logo card drops in
+key(END, { end: 1 }, 0.5, "back.out(1.6)");
+F.sfx(END + 0.05, "thump");
+wt.set({}, {}, DUR);
+
+// ---------- the world's number pills and the hook's tag ----------
+const INK = HUM.colors.ink;
+const fr = (n) => Math.round(n * 10) / 10;
+// a small white label over a pill (her sum), sized to its text
+function label(x, y, k, text) {
+  if (k <= 0.01) return "";
+  const w = PROPS.measure(text, "700 34px 'Space Grotesk'") + 40;
+  return `<g transform="translate(${x} ${y}) scale(${fr(0.7 + 0.3 * Math.min(1, k))})" opacity="${fr(Math.min(1, k * 1.5))}"><rect x="${fr(-w / 2)}" y="-30" width="${fr(w)}" height="60" rx="18" fill="#fffaf2" stroke="${INK}" stroke-width="5"/><text x="0" y="12" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="34" fill="${INK}">${PROPS.esc(text)}</text></g>`;
+}
+const PILL = [860, 600], LBL = [830, 508];
+const pills = () => DUO.stat(PILL[0], PILL[1], W.plus, "+212", "good")
+  + DUO.stat(PILL[0], PILL[1], W.sum, "2,052!", "good") + label(LBL[0], LBL[1], W.sum, "1,840 + 212 =")
+  + DUO.stat(PILL[0], PILL[1], W.real, "1,840", "bad") + label(LBL[0], LBL[1], W.real, "Web clicks");
+// screen space, frame one: where the number comes from
+function tag(k) {
+  if (k <= 0.01) return "";
+  const text = "New in Search Console: AI clicks", w = PROPS.measure(text, "800 34px 'Public Sans'") + 96;
+  return `<g transform="translate(${fr(540 - w / 2)} ${fr(262 - (1 - k) * 30)})" opacity="${fr(k)}"><rect x="0" y="0" width="${fr(w)}" height="72" rx="22" fill="${INK}" opacity=".9"/>`
+    + `<path d="M30,50 L42,34 L52,42 L66,22" fill="none" stroke="#7cc48a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`
+    + `<text x="${fr(w / 2 + 24)}" y="48" text-anchor="middle" font-family="Public Sans" font-weight="800" font-size="34" fill="#fff">${text}</text></g>`;
+}
+
+// ---------- her screens (example numbers, her own site) ----------
+// a strong ring over one row (the card's own ring reads pale on a phone)
+function ringOver(k, i, hk, col) {
+  if (k <= 0.01 || hk <= 0.01) return "";
+  const ty = 1920 * (1 - Math.min(1, k)) * 0.6, y = 780 + i * 96;
+  return `<g transform="translate(0 ${fr(ty)})" opacity="${fr(Math.min(1, k * 2, hk))}"><rect x="120" y="${y + 2}" width="840" height="92" rx="20" fill="none" stroke="${col}" stroke-width="10"/></g>`;
+}
+const perf = () => DUO.listInsert(W.perf, W.prow, {
+  title: "Search Console: Performance",
+  sub: "Search results, Web. Example numbers",
+  cols: ["Your site", "Clicks"],
+  rows: [
+    { label: "Web clicks, total", value: "1,840" },
+    { label: "Of which: AI features", value: "212", tone: "brand", hi: true },
+  ],
+  hiK: W.pring,
+}) + ringOver(W.perf, 1, W.pring, HUM.colors.magenta);
+const pagesCard = () => DUO.listInsert(W.pages, W.rows, {
+  title: "Generative AI report: Pages",
+  sub: "Search Console. Example numbers",
+  cols: ["Page", "Clicks"],
+  rows: [
+    { label: "Mum's lasagne", value: "131", tone: "brand", hi: true },
+    { label: "£5 packed lunches", value: "49" },
+    { label: "Lisbon on a budget", value: "32" },
+  ],
+  hiK: W.ring,
+}) + ringOver(W.pages, 0, W.ring, HUM.colors.magenta);
+
+// ---------- Maya's drawing fix (from r040, r052) ----------
+// the rig draws every open mouth as a grin. On her upset faces, turn the open mouth over (arched top,
+// flat bottom) so a worried line reads as worry, not delight.
+const UPSET = new Set(["panic", "worried", "annoyed", "sad", "surprised", "deadpan", "think"]);
+const MOUTH_RE = /<path d="(M[^"]+Z)" fill="#5a1f22"[^>]*\/>\s*<clipPath id="mq\d+"><path d="[^"]+"\/><\/clipPath>\s*<g clip-path="url\(#mq\d+\)">(<ellipse[^>]*\/>)<rect[^>]*\/><\/g>/;
+function frown(s, e) {
+  if (!UPSET.has(e)) return s;
+  const sy = e === "deadpan" ? 0.5 : e === "annoyed" ? 0.42 : e === "think" ? 0.6 : 1;
+  return s.replace(MOUTH_RE, (all, d, tongue) => {
+    const ys = d.match(/-?\d+(\.\d+)?/g).map(Number).filter((_, i) => i % 2);
+    const lo = Math.min(...ys), hi = Math.max(...ys), mid = (lo + hi) / 2;
+    return `<g transform="translate(0 ${mid.toFixed(1)}) scale(1 ${(-sy).toFixed(2)}) translate(0 ${(-mid).toFixed(1)})">${all.replace(tongue, "")}</g>`;
+  });
+}
+const mayaSvg = (t) => frown(MY.svg(t), MY.state(t).expr);
+
+// ---------- the frame ----------
+// Floey is drawn only when her body is in the frame; Maya is left out of Floey's close-up, where only
+// a sliver of her sleeve would reach the right edge
+const floeyVisible = (t) => { const p = F.pose(t); return 540 + (p.x - W.camX) * W.zoom > 40; };
+const mayaInShot = () => W.camX + 540 / W.zoom > 600;
+const moving = (k) => k > 0.01 && k < 0.99;
+
+window.render = function (t) {
+  wt.seek(Math.min(DUR, t), false);
+  const world = DUO.room(t) + (mayaInShot() ? mayaSvg(t) : "") + DUO.deskFront() + `<rect x="-200" y="2290" width="1480" height="500" fill="#c28e5a"/>`
+    + DUO.laptop() + (mugInHand(t) ? "" : DUO.mug(MUG_X))
+    + (floeyVisible(t) ? F.svg(t) : "")
+    + pills();
+  document.getElementById("stage").innerHTML = DUO.cam(world, W)
+    + tag(W.tag) + perf() + pagesCard()
+    // captions step aside while a card slides through
+    + (W.end < 0.5 && !moving(W.perf) && !moving(W.pages) ? DUO.captions(LINES, B, t) : "")
+    + DUO.endCard(W.end, t);
+};
+window.DURATION = DUR;
+window.SOUND = () => ({ ...F.sound(DUR), style: "duo", musicFile: "assets/music/mk162.mp3" });
+window.CAMERA = (t) => { wt.seek(Math.min(DUR, t), false); return { camX: W.camX, camY: W.camY, zoom: W.zoom }; };
+window.FLOEY = F;
+window.BEATS = B;
+window.STYLE = "duo";
+window.render(0);
+document.fonts.ready.then(() => window.render(0));
+</script></body></html>

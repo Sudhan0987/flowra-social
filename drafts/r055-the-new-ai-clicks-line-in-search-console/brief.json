@@ -1,0 +1,63 @@
+{
+ "topic": "The new AI clicks line in Search Console: three checks before you celebrate it (duo-countdown)",
+ "angle": "Maya opens Search Console, sees AI Overview and AI Mode clicks for the first time and starts adding them to her monthly total (\"I've got bonus traffic!\"). Floey stops her and the two count down three checks on screen: 3) those clicks were already inside her normal Web clicks, so the total does not grow; 2) AI Overviews and AI Mode come as one line, with no filter to split them; 1) open the Pages tab to see which posts AI answers actually send people to, and compare that with Search overall. Funny because everyone wanted to celebrate, and worth saving because it is a checklist the viewer can run in their own Search Console today.",
+ "whyNow": "On December 1, 2026 Google added clicks and average CTR to the Search Console generative AI reports for AI Overviews and AI Mode (Search Central blog). On r/content_marketing a beginner asked how to use the new numbers for reporting, and the replies point out that these clicks were already counted in the normal totals and that AI Overviews can't be separated from AI Mode. It is this week's Search Console talking point, and it fits the 'Google shows you but nobody clicks' topic that has earned our saves.",
+ "goal": "save",
+ "audience": "Solo bloggers, content marketers and small agency people who check Search Console and report traffic to a client, a boss or themselves, and who saw the new AI clicks numbers this week without being sure what they mean.",
+ "facts": [
+  {
+   "fact": "On December 1, 2026 Google added clicks and average CTR to the generative AI performance reports in Search Console (Search results, covering AI Overviews and AI Mode, and Discover). Before that the reports showed impressions only.",
+   "source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+  },
+  {
+   "fact": "Google's announcement: sites globally can now see clicks and click-through rates from Search AI features, including AI Overviews and AI Mode.",
+   "source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+  },
+  {
+   "fact": "The Search generative AI report 'includes data from the Web search type in the Performance report (Search results)', so its clicks are part of the clicks you already see there, not extra clicks.",
+   "source": "https://support.google.com/webmasters/answer/16984139?hl=en"
+  },
+  {
+   "fact": "Industry coverage: before this change, AI Overview and AI Mode clicks were already counted in the standard Performance report with other web results; the new data breaks them out from the rest of your web clicks.",
+   "source": "https://searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/"
+  },
+  {
+   "fact": "The report lists AI Overviews and AI Mode together. Its only search type filter is 'Web: text-based' versus 'Web: multimodal', so there is no filter to separate AI Overviews from AI Mode.",
+   "source": "https://support.google.com/webmasters/answer/16984139?hl=en"
+  },
+  {
+   "fact": "Industry summary: the report combines AI Overviews and AI Mode with no filter to separate them, and it has no query or position data; the Pages tab shows which of your pages AI answers send people to.",
+   "source": "https://studiohawk.com.au/blog/google-search-console-ai-click-data"
+  },
+  {
+   "fact": "The report's dimensions are Pages, Countries, Dates and Devices. Pages groups data by the final URL a generative AI feature linked to, after any redirects.",
+   "source": "https://support.google.com/webmasters/answer/16984139?hl=en"
+  },
+  {
+   "fact": "A click on a link to an external page in an AI Overview or in AI Mode counts as a click in Search Console. All the links in an AI Overview share a single position.",
+   "source": "https://support.google.com/webmasters/answer/7042828?hl=en"
+  },
+  {
+   "fact": "The report does not include Search Labs experiments or the Gemini app. The newest data can be preliminary and may change within a few hours (shown as a dotted line).",
+   "source": "https://support.google.com/webmasters/answer/16984139?hl=en"
+  },
+  {
+   "fact": "Google says that of sites with daily impressions in AI features, 50% see a higher click-through rate from those features than from Search overall. That makes comparing your own AI CTR with your overall CTR a useful check, not a guaranteed win.",
+   "source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+  },
+  {
+   "fact": "Demand: a beginner on r/content_marketing asked how to use the new AI clicks for reporting, and replies said the clicks were already counted in the normal numbers and that AI Overviews can't be split from AI Mode. (I could not open the thread directly; this comes from the 2026-12-06 social listening summary. The fact itself is confirmed by Google's help page above.)",
+   "source": "https://www.reddit.com/r/content_marketing/comments/1ye4gmr/google_search_console_now_shows_clicks_from_ai/"
+  },
+  {
+   "fact": "Any click numbers on Maya's screen (for example 1,840 web clicks with 212 from AI features) are invented examples framed as her own site, not real data.",
+   "source": "Flowra finding"
+  }
+ ],
+ "visualIdea": "One listInsert, a cutaway to Maya's Search Console, carries the whole reel. The hook: Maya, holding her mug, does mental maths out loud. A stat pill pops by her head (\"1,840 + 212 = 2,052!\", her own example numbers, good tone) and she reaches for her phone to text her mum. Floey, perched on the laptop: \"Subtract it, Maya.\" The cutaway is a three-row countdown list titled \"Before you celebrate\". Row 3: \"Already in your total\" (2,052 crossed out, back to 1,840, bad tone; the pill by her head deflates). Row 2: \"AI Overviews + AI Mode = one line\" (value: \"no split\"). Row 1: \"Open the Pages tab\" (value: one post name, highlighted ring). Each row slides in with a tick sound as Floey counts it down. The payoff: the ringed row shows Maya which post AI answers actually send people to, and she says \"Oh. That's the one.\" Button: Maya sips her coffee, it's cold (running joke), and Floey says \"Save the list. Not the maths.\" Day set, wide shot, mayaTight for the realisation, floeyTight for the deadpan line.",
+ "pillar": "news",
+ "instinct": "The new AI clicks in Search Console are extra traffic on top of my normal clicks, so I can add them to my total and tell everyone AI is sending me people.",
+ "flip": "Google's help page says the generative AI report draws on the Web search type in the main Performance report, so those AI clicks were already inside your total: it is a slice, not a bonus.",
+ "idea": "The new AI clicks line in Search Console: three checks before you celebrate it",
+ "style": "duo"
+}

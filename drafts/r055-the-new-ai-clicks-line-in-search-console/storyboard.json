@@ -1,0 +1,207 @@
+{
+ "style": "Duo sitcom, day set: Maya's room with the window, a drifting cloud, the shelf, the plant and the spark poster. Maya sits behind the desk and Floey perches on the laptop lid facing her (facing -1). Stat pills are green for good news and red for bad. There is one listInsert cutaway (the AI report Pages list) and no notification. Mug rule: DUO.mug() is drawn only while Maya isn't holding it. Flowra appears only in the end card.",
+ "panels": [
+  {
+   "beat": 0,
+   "at": 0,
+   "shot": "wide",
+   "camera": "drift",
+   "subject": "wide: Maya behind the desk in the phone pose with the phone at her ear, expr happy and beaming. A green stat pill by her head (x 880, y 610) is already up on frame one. Floey is perched on the laptop lid, facing Maya.",
+   "action": "The green pill lands with a squash and settle. Maya bounces in her chair as she says 'Two hundred and twelve bonus AI clicks!' At 1.0 Floey turns her head and slowly tilts it at the pill. The camera drifts slightly towards the pair.",
+   "onScreenData": "1,840 + 212 = 2,052!",
+   "sfx": [
+    {
+     "at": 0.05,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 0,
+   "at": 1.9,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "maya: Maya alone, phone at her ear, the green 2,052 pill beside her head",
+   "action": "On 'I'm ringing Mum!' she switches to expr proud, nods twice and presses the phone harder to her ear. Her bun wobbles. A short push-in rides her excitement.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 1,
+   "at": 0,
+   "shot": "close",
+   "camera": "static",
+   "subject": "floeyTight: Floey alone on the laptop lid, mood deadpan or think, facing Maya",
+   "action": "A hard cut for the comic reversal. Floey gives one slow blink and says 'Hang up, Maya. Don't add them.' At 1.1 she flicks her tongue.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 2,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya still in the phone pose, phone at her ear, with the green 2,052 pill by her head",
+   "action": "Maya switches to expr surprised with her eyebrows up. She leans towards the laptop (leanTo -6) and looks left at Floey (look -1, 0). On 'brand new!' she switches to proud and lifts her chin defiantly.",
+   "onScreenData": "2,052",
+   "sfx": []
+  },
+  {
+   "beat": 3,
+   "at": 0,
+   "shot": "medium",
+   "camera": "push-in",
+   "subject": "floey: a closer two-shot favouring Floey on the laptop lid, with Maya listening at frame left",
+   "action": "Floey says 'The number's new.' Maya listens with the phone still at her ear and her face starts to drop to worried on 'already'.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 3,
+   "at": 1.4,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: Maya, Floey and the stat pill by Maya's head",
+   "action": "On 'already in your web clicks' the pill acts it out. The '+ 212' slides left into the 1,840 and gets swallowed. The pill shrinks and pops back up as a red 1,840 pill. Maya's face falls to sad. Floey preens one wing, unbothered.",
+   "onScreenData": "1,840",
+   "sfx": [
+    {
+     "at": 1.5,
+     "kind": "boing"
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "at": 0,
+   "shot": "medium",
+   "camera": "static",
+   "subject": "maya: Maya now in the mug pose with the phone gone and the mug in her hands (no DUO.mug() drawn). The red 1,840 pill is by her head.",
+   "action": "Maya slumps (shoulders down) with expr deadpan and looks up-right at the red pill (look 0.6, -0.6) on 'So I'm still on eighteen forty?'",
+   "onScreenData": "1,840",
+   "sfx": []
+  },
+  {
+   "beat": 4,
+   "at": 1.6,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: Maya with her mug and Floey on the laptop lid",
+   "action": "On 'Then what's it good for?' Maya turns to Floey (look -1, 0) with expr annoyed and gives a small mug-in-hand gesture. Floey perks up (mood think). The red pill fades out before the next shot.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 5,
+   "at": 0,
+   "shot": "medium",
+   "camera": "drift",
+   "subject": "floey: Floey lifts off the laptop lid to the floeyHover spot beside the screen, with Maya at frame left",
+   "action": "Floey takes off and hovers with her head tilted towards the screen as she says 'Open the AI report in Search Console.' At 0.9 Maya puts her mug down (DUO.mug() drawn from here) and switches to the type pose with expr think, looking down at the laptop.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "kind": "whoosh"
+    },
+    {
+     "at": 1,
+     "kind": "type"
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "at": 1.6,
+   "shot": "insert",
+   "camera": "static",
+   "subject": "The laptop screen cutaway (DUO.listInsert), title 'Search Console: AI report, Pages', sub 'Example numbers'",
+   "action": "On 'Click Pages...' the insert swings in. Its rows slide in one by one: 'Mum's lasagne, 131', 'Five pound packed lunches, 49', 'Lisbon on a budget, 32' (these add up to 212).",
+   "onScreenData": "AI report: Pages",
+   "sfx": [
+    {
+     "at": 1.6,
+     "kind": "whoosh"
+    },
+    {
+     "at": 2.2,
+     "kind": "pop"
+    },
+    {
+     "at": 2.7,
+     "kind": "pop"
+    },
+    {
+     "at": 3.2,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 0,
+   "shot": "insert",
+   "camera": "push-in",
+   "subject": "The same listInsert, held, with the top row marked hi",
+   "action": "A highlight ring grows around 'Mum's lasagne, 131' (hiK 0 to 1) while Maya says 'Oh.' off screen.",
+   "onScreenData": "Mum's lasagne, 131",
+   "sfx": [
+    {
+     "at": 0.3,
+     "kind": "ding"
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "at": 0.9,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya's face fills the frame. She has picked the mug back up (mug pose, no DUO.mug()).",
+   "action": "On 'They mostly land on Mum's lasagne' her eyes go wide (expr surprised) and soften into a slow smile (expr happy at 1.5). A gentle push-in sells the realisation. Off screen, Floey flies back to the laptop lid.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 7,
+   "at": 0,
+   "shot": "wide",
+   "camera": "pull-out",
+   "subject": "wide: Floey back on the laptop lid and Maya behind the desk with her mug",
+   "action": "Floey says 'Now call your mom.' to Maya with one smug nod (mood happy). Maya looks at her (look -1, 0), caught out.",
+   "onScreenData": "",
+   "sfx": []
+  },
+  {
+   "beat": 7,
+   "at": 1.2,
+   "shot": "close",
+   "camera": "push-in",
+   "subject": "mayaTight: Maya in the phone pose with the phone at her ear. Her mug is set back on the desk (DUO.mug() drawn).",
+   "action": "END is pushed about 2.5 s past the last line. Maya puts the mug down and lifts the phone back to her ear (pose phone over 0.4 s). She turns her eyes to the camera (look 0, 0) with expr smug, caught out but pleased, and holds the look.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 1.3,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "at": 3.4,
+   "shot": "wide",
+   "camera": "static",
+   "subject": "The end card: the Flowra logo with Floey perched on the spark's left arm, and the line 'Maya & Floey, every day'",
+   "action": "The end card slams in after Maya's look lands. Floey settles on the left arm, faces the camera and blinks. The captions are hidden.",
+   "onScreenData": "",
+   "sfx": [
+    {
+     "at": 3.4,
+     "kind": "slam"
+    }
+   ]
+  }
+ ],
+ "posterAt": 1.3
+}

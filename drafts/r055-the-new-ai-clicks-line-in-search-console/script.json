@@ -1,0 +1,104 @@
+{
+ "title": "AI clicks in Search Console: a slice, not a bonus",
+ "hookPattern": "Good news with a catch",
+ "beats": [
+  {
+   "role": "hook",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "Two hundred and twelve bonus ay eye clicks! I'm ringing Mum!",
+   "emotion": "excited",
+   "caption": "212 bonus AI clicks! I'm ringing Mum!",
+   "visual": "Frame one, wide, day set: Maya at her desk in the phone pose, phone at her ear, beaming. A green number pill pops up by her head: '1,840 + 212 = 2,052!' (her own example numbers). Floey sits on the laptop lid and slowly tilts her head at the pill."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.2,
+   "say": "Hang up, Maya. Don't add them.",
+   "emotion": "warm",
+   "visual": "floeyTight: Floey on the laptop lid, deadpan, one slow blink, then a tongue flick."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.2,
+   "say": "Why not? They're brand new!",
+   "emotion": "determined",
+   "visual": "maya: Maya still in the phone pose, phone at her ear, eyebrows up, determined, leaning towards the laptop. The green 2,052 pill still floats by her head."
+  },
+  {
+   "role": "reframe",
+   "speaker": "floey",
+   "pause": 0.35,
+   "say": "The number's new. The clicks were already in your web clicks.",
+   "emotion": "playful",
+   "caption": "The number's new. The clicks were already in your Web clicks.",
+   "visual": "Cutaway, laptop screen insert (listInsert) titled 'Search Console: your clicks'. Row one slides in with a tick: 'Web clicks, 1,840'. Row two slides in indented under it with a tick: 'AI features (already inside), 212'. Both her example numbers. Cut to wide: the green 2,052 pill by Maya's head is swapped for a red 1,840 pill with a boing. Floey preens one wing on the laptop lid."
+  },
+  {
+   "role": "doubt",
+   "speaker": "maya",
+   "pause": 0.3,
+   "say": "So I'm still on eighteen forty? Then what's it good for?",
+   "emotion": "worried",
+   "caption": "So I'm still on 1,840? Then what's it good for?",
+   "visual": "maya: Maya switches to the mug pose, phone gone, shoulders down, let down and flat-faced, staring at the red 1,840 pill by her head."
+  },
+  {
+   "role": "tip",
+   "speaker": "floey",
+   "pause": 0.5,
+   "say": "Open the ay eye report in Search Console. Click Pages...",
+   "emotion": "warm",
+   "caption": "Open the AI report in Search Console. Click Pages...",
+   "visual": "floey: Floey lifts off the laptop lid and hovers beside the screen, head tilted towards it. Cut to the laptop screen insert (listInsert) titled 'Search Console: AI report, Pages'. Rows slide in one by one, each with a tick: 'Mum's lasagne, 131', 'Five pound packed lunches, 49', 'Lisbon on a budget, 32' (her example numbers, adding up to 212)."
+  },
+  {
+   "role": "payoff",
+   "speaker": "maya",
+   "pause": 0.35,
+   "say": "Oh. They mostly land on Mum's lasagne.",
+   "emotion": "bright",
+   "visual": "Laptop screen insert holds for a beat while a highlight ring grows around the top row, 'Mum's lasagne, 131'. Cut to mayaTight: Maya in the mug pose, bright, eyes wide, a slow smile spreading as she realises."
+  },
+  {
+   "role": "button",
+   "speaker": "floey",
+   "pause": 0.7,
+   "say": "Now call your mom.",
+   "emotion": "proud",
+   "visual": "wide: Floey, back on the laptop lid, says it to Maya with one smug nod. Maya switches back to the phone pose, phone at her ear, and gives the camera a look: caught out, but pleased. End card follows."
+  }
+ ],
+ "loopNote": "The reel ends on the same wide shot as frame one: Maya in the phone pose with the phone at her ear and Floey on the laptop lid. On replay her 'I'm ringing Mum!' plays as if she's back to the wrong sum, so the loop runs straight into the joke.",
+ "caption": "Search Console now shows clicks from AI Overviews and AI Mode, and Maya was about to add them to her monthly total and ring her mum. Don't. Google's help page says that report draws on your normal Web search data, so those AI clicks were already counted in your Web clicks. They're a slice of your total, not extra on top.\n\nThe useful part: open the AI report in Search Console and click Pages. It shows which of your posts AI answers send people to. One more catch: AI Overviews and AI Mode come as one line, and you can't filter them apart.\n\nFor Maya it was her mum's lasagne. Which post is top of your list? 👇\n(Maya and Floey are from Flowra.)",
+ "hashtags": [
+  "#searchconsole",
+  "#seo",
+  "#aioverviews",
+  "#bloggingtips",
+  "#contentmarketing"
+ ],
+ "sticky": 51,
+ "id": "r055-the-new-ai-clicks-line-in-search-console",
+ "format": "duo-sitcom",
+ "goal": "save",
+ "topic": "The new AI clicks line in Search Console: three checks before you celebrate it (duo-countdown)",
+ "editorNotes": [
+  "Beat 4 visual: the second row 'slides in indented under' the first. DUO.listInsert rows are flat (label, value, tone, hi), with no indent or nesting, so the animator can't draw the 'slice inside the total' idea this way. Make it a flat row whose label carries the meaning, for example row 1 'Web clicks (total)' 1,840 and row 2 'Of which from AI features' 212 with the hi ring. Or use DUO.screenInsert. Don't describe a layout the studio doesn't have.",
+  "Hook pill text '1,840 + 212 = 2,052!' is about 20 characters in a DUO.stat pill. The pill is made for short numbers ('-40%') and sits near Maya's head at about x 880, so this text will run past the x 1020 safe edge or crowd her head. Shorten it to something that fits and still shows the mistaken sum (for example '2,052!' with a smaller '+212' pill, or one short pill). Measure it with PROPS.measure and check it at phone size.",
+  "Beat 6 tip: 'Open the ay eye report in Search Console' isn't a name the viewer will find there. The brief's facts call it the Search generative AI report (a performance report covering AI Overviews and AI Mode). The tip has to work when the viewer goes to do it today, so either Floey names it so they can find it ('the generative AI report'), or the listInsert title uses the real report name and Floey's line can stay plain. Right now the title is 'Search Console: AI report, Pages', which doesn't help them find it.",
+  "(polish) The answer to 'Then what's it good for?' is thin for a reel whose goal is saves. Maya learns that AI answers send people to her lasagne post, and the reel stops there. The brief's useful check is to compare that page list (or the AI CTR) with Search overall. If there's room, have Floey's tip or the insert show that comparison so the viewer leaves with a check they can run. Don't use Google's 50% figure as a promise.",
+  "(polish) This departs from the brief. The topic and visualIdea are a three-check countdown ('duo-countdown', 'Before you celebrate'), and the script quietly drops the AI Overviews + AI Mode 'no split' check and the countdown format. Going down to one tip is right under the one-tip rule, but update the title, topic and format record so the format rotation and the weekly results don't log this as a countdown reel.",
+  "(polish) Maya is in the mug pose for beats 5 to 7 and does nothing with the mug. Either give it a job (a sip on the let-down line, or use the brief's cold-coffee running joke as a silent beat before the phone comes back) or keep her hands on something that fits the moment (chin, slump). Remember not to draw DUO.mug() while she holds it.",
+  "(polish) Beat 4 crams a lot into one ~3.5 s Floey line: an insert with two ticked rows, a cut back to wide, a pill swap with a boing, and a wing preen. Write down when each happens, for example insert on 'already in your web clicks', then back to wide on the pause for the pill swap, with the boing at least 0.4 s after the last tick, so it doesn't turn into a blur of sounds and cuts.",
+  "(polish) Beat 5: Maya 'staring at the red 1,840 pill by her head' can't really be drawn, because she can't look at something floating beside her own head. Use MY.look up and to the side or MY.slump with a flat face, and check the pill stays inside the 'maya' shot or fades out before it.",
+  "(polish) Beat 6: Floey 'lifts off and hovers beside the screen' during the 'floey' shot. floeyHover is at Maya's eye height on her left, which may leave the floey framing, and the insert cuts in almost straight away. Either keep her perched and have her turn and tilt towards the screen, or cut to wide for the take-off. In beat 8 she's back on the lid, so plan the return flight while the mayaTight shot keeps her out of frame.",
+  "(polish) Button: Maya picks up the phone again and looks to camera after 'Now call your mom.' Push END later (about 1.5 to 2 s) so the phone lift and the look finish before the end card, or the button gets cut off. Also say what her look is (MY.expr smug or happy plus MY.look to camera). 'Caught out, but pleased' isn't a single available expression.",
+  "(polish) Beat 4's caption override only capitalises 'Web'. Mid-sentence it reads like a typo to someone scrolling past. Drop the 5th field or write 'web clicks' to match the spoken line.",
+  "(polish) Hook context: nothing in frame one says Search Console, only Maya on the phone and a sum pill. Viewers who didn't see this week's news may not get 'AI clicks' in 2 seconds. Put the source on screen in the hook in a way the studio supports and the facts back up, for example a small Search Console-style chart insert behind the pill. Don't make up a notification text."
+ ],
+ "style": "duo",
+ "template": "../drafts/r055-the-new-ai-clicks-line-in-search-console/scene.html"
+}

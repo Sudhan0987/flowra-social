@@ -1,0 +1,13 @@
+{
+ "pass": false,
+ "problems": [
+  "Frame 07: The dark overlay behind the laptop-screen insert stops partway down the frame, at about y=240. The top strip (shelf, plant, picture, top of the window) stays at full brightness with a hard edge under it. The overlay looks broken and anyone will notice it.",
+  "Frames 06–07: The one real tip in the reel ('Open the AI report in Search Console. Click Pages...') falls between Maya's line in frame 05 and her payoff in frame 08. Neither frame shows a caption. Frame 06 is a plain wide shot with no Floey line on screen. Frame 07 shows the insert with no rows and no caption. Either the tip caption is missing or the timing leaves a long stretch of nothing on screen during the most important line.",
+  "Frame 07: The insert is still empty, showing only the 'Page / Clicks' header with no rows, while Floey is meant to be saying 'Click Pages...'. The script has the rows sliding in during her line, but they only show up in frame 08, by which time Maya's payoff has already started. The picture runs behind the voice.",
+  "Frame 10: The script says the button 'Now call your mom' is a wide shot with Floey back on the laptop lid giving a smug nod while Maya picks up the phone. The frame is a tight shot of Maya only. Floey is not in the shot and there is no caption. The speaker of the punchline isn't on screen, so the button falls flat.",
+  "Frame 04: The insert is titled 'Search Console: Performance' with the row 'Web clicks, total'. The script asks for 'Search Console: your clicks' and an indented second row 'AI features (already inside), 212' to show the 212 sitting inside the 1,840. That row never appears in any sampled frame. The red 1,840 swap comes next in frame 05, so the main explanation that the AI clicks are already counted is never shown, only said.",
+  "Frames 00/01/07/08: The reel states as fact that there is a new 'AI clicks' feature in Search Console ('New in Search Console: AI clicks') and a 'Generative AI report: Pages' view, and it tells the viewer to go and open it. Nothing on screen or in the script gives a source, so I can't verify that this report exists under this name with a Pages tab. Confirm against Google's Search Console documentation or announcement before posting. If the name or path is wrong, the tip is false.",
+  "Frame 02: In Floey's tight shot she sits in the bottom half of the frame and the top ~50% is empty wall. The caption also sits over the spark on the laptop lid. The framing looks unfinished on a phone. Pull in or move the shot up.",
+  "Frame 06: The script has Maya staring at the red 1,840 pill, but the pill is gone in this wide shot, so her let-down look has nothing to react to."
+ ]
+}
