@@ -688,14 +688,21 @@
   },
   {
    "id": "r041-myth-google-wants-long-posts-maya-is-pad",
-   "status": "approved",
+   "status": "published",
    "topic": "Myth: \"Google wants long posts.\" Maya is padding her banana bread post to hit a word count, and Google's own guide answers that question in four words: \"No, we don't.\"",
    "format": "duo-sitcom",
    "madeAt": "2026-11-21T13:45:18.031Z",
    "seconds": 29,
    "style": "duo",
    "run": 44908796657,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-07",
+    "instagram": "17957756679302574",
+    "facebook": "981650888088279",
+    "youtube": "McR-KEqWfPo",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r042-my-ranking-held-and-my-clicks-still-fell",
