@@ -717,7 +717,7 @@
   },
   {
    "id": "r043-my-ranking-held-and-my-clicks-still-fell",
-   "status": "approved",
+   "status": "published",
    "topic": "My ranking held and my clicks still fell: three checks before you blame your page (duo-countdown)",
    "format": "duo-sitcom",
    "madeAt": "2026-11-23T16:30:40.015Z",
@@ -725,7 +725,14 @@
    "idea": "My ranking held and my clicks still fell: three checks before you blame your page",
    "style": "duo",
    "run": 45210441343,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-08",
+    "instagram": "18124448306095684",
+    "facebook": "1732520021583745",
+    "youtube": "mMvPdmVtKt4",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r044-the-client-wants-a-site-move-with-zero-t",
