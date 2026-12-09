@@ -736,7 +736,7 @@
   },
   {
    "id": "r044-the-client-wants-a-site-move-with-zero-t",
-   "status": "approved",
+   "status": "published",
    "topic": "The client wants a site move with zero traffic drop: pull the pages that earn clicks before you write a single redirect",
    "format": "duo-sitcom",
    "madeAt": "2026-11-24T16:12:18.288Z",
@@ -744,7 +744,14 @@
    "idea": "The boss wants a site move with no traffic drop: list the pages that earn clicks before you write a single redirect",
    "style": "duo",
    "run": 45429766345,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-09",
+    "instagram": "18122392012795850",
+    "facebook": "1353361663523738",
+    "youtube": "IbsO8v5n6vg",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r045-strong-backlinks-falling-traffic-before-",
