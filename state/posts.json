@@ -755,7 +755,7 @@
   },
   {
    "id": "r045-strong-backlinks-falling-traffic-before-",
-   "status": "approved",
+   "status": "published",
    "topic": "Strong backlinks, falling traffic: before blaming the links, check whether it's every page or just a few",
    "format": "duo-sitcom",
    "madeAt": "2026-11-25T15:58:19.758Z",
@@ -763,7 +763,14 @@
    "idea": "Strong backlinks, falling traffic: first check whether it's every page or just a few",
    "style": "duo",
    "run": 45646349539,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-16",
+    "instagram": "18139185211751940",
+    "facebook": "1520746179962463",
+    "youtube": "mEJn67-CX6s",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r046-google-indexed-every-page-except-the-one",
