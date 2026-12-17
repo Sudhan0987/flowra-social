@@ -785,7 +785,7 @@
   },
   {
    "id": "r047-google-indexed-every-service-page-except",
-   "status": "approved",
+   "status": "published",
    "topic": "Google indexed every service page except the near-copies: they're twins, so Google kept one",
    "format": "duo-sitcom",
    "madeAt": "2026-11-27T15:19:21.500Z",
@@ -793,7 +793,14 @@
    "idea": "Google indexed every service page except the ones that look like copies",
    "style": "duo",
    "run": 46020720413,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-17",
+    "instagram": "18239780446326380",
+    "facebook": "1160878406533328",
+    "youtube": "80O-J27YGHU",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r048-is-ai-traffic-catching-up-with-google-on",
