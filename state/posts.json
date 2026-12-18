@@ -804,7 +804,7 @@
   },
   {
    "id": "r048-is-ai-traffic-catching-up-with-google-on",
-   "status": "approved",
+   "status": "published",
    "topic": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
    "format": "duo-sitcom",
    "madeAt": "2026-11-28T14:22:10.420Z",
@@ -812,7 +812,14 @@
    "idea": "Is AI traffic catching up with Google on your site? Put the two side by side in GA4",
    "style": "duo",
    "run": 46153089137,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-18",
+    "instagram": "18156834478558411",
+    "facebook": "1641898310447201",
+    "youtube": "lU3PnThsDgI",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r049-a-client-forwards-the-ai-answers-are-eat",
