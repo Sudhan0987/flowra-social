@@ -823,7 +823,7 @@
   },
   {
    "id": "r049-a-client-forwards-the-ai-answers-are-eat",
-   "status": "approved",
+   "status": "published",
    "topic": "A client forwards the \"AI answers are eating search traffic\" headline. Before you panic, split your own Search Console queries into questions and everything else.",
    "format": "duo-sitcom",
    "madeAt": "2026-11-29T14:32:07.504Z",
@@ -831,7 +831,14 @@
    "idea": "The boss read the AI traffic headline. Check your own question searches before you panic.",
    "style": "duo",
    "run": 46271411207,
-   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)"
+   "note": "Approved under the founder's standing approval (\"dont wait for my approval\", 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-19",
+    "instagram": "18089127338352536",
+    "facebook": "29551346677809765",
+    "youtube": "1bk1W0jrLII",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r050-a-cliff-is-not-a-slow-slide-maya-s-whole",
