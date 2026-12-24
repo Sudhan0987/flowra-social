@@ -872,14 +872,21 @@
   },
   {
    "id": "r052-maya-refreshed-her-best-post-cut-the-bor",
-   "status": "approved",
+   "status": "published",
    "topic": "Maya refreshed her best post, cut the \"boring\" section, and it was the part that earned the clicks",
    "format": "duo-sitcom",
    "madeAt": "2026-12-03T05:19:34.414Z",
    "seconds": 25,
    "idea": "Maya's best post had enough: she rewrote the part Google liked",
    "style": "duo",
-   "note": "Approved automatically after passing the final test (standing approval from the founder, 16 Nov 2026)"
+   "note": "Approved automatically after passing the final test (standing approval from the founder, 16 Nov 2026)",
+   "published": {
+    "at": "2026-12-24",
+    "instagram": "18117339731238315",
+    "facebook": "1173737775065186",
+    "youtube": "gSE_wamoE8k",
+    "youtubePrivacy": "public"
+   }
   },
   {
    "id": "r053-myth-to-get-clients-you-must-blog-every-",
